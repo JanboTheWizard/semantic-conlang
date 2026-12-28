@@ -741,3 +741,45 @@ Zusätzlich wie zuvor: neun Kurzäußerungs-Ergänzungen in Punkt 9 und vier Erg
 - `## Redundanz und Integration`
 
 - `## Quellen (Fachbelege aus der vorigen Prüfung; nicht erneut verifiziert)`
+
+Historische Regel- und Methodenhinweise – 30.11.2026
+Die folgenden Originaltexte sind aus dem historischen Arbeitslexikon wortgetreu übernommen. Sie dokumentieren den damaligen Stand und sind keine pauschale Übernahme als gegenwärtig verbindliche Regeln. Aktuelle Autorentscheidungen haben Vorrang.
+Quellenstand, Gültigkeitsstatus und historische Arbeitsregeln
+Quelle: Lexikon (1).md, Originalzeilen 3, 5, 7, 9.
+
+Aktualisierung 30.11.2026 (Autor): Ältere Definitionen und Beispiele bleiben erhalten; als XY-Ergänzung gekennzeichnete Alternativen sind noch keine endgültigen Definitionen. Neue Primitive zunächst als Kandidaten aufnehmen, sofern kein gravierender Widerspruch oder klare Dopplung vorliegt. Primitive so eng wie nötig, so breit wie möglich; Unterschiede nur bei kommunikativem Nutzen. Die ursprünglichen Viererfamilien sind historische Zuordnungen: Anzahl der Achsen, Anzahl der Positionen pro Achse und Lautrealisierung werden erst nach Katalogisierung entschieden. Partner sind nicht zwingend Gegenteile. Die operative Grammatik des ersten Work-Durchlaufs bleibt unverändert. Neue Prüfbeispiele sind nicht als Autorbestätigungen zu lesen. Quellen: sechs XY-RTF-Dateien (insbesondere Vokabeln XY.rtf; Zeilenangaben beziehen sich auf die bereitgestellte Textextraktion) und Autorpräzisierungen vom 30.11.2026.
+
+Ausgangsbestand aus dem bisherigen Lexikon, auf Grundlage des korrigierten Notizbuchtranskripts und der Autorpräzisierungen. Bestand = überlieferter Begriff; Kandidat = vorläufiger, nutzbarer Kern; Offen = nicht ausreichend geklärt. Die Namen in Klammern sind nur die ursprünglichen Bezeichnungen. Sie sind feste Etiketten, keine Operatoren. Verwende ausschließlich die ausgeschriebenen Arbeitsnamen.
+
+Die Beispiele des Startbestands sind auf die belegten Autoren- und Notizbuchmuster beschränkt. Die Quellenangabe unterscheidet Original, Autorbestätigung und ausdrücklich gekennzeichnete Übertragung eines Musters. Fehlende Beispiele bedeuten nur, dass für die jeweilige Position noch kein belegtes Beispiel vorliegt. Sie bedeuten nicht, dass die Position unzulässig ist. Spezielle Wörter in den Autorenbeispielen (z. B. Ring, Gitarre, John) sind keine neu definierten Primitive.
+
+¬Temperatur hat bisher keine Definition und ist nicht verwendbar. Die bestehenden Definitionen bleiben unverändert; Beispiele aus der früheren Fassung, die lediglich erfunden wurden, sind entfernt.
+Historische Eintragsvorlage und Arbeitsanweisung
+Quelle: Lexikon (1).md, Originalzeilen 899, 903, 905, 906, 907, 909.
+
+Neue Einträge sofort hier anhängen und für die folgenden Sätze verwenden.
+
+Definition und deutsche Referenzlesarten. Kandidat.
+- A: Konstruktion — deutsche Bedeutung.
+- B: Konstruktion — deutsche Bedeutung (gegebenenfalls wertende und neutrale Verwendung).
+- C: Konstruktion — deutsche Bedeutung.
+Verwende in den Beispielen bereits definierte Primitive. Konkrete Referenten, Namen, Zahlen und Einheiten dürfen zur Spezifikation dienen; keine undefinierten allgemeinen Begriffe als heimliche Primitive einführen. Wenn eine Position nicht sinnvoll oder eindeutig belegt werden kann, vermerke die Lücke.
+Status der XY-Kandidaten
+Quelle: Lexikon (1).md, Originalzeilen 913.
+
+Alle folgenden Einträge sind vorläufige Arbeitskerne, keine neuen festen Wortfamilien. A/B/C-Beispiele sind eigene Prüfübertragungen in einfacher Notation, soweit nicht ausdrücklich Autorbeispiele; konkrete Spezifikationswörter sind Platzhalter. Fehlende oder schwache Positionsbelege bleiben sichtbar.
+Quellen und Status des Ergänzungsabschnitts
+Quelle: Lexikon (1).md, Originalzeilen 1097.
+
+Dieser Abschnitt ergänzt die bisherigen Einträge; keine frühere Definition oder Beispielzeile wird gelöscht oder ersetzt. Alternativen und Kandidaten sind für spätere Übersetzungstests vorgesehen. Quellen: Silbenwörter.rtf, Wortarten.rtf und Autorpräzisierungen vom 30.11.2026. Die nachfolgenden Prüfbeispiele sind keine endgültigen Definitionen. Zur Grammatik und Phonologie siehe Ergänzungsdokument §12.
+Historische Anti-Bezeichnungen
+Quelle: Lexikon (1).md, Originalzeilen 1129.
+- Anti: kein zusätzliches Präfix/Suffix übernehmen. Alte historische Bezeichnungen bleiben lediglich als Quellenbestand erhalten, nicht als produktive Grammatik.
+Historische Integrationsanweisungen aus Punkt 6–8
+Diese drei organisatorischen Anweisungen bezogen sich auf das damalige Hauptlexikon. Sie sind nur zur Dokumentation enthalten und werden nicht erneut angewendet.
+Punkt 6
+Bei Integration als Abschnitt „Autorbewertung – Familie und Volk (Punkt 6)“ vor Punkt 5 einfügen.
+Punkt 7
+Bei Integration vor dem älteren Punkt 5 einfügen.
+Punkt 8
+Bei Integration vor den älteren Autorbewertungen einfügen.
