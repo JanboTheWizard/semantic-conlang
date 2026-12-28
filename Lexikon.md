@@ -24,6 +24,12 @@ Prototyp: menschliche Familie; Sippe, Abstammungslinie, Dynastie, Geschlecht. Da
 
 **Grenzen:** Bloße gleiche Eigenschaft genügt nicht (alle Gegenstände von 5 kg, alle roten Dinge, Holzlöffel und Geige). Derselbe Hersteller oder Produktionsort allein genügt nicht. Ähnlichkeit kann ohne Verwandtschaft bestehen; Verwandte können sehr verschieden sein und keinerlei Kontakt haben. Die formale mathematische indizierte Familie kann auch völlig beliebige Elemente umfassen; das ist ein breiteres fachsprachliches Register, kein Grund zur Auflösung des allgemeinen Kerns in Gruppe/Menge. Adoption, Ehe und Wahlfamilien ohne gemeinsame Abstammung bleiben offene soziale Familienlesarten; soziale Bindung oder gemeinsame Lebensgrundlage prüfen, keine künstliche Gleichsetzung. Die Unterscheidung von Art/Typ (typbestimmende Merkmale) gegenüber Familie (gemeinsame Grundlage/Ableitung) bleibt bis zu weiterer Prüfung erhalten.
 
+#### Stand 07.12.2026 – Konkreta
+
+| Referenz | Präzisierung der Alltagsinstanz | Grenze / möglicher Aufbau |
+|---|---|---|
+| Familie / Haushalt | Zusammengehörige soziale Einheiten, je nach Bezug über Abstammung, Bindung oder gemeinsam organisierte Lebensführung. | Kein einzelner räumlicher Gegenstand; nicht einfach Schwarm oder Siedlung. Abstrakte soziale Relationen separat entwickeln. |
+
 ### Volk / Kollektiv / Verband (N)
 
 **Allgemeiner Kern:** Gesamtheit eigenständiger Elemente, die durch ihre Beziehungen zueinander eine übergeordnete zusammengehörige Einheit bilden.
@@ -43,6 +49,16 @@ Prototypen: Menschenvolk, Bienenvolk. Die Gesamtheit besteht über die Einzelins
 | Mathematik | Algebraische Gruppe: Elemente und Verknüpfungsoperation bilden gemeinsam eine gesetzmäßig organisierte Struktur. Gruppenaxiome sind zusätzliche Spezifikationen; der allgemeine Kern allein definiert keine mathematische Gruppe. |
 
 **Grenzen:** Eine zufällige Menschenansammlung, beliebige Zahlenmenge oder alle Honigbienen weltweit bilden nicht allein aufgrund ihrer Zusammenfassung ein Volk. Ein Netz betont die Verbindungsstruktur, ein Volk die durch Beziehungen bestehende Gesamtheit. Körper betont die materiell zusammenhängende Einheit; ein Kollektiv kann räumlich getrennt sein. Schwarm/Herde (koordinierte bewegliche Einheiten), Kolonie, Mannschaft, Gemeinschaft und Verband sind mögliche Spezialisierungen; keine bestehenden Kandidaten ohne Nachprüfung streichen. Abgrenzung zum allgemeinen System und zur individuellen Eigenständigkeit der Bestandteile bleibt offen.
+
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Schwarm / Herde | Gruppe vieler beweglicher Einheiten, deren Verhalten räumlich oder funktional gemeinsam organisiert ist. | Vogelschwarm, Fischschwarm, Herde, Drohnenschwarm. Bloße Menschenmenge ohne Koordination ist weniger spezifisch. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Schwarm/Herde | Vogelschwarm bzw. Viehherde | Mehrere konkurrierende Alltagsprototypen; keine einheitliche Spezialinstanz vorab. |
 
 ### Gemeinsame Informationen – Unabhängigkeit und Gegenproben
 
@@ -75,6 +91,20 @@ Auftrag: Baumanalogie weiter abstrahieren, gegen vorhandene Kerne prüfen und in
 
 **Allgemeiner Kern:** Einheit, von der eine andere Einheit unmittelbar strukturell oder entwicklungsbezogen ausgeht. Die Bezugsdimension muss eine konkrete Ansatz-, Ableitungs- oder Abstammungsbeziehung sein. Prototyp: Stamm eines Baumes als Ansatz seiner Äste; auch Elternteil, Mutterzelle, unmittelbare Ausgangssprache, Ausgangsversion eines Programms, Ursprungsorganisation eines Ablegers, Stammform eines Wortes, Ausgangsknoten einer hierarchischen Struktur, Ausgangsstruktur einer konstruktiven Ableitung. Der Stamm kann fortbestehen oder verschwinden. Er muss weder größer sein als sein Ast noch selbst der erste Ursprung sein. Mehrere unmittelbare Ausgangseinheiten sind möglich (biologische Eltern, zusammengeführte Softwarelinien). Die ältere Hauptachsen-Lesart bleibt konkrete Speziallesart; Stamm im Sinn einer ganzen Sippe, Abstammungslinie oder Typenfamilie ist über Familie zu prüfen, keine dritte Wurzel.
 
+#### Stand 07.12.2026 – Konkreta
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Stamm / Abstammung (E) | Tragender Ausgangs- oder Hauptzusammenhang, von dem sich Teile bzw. Nachkommen verzweigen. Stamm, Wurzelstock, Stammfamilie, Erregerstamm. | Span. [cepa](https://dle.rae.es/cepa), frz. [souche](https://www.cnrtl.fr/definition/souche): Pflanzenbasis, Herkunftslinie, mikrobielle Stämme. Dt. Stamm auch biologisch und sozial. Wurzel eher Ausgang/Verankerung, Stamm fortbestehende Hauptlinie; Abstammungsregister erproben. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Stamm | Durchgehende tragende Hauptachse einer verzweigten Struktur, an der Äste ansetzen. | Baumstamm; Pflanzenstamm, Hauptstrang einer Verzweigung (trunk). Wortstamm als strukturelle Analogie. Rumpf ist Hauptkörper, Stamm speziell axial verzweigt. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Stamm | Baumstamm | Zentraler Tragkörper → pflanzlicher Stamm; andere Stammlesarten getrennt. |
+
 ### Ast / Spross / Ableger / Nachkomme (E)
 
 **Allgemeiner Kern:** Einheit, die unmittelbar aus einer anderen Einheit hervorgeht und als eigener Struktur- oder Entwicklungszweig unterscheidbar ist. Prototyp: am Stamm ansetzender Baumast; Pflanzentrieb, Ausläufer, Flussarm, Abzweigung einer Leitung, Ableger, Sohn/Tochter, Tochterzelle, abgeleitete Sprachform, Softwarefork, organisatorische Abspaltung, untergeordneter Knoten einer Baumstruktur. Die Einheit kann angeheftet oder abgetrennt, klein oder groß, jung oder alt sein; sie muss nicht selbständig lebensfähig sein. Eine seitliche räumliche Lage oder fortdauerndes Wachstum sind nicht allgemein vorausgesetzt. Stamm und Ast sind Konversen derselben unmittelbaren Struktur-/Herkunftsbeziehung, kein logischer Gegensatz: Ein Ast kann Stamm weiterer Äste sein. Bei Flussverzweigungen gilt die stromabwärts gerichtete strukturelle Ableitung; bei einem ungerichteten Netz muss die Bezugsausrichtung bestimmt sein. Leitersprosse/Fenstersprosse als Querstrebe ist ein anderes Register (Glied, Strebe, Einfügung); nicht zwangsweise mit dem Wachstumsspross verschmelzen.
@@ -86,6 +116,20 @@ Von einer Hauptstruktur abgehende Verzweigung; Ast, Zweig, Verzweigung. **Kandid
 - A: kein belegtes Beispiel.
 - B: kein belegtes Beispiel.
 - C: kein belegtes Beispiel.
+
+#### Stand 07.12.2026 – Konkreta
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Sprosse / Spross (E/P) | Aus einer Hauptachse hervorgehendes oder zwischen Achsen eingefügtes Glied. Pflanzenspross, Geweihsprosse, Leitersprosse, Fenstersprosse. | Dt. [Sprosse](https://www.duden.de/rechtschreibung/Sprosse), [Spross](https://www.duden.de/rechtschreibung/Spross), historische Verwandtschaft mit sprießen. Ast/Glied/Querstrebe als allgemeine Kerne; Wachstum nicht für Leiter voraussetzen. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Ast | Seitlich aus einer Hauptstruktur hervorgehende längliche Verzweigung. | Baumast; Zweig, Seitenast einer Leitung, branch eines Flusses oder einer Entwicklung. Arm hebt zusätzlich Reichweite/Betätigung hervor. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Ast | Baumast | Seitliche Verzweigung → botanischer Ast. |
 
 ### Parallelzweig / Seitenzweig / Geschwister / Parallelableitung (N; eigenständiger Arbeitskandidat)
 
@@ -145,6 +189,21 @@ Ausgangsstruktur, aus der sich ein größeres Ganzes entwickelt; Keim, Keimzelle
 - B: kein belegtes Beispiel.
 - C: kein belegtes Beispiel.
 
+#### Stand 07.12.2026 – Konkreta
+
+| Begriff | Synonyme, Referenzlesarten und Ergebnis | Status / weiterer Kern |
+|---|---|---|
+| Funke | Zündfunke, Glutteilchen, Hoffnungsschimmer, engl. spark auch Auslöser. | P: Impuls/Keim bei Auslösefunktion; kleiner glühender Körper als physische Lesart. Keim bleibt entwickelbare Ausgangsstruktur; ein Funke kann ohne Folge erlischen. Eigenständigkeit offen. |
+| Spore | Keim, Vermehrungszelle, Dauerform. | P: Keim; bakterielle Dauerform dient Überdauerung, ist nicht allgemein Vermehrungszelle. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Keim | Kleine Ausgangsstruktur, aus der sich ein größeres Ganzes entwickelt. | Pflanzenkeim; Keimzelle, Kristallkeim, Keim einer Idee. Ein bloßer Auslöser ohne weiterentwickelte Ausgangsstruktur genügt nicht. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Keim | Pflanzenkeim | Kleine sich entwickelnde Ausgangsstruktur; Kristallkeim etc. weiter. Samen ist nicht automatisch jeder Keim. |
+
 ### Reife (skalare Wurzel; Autorpräzisierung 11.12.2026)
 
 **Reife (skalare Wurzel; Autorpräzisierung 11.12.2026):** Grad der Ausbildung einer Einheit in ihrer typischen Entwicklung. Der konkrete Bezugsrahmen kann körperlich, funktional oder andersartig sein. Reife allein bezeichnet die Größe. Alter, Qualität, Fähigkeit und Erfolg sind davon zu unterscheiden; weitere Entwicklung ist auch nach Erreichen eines reifen Stadiums möglich. Autorentscheidung: Die unmarkierte Prädikation `Frucht_Reife` bedeutet „Die Frucht ist reif“; `Frucht/Reife` ist die kurze Form für „Die Frucht ist unreif“. `Frucht_Reife RefB/Intensität` ist die ausführliche Form für geringe Reife. `Reife Frucht_RefA` bezeichnet den Reifegrad der Frucht. `Person RefA/Reife` bezeichnet eine junge Person; `Person-Reife` ist das vom Autor vorgeschlagene Kompositum für Kind (Minus bezeichnet hier die lexikalische Spezifikation, keine neue Satzverknüpfung). `Ich_Reife` kann im biologischen Kontext entsprechend „ich bin reif/erwachsen“ ausdrücken. `Person+Reife` für Erwachsener bleibt ein Vorschlag, keine zusätzliche notwendige Wurzel. `Ich_Folge:Reife` bezeichnet das Hervorbringen von Reife, nicht das Erzeugen eines Erwachsenen; `Ich_Folge:Frucht_Reife` als Probe für die Verursachung der Fruchtreife. Kein neues Primitiv Vollform/Erwachsener nötig. Die früheren Glossen „Frucht_Reife = Reifegrad der Frucht“ und „Ich_Reife = neutrale Zuordnung ohne hohe Ausprägung“ sind durch diese Autorpräzisierung überholt. Die Kurzformen für Reife begründen keine pauschale Regel für alle anderen Skalen oder diskreten Gegenstände.
@@ -160,8 +219,6 @@ Die folgende vollständige frühere Fassung bleibt zur Nachvollziehbarkeit erhal
 Der folgende frühere Prüfhinweis aus Punkt_6_2 ist vollständig erhalten. Er ist im Zusammenhang mit den späteren Autorpräzisierungen oben zu lesen und nicht als gleichrangige aktuelle Festlegung zu behandeln.
 
 **Prüfhinweis 11.12.2026:** Ast bezeichnet Nachkomme unabhängig vom Alter. Keim bezeichnet nach wie vor die Ausgangsstruktur einer Entwicklung; die Gleichsetzung mit Kind allgemein wird verworfen. Reife als möglicher allgemeiner Kandidat für das Erreichen eines kontextuell bestimmten Entwicklungs-/Funktionsstadiums prüfen (erwachsener Organismus, reife Frucht, ausgereifte Technik); nicht als bestätigte neue Wurzel. Kind als Altersstadium und Kind als Abstammungsrelation unterscheiden.
-
-
 
 ## Rückwirkung und Ergebnis
 
@@ -221,6 +278,32 @@ Resultat, Ergebnis einer Handlung/eines Prozesses, Hervorgebrachtes; kausales He
 
 **XY-Ergänzung (30.11.2026):** XY: Verursachung eines Zustands, Erzeugen eines Gegenstands/Sachverhalts, auch passiver Verursacher. Historisch als perfektive Gegenperspektive zu Richtung; nicht automatisch Vergangenheit oder Abschluss der gesamten Handlung. Absicht als Wunsch nach eigener Verursachung prüfen. (Vokabeln, Z. 129–148)
 
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Frucht | Reifes, aus einem lebenden Träger hervorgegangenes ablösbares Gebilde, das dessen Fortpflanzung unterstützt oder die neuen Keime enthält. | Obstfrucht, Samenfrucht. Frucht einer Arbeit als Ergebnis eher Folge; Samenlose Kulturfrucht behält Typ; Grenze zu Samen/Keim. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Frucht | Essbare Baum-/Pflanzenfrucht | Frucht als biologische Struktur weiter, Obst als alltagssprachliche Spezialklasse. |
+
+### Resonanz / Mitschwingen (Abstrakter Prüfkandidat; Stand 07.12.2026)
+
+| Kern / Status | Allgemeiner Kern und intuitive Speziallesarten | Grenzen |
+|---|---|---|
+| Resonanz / Mitschwingen (N, abstrakter Prüfkandidat) | Durch eine Einwirkung angeregte Reaktion eines anderen Systems. Schwingantwort, emotionale Resonanz, gesellschaftlicher Widerhall. | Technische Resonanz ist enger als beliebige erzwungene Schwingung. Ersetzbarkeit durch Folge und weitere Spezifikation offen; keine pauschale Gleichsetzung mit Echo. |
+
+### Spiegel / Spiegelung (Kandidat; Stand 07.12.2026)
+
+| Kern / Status | Allgemeiner Kern und intuitive Speziallesarten | Grenzen |
+|---|---|---|
+| Spiegel / Spiegelung (Erweiterung) | Rückgabe einer empfangenen Erscheinung mit Erhalt charakteristischer Merkmale. Spiegelbild, Echo, reflektierte Strahlung. | Unterschied zu bloßer Folge und Resonanz; gesellschaftliches Echo kann auch nur Reaktion sein. Konkreter Eintrag unten erweitert. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Spiegel / Spiegelung | Struktur oder Vorgang, der eine empfangene Erscheinung unter Erhaltung wesentlicher Merkmale zurückgibt. Konkrete Speziallesart: spiegelnde Fläche. | Badezimmerspiegel, Rückspiegel, Reflektor, Spiegelbild, Schallecho, Radarecho. Bloße Reaktion ohne entsprechende Rückgabe ist keine Spiegelung; Resonanz gesondert prüfen. Erweiterung autorbestätigt 06.12.2026. |
+
 ## Austausch und wirtschaftliche Größen
 
 ### Gegenseitigkeit, Austausch, Ersetzung (P)
@@ -246,6 +329,16 @@ Beispiel `Ich_Wahrnehmung:Du Du_Wahrnehmung:Ich` (beidseitige Wahrnehmung, exper
 ### Geld / Verrechnungsmedium (E)
 
 Bestehenden Eintrag Geld/Zahlungsmittel erweitern, ohne Geld mit abstraktem Wert, Quantität oder Möglichkeit gleichzusetzen: konventionell anerkanntes, quantifizierbares Medium zur Verrechnung, Übertragung oder Abgeltung wirtschaftlicher bzw. systemgebundener Ansprüche. Münze, Banknote, Buchgeld, Spielwährung, begrenzte Gutscheine, Zeit- und Rechenguthaben, übertragbare Berechtigungen als weitere Anwendungen; Bonuspunkte und Bildungspunkte als Grenzfälle (Anrechnung ohne Tausch). Währung ist das System der anerkannten Einheiten, Euro/Dollar konkrete Einheitennamen. Ein Messwert oder eine Qualitätsangabe ist kein Zahlungsmittel. `Ich_Geld:100 Euro` (vorhandenes Geld; kein automatischer Beweis rechtlichen Eigentums). Münze und Banknote nach Körperform/Material nur bei Bedarf spezifizieren.
+
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Geld / Zahlungsmittel | Allgemein akzeptierter, quantifizierbarer Träger von Austauschwert, der zur Abgeltung von Leistungen oder Ansprüchen eingesetzt werden kann. | Münze, Banknote, Guthaben, Geldbetrag. Physische Form nicht nötig; Möglichkeit und Eigentum erklären die Bedeutung nicht vollständig. Ökonomischer Grenztyp zwischen Konkretum und abstrakter Institution. Geld wurde historisch als Register von Möglichkeit benutzt; hier unabhängige Prüfung. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Geld/Zahlungsmittel | Geld im Alltag | Geldform (Münze, Schein, digital) muss nicht durch unterschiedliche Wurzeln unterschieden werden. |
 
 ### Gemeinsame Entscheidung für die weitere Arbeit
 
@@ -277,12 +370,211 @@ Semantische Bausteine, keine freigegebene Kompositumsyntax. Insbesondere juristi
 
 - Fachübergreifende Anwendungen vollständig erhalten, auch Mathematik, Logik, Naturwissenschaft, Technik, Gesellschaft und Alltag. Sprachbelege oben wurden in diesem Durchgang punktuell überprüft, übrige Anwendungsproben sind eigene semantische Tests; keine vollständige empirische Auswertung aller Sprachen.
 
+#### Konkreta – gemeinsamer Quellenkontext, Dateistand 07.12.2026
+
+Quelle: `Sammlung/Lexikon_Konkreta_7_12.md`. Die folgenden Überschriften und Hinweise sind Originalkontext; Verweise wie „oben“, „unten“ und „die folgenden“ beziehen sich auf die Originaldatei. Die datierten Fassungen bleiben getrennt; die Ablage entscheidet keine Wurzelfusion.
+
+**Lexikon der Konkreta**
+
+**Arbeitsstand 06.12.2026.** Eigenständiges Arbeitslexikon. Ein Eintrag beschreibt einen intuitiv identifizierbaren Gegenstandstyp, Stoff oder eine konkrete Struktur. Die Alltagsinstanz dient als Ausgangspunkt; die Definition erfasst den gemeinsamen typbestimmenden Kern. Beispiele sind deutsche und englische Gebrauchsweisen oder gekennzeichnete analoge Anwendungen, keine zusätzlichen Primitive. Ein Gegenstand behält seinen Typ bei Defekt oder sachfremder Verwendung. Eine bloße zufällige Eigenschaft einer Instanz definiert keinen Typ.
+
+**Status:** S = sicherer, ausdrücklich belegter Kern; B = überlieferter Kandidat bzw. Bestand mit noch unsicherer Definition; N = neuer Kandidat; P = Prüfregister/Spezialisierung ohne eigenständige Kandidatur. S besagt nicht, dass die Eigenständigkeit abschließend bewiesen ist. Keine neue verbindliche Grammatik oder automatische morphologische Paarung. Die thematischen Gruppen dienen lediglich der Übersicht. Schrägstriche in den Eintragsnamen bezeichnen Referenzglossen oder zu prüfende Zusammenfassungen, keine neuen Sprachzeichen.
+
+**Autorentscheidungen und Arbeitsstand – Elektrizität und Energie, 06.12.2026**
+
+Autor hat die Ergebnisse von Punkt 2 positiv bewertet und ihre Aufnahme nach erneuter Prüfung beauftragt. Die nachfolgenden Abgrenzungen präzisieren den Arbeitsstand; keine neue Grammatik und keine zusätzliche Wurzel für bereits abgedeckte Sachverhalte.
+
+**Prüfstatus:** Abstrakte Größen Energie, Widerstand, Ladung und Strom/Rate stehen bereits im allgemeinen Lexikon; hier nur Querverweise. Die genaue Ausdrucksform für geometrische Berührung, elektrische Leitfähigkeit als graduelle Größe und die funktionale Beschreibung einer Elektrode bleibt zu testen. Keine erfundene neue grammatische Regel.
+
+**Autorentscheidungen und Arbeitsstand – Musik und Akustik, 06.12.2026**
+
+Die Ergebnisse des Einzelvergleichs sind vom Autor positiv bewertet und werden in den Arbeitsbestand übernommen. Bereits vorhandene abstrakte Wurzeln bleiben Querverweise zum allgemeinen Lexikon; keine zweite Wurzel für denselben Kern. Stimme und Resonanz bleiben die im Vergleich vorgeschlagenen Kandidaten. Keine neue Grammatik.
+
+**Sprachvergleich: Kontrolle europäischer und neuzeitlicher Verzerrungen**
+
+Autoranforderung: Europäische und neuzeitliche Verzerrungen vermeiden. Bisherige Sprachbelege waren gezielt ausgewählt, keine ausgewogene Stichprobe; ihre Verbreitung ist nicht aus einzelnen Belegen ableitbar.
+
+Arbeitsverfahren (methodischer Vorschlag): Zunächst Satzkonstruktion/Bestandsabgleich; bei Bedarf Primitivprüfung mit prototypischer Speziallesart und intuitivem allgemeinem Kern, sonst Kompositum. Sprachbelege künftig genealogisch, geographisch, typologisch und zeitlich streuen. Deutsch/Englisch als Ausgangsglossen, nicht als unabhängige Bestätigung verwandter europäischer Lesarten. Bevorzugt mindestens fünf möglichst unterschiedliche natürliche Sprachen je vertiefter Prüfung, darunter mehrere außereuropäische Familien; historische Belege gezielt ergänzen. Esperanto/Lojban bei Bedarf als Konstruktionsvergleich, nicht als unabhängige natürliche Evidenz. Auswahl je nach Datenlage variieren (z. B. Türkisch, Japanisch/Koreanisch, Swahili, Māori, Quechua, Inuktitut, Navajo). Historisch z. B. Sumerisch, Akkadisch, Altägyptisch, klassisches Chinesisch, Sanskrit; historische Textsorten und moderne Übersetzungsglossen kritisch berücksichtigen. Keine fehlenden Belege als Beweis des Fehlens einer Bedeutung behandeln.
+
+- [CLICS⁴](https://clics.clld.org/): sprachübergreifende Kolexifikationen; Zahl der Familien und Areale stärker gewichten als bloße Zahl der Sprachen; Polysemie und Homophonie anhand Wörterbüchern/Korpus trennen.
+
+- [IDS](https://ids.clld.org/): vergleichbare begrifflich organisierte Wortlisten.
+
+- [WOLD](https://wold.clld.org/): Lehnwortgeschichte und mögliche Abhängigkeit von Belegen.
+
+- Historische Quellen: [DCCLT/ORACC](https://oracc.museum.upenn.edu/dcclt/intro/lexical_intro.html), [Thesaurus Linguae Aegyptiae](https://thesaurus-linguae-aegyptiae.de/).
+
+Ungewöhnliche, regionale, fachsprachliche, historische oder nur vereinzelt belegte Lesarten ausdrücklich markieren. Einzelbelege dienen als Anregung; gemeinsame Entlehnung, Verwandtschaft und Sprachkontakt begrenzen die Unabhängigkeit. Auch Gegenbeispiele und nicht gefundene Belege erfassen. Historische und außereuropäische Lesarten wurden für diesen Nachtrag noch nicht systematisch nacherhoben.
+
+**Autorbestätigung und Mehrfachbedeutungsprüfung – weitere Runde, 05.12.2026**
+
+**Autorbestätigung:** Die Kerne und Zusammenführungsansätze des unmittelbar vorhergehenden Durchgangs sind positiv bewertet und werden als Arbeitsstand übernommen: Erhebung (Hügel, Berg, Höcker, Beule, Buckel, Kuppe), Knopf (Knospe, Knubbel, Pickel), Klumpen (Knolle, Ballen, Gerinnsel), breiter Brei-/Pastenkern, Schleim/Gel, Wachs/Harz, Hülle einschließlich umgebender Stoffmasse sowie Feder als möglicher Energiespeicher/Antrieb. Auch die zuvor aufgeführten konkreten Kandidaten Regen, Ausschwitzung, Schmutz, Ecke und Matte bleiben im Arbeitsinventar; Rückstand und Nabel sind bereits S. Wo mehrere Zusammenführungen konkurrieren, ist noch keine einzelne Wurzelfusion oder Streichung beschlossen. Physikalisch-abstrakte Kerne (Impuls, Energie, Druck, Spannung, Widerstand, Dichte, Schwung, Trägheit, Reibung, Elastizität, Zähigkeit, Kapazität, Ladung) wurden ebenfalls positiv bewertet; Definitionen siehe `Sprache_Lexikon.md`, nicht doppelt als Konkreta führen. Temperatur-/Gewichtsregister bleiben gültig.
+
+**Weitere geprüfte Familien**
+
+Die folgenden 29 Prüfungen ergänzen vorhandene Definitionen oder ergeben Kandidaten. **E** = vorgeschlagene Erweiterung eines vorhandenen Kerns; **N** = neuer Kandidat; **P** = möglicher Zusammenschluss/Spezialisierung, zunächst keine zusätzliche Wurzel. Die Links belegen die referenzsprachlichen Lesarten; deutsche Arbeitsdefinitionen sind eigene Vorschläge. Kein Zwang, sämtliche Wörterbuchlesarten zusammenzufassen.
+
+**Priorität:** Ader, Glied/Gliederungsstelle, Stumpf und Lappen sind besonders interessante zusätzliche Prüfkandidaten; Hals/Engpass, Becken/Pfanne, Kern/Mark, Stamm/Abstammung und Grat/Kamm sind besonders produktive Erweiterungen. Keine neuen formalen Verknüpfungen eingeführt. Wörterbuchbelege aus Deutsch, Englisch, Französisch, Spanisch, Türkisch, Japanisch, Koreanisch, Finnisch, Russisch, Māori, Hawaiianisch und der vergleichenden austronesischen Forschung. Kein vollständiger Sprachen- oder Frequenzvergleich; die Kandidaten sind noch nicht durch Übersetzungsreihen validiert.
+
+**Autorentscheidungen und Mehrfachbedeutungsprüfung vom 05.12.2026 (späterer Stand)**
+
+**Verbindliches Entwicklungsverfahren: Referenzsprachen und produktive Mehrfachbedeutungen**
+
+Bei jedem Konkretum die prototypische Alltagsinstanz, Synonyme, benachbarte Begriffe, konventionelle Mehrfachbedeutungen und produktive Zusammensetzungen ermitteln. Zunächst Deutsch und Englisch, anschließend Spanisch und bei Bedarf weitere, auch genealogisch und typologisch entfernte Referenzsprachen (z. B. Französisch, Russisch, Niederländisch, Portugiesisch, Türkisch, Arabisch, Japanisch). Die Suche endet bei einem brauchbaren, intuitiven gemeinsamen Kern, nicht bei einer vorgeschriebenen Sprachanzahl. Wenn keine überzeugende Erweiterung gefunden wird, die Suche als vorläufig ergebnislos kennzeichnen. Etymologisch verwandte Lesarten, etablierte Metaphern, Fachanwendungen und Homonyme unterscheiden; die gemeinsame Wortform allein beweist weder einen gemeinsamen Kern noch die Notwendigkeit einer eigenen Wurzel. Besonders wertvoll sind wiederkehrende strukturelle oder funktionale Beziehungen über unterschiedliche Sachbereiche hinweg, wie französisch bouton (Knospe, Knopf, Pickel). Synonyme und konkrete Anwendungen explizit mitführen.
+
+Die Konkreta später nochmals auf möglichst breite, intuitive Kerne und Redundanzen prüfen. Allgemeine Bedeutung und übliche Speziallesart haben dieselbe Lautform; der Kontext entscheidet. Wenn erforderlich, präzisieren lexikalisierte Komposita den Typ. Keine neue Wurzel ausschließlich für die Bildung eines Kompositums. Ein eigenständiges häufiges Konkretum ist auch dann möglich, wenn kein produktiver zweiter Bedeutungsbereich gefunden wurde (z. B. biologische Lebensform); die Mehrfachbedeutungsprüfung ist ein Entwicklungsverfahren, keine universelle notwendige Zulassungsbedingung. Die folgenden Definitionsvorschläge begrenzen ihre jeweilige Reichweite durch Gegenproben; keine automatische Fusion bestehender Einträge.
+
+**Neu bestätigte Primitive (S)**
+
+Der Autor bestätigt Rückstand und Nabel ausdrücklich. Die obigen kurzen Definitionen sind weiter prüfbare Arbeitsdefinitionen; insbesondere Nabel/Nabe umfasst nicht unterschiedslos jedes Zentrum.
+
+**Positive Kandidaten und Erweiterungen (N, sofern nicht bereits Bestand)**
+
+**Nachprüfung der übrigen offenen Kandidaten**
+
+**Weitere produktive Verallgemeinerungen vorhandener Kerne**
+
+**Ergänzende Gegenproben: Stoffe und elastische Strukturen**
+
+Zusätzliche direkte Belege: [CNRTL pâte](https://www.cnrtl.fr/definition/p%C3%A2te), [glaire](https://www.cnrtl.fr/definition/glaire), [cire](https://www.cnrtl.fr/definition/cire), [gangue](https://www.cnrtl.fr/definition/gangue), [ressort](https://www.cnrtl.fr/definition/ressort), [Cambridge Japanisch–Englisch nebari](https://dictionary.cambridge.org/dictionary/japanese-english/%E7%B2%98%E3%82%8A), [JMdict nebari](https://www.japandict.com/%E7%B2%98%E3%82%8A). Für Kohle bleibt die eigenständige Alltagsstoffart offen; die ermittelten Kohletypen ergeben bislang keinen tragfähigen allgemeinen Nicht-Kohle-Kern. Kohle nicht nur wegen des Elementnamens festlegen.
+
+**Belege und Reichweite des Durchgangs**
+
+Gezielte Wörterbuchprüfung (keine vollständige Untersuchung jeder Sprache oder quantifizierte Prototypenerhebung). Direkt in diesem Durchgang erneut geprüft: [RAE residuo](https://dle.rae.es/residuo), [ombligo](https://dle.rae.es/ombligo), [sudor](https://dle.rae.es/sudor), [lluvia](https://dle.rae.es/lluvia); [CNRTL bouton](https://www.cnrtl.fr/definition/bouton), [mamelon](https://www.cnrtl.fr/definition/mamelon), [grumeau](https://www.cnrtl.fr/definition/grumeau), [nappe](https://www.cnrtl.fr/definition/nappe), [nœud](https://www.cnrtl.fr/definition/n%C5%93ud); [Larousse mamelon](https://www.larousse.fr/dictionnaires/francais/mamelon/48992); [Cambridge niederländisch knop](https://dictionary.cambridge.org/dictionary/dutch-english/knop), [lump](https://dictionary.cambridge.org/dictionary/english/lump), [spark](https://dictionary.cambridge.org/dictionary/english/spark), [flash of](https://dictionary.cambridge.org/dictionary/english/flash-of); [Duke Russian dictionary šiška](https://seelrc-iis.trinity.duke.edu/russdict/word.aspx?nWordID=387919); [Tangorin yama](https://tangorin.com/kanji/mountain), [katamari](https://tangorin.com/kanji/%E5%A1%8A); [Infopédia saliência](https://www.infopedia.pt/dicionarios/lingua-portuguesa/sali%C3%AAncia). Die japanischen Online-Lexika beruhen auf JMdict. Weitere Lesarten in der offenen Tabelle stammen aus dem vorherigen Durchgang bzw. normalem Sprachwissen und wurden nicht sämtlich neu verifiziert. Wo ein brauchbarer allgemeiner Kern nicht belegt ist, bleibt der Eintrag offen. Die vorgeschlagenen Zusammenführungen sind keine Streichungsentscheidungen.
+
+Gewicht, Temperatur und Impuls sowie weitere physikalisch-abstrakte Kerne: siehe `Sprache_Lexikon.md`, Autorpräzisierungen vom 05.12.2026. Abstrakte Größen werden hier nicht als Konkreta verdoppelt.
+
+**Autorentscheidungen vom 05.12.2026: Lebensgruppen, Lebensformen und breitere Konkreta**
+
+**Verbindlich:** Lebensgruppen und intuitive Lebensformen bilden die Grundwurzeln für den biologischen Wortschatz. Intuitive Grundtypen (z. B. Hund) werden vorzugsweise zweigliedrige lexikalisierte Komposita; spezielle Typen eher dreigliedrige. Die konkrete Bildung der Tier- und Pflanzennamen wird erst später untersucht. Keine zusätzlichen Wurzeln ausschließlich zur Bildung von Komposita einführen. Die biologische Rangfolge dient als Orientierung, nicht als obligatorisches Gliederungsschema.
+
+**Ausdrücklich bestätigte Primitive (S)**
+
+Die Autorformulierung „etc.“ ist nicht einzeln aufgelöst. Die folgenden naheliegenden weiteren Lebensgruppen/-formen sind deshalb als prioritärer Arbeitsbestand, noch ohne ausdrückliche Einzelbestätigung, geführt. Der Status dieser Tabelle und der ausdrücklich bestätigten Einträge hat Vorrang vor älteren Prüfregisterangaben.
+
+Diese Kerne sind intuitive Identifikationshilfen; typische Merkmale sind keine ausnahmslos notwendigen biologischen Kriterien. Die exakten Grenzen und mögliche allgemeinere Strukturlesarten bleiben Gegenstand späterer Untersuchungen.
+
+**Verbindliche Strategie für einen späteren Verallgemeinerungsdurchgang**
+
+Der Autor möchte die Konkreta noch allgemeiner fassen, da lexikalisierte Komposita bei unklarem Kontext die konkrete Spezialbedeutung festlegen können. Allgemeine Bedeutung und konventionelle Speziallesart behalten dieselbe Lautform; der Kontext entscheidet. Zunächst den möglichst breiten, intuitiv zusammenhängenden Kern suchen, dann die häufigste Alltagslesart bestimmen. Wenn für eine konkrete Aussage der Kontext nicht genügt, ein eindeutig festgelegtes Kompositum verwenden. Keine neuen Primitive nur als Motivationsgeber eines Kompositums. Eine Kompositabildung darf eine spezifische Bedeutung konventionell festlegen, auch wenn ihre Teile keine wissenschaftlich vollständige Definition ergeben. Keine pauschale Streichung oder ungeprüfte Überdehnung vorhandener Kerne; den späteren Durchgang anhand konkreter Übersetzungen durchführen.
+
+**Stoffkerne: Blut/Nährmedium und Harz/Klebstoff**
+
+**1. Überlieferte Konkreta**
+
+**Sicherer Kern**
+
+**Bisherige Kandidaten und unsicher definierter Bestand**
+
+Die bisher positiv bewerteten konkreten Kerne wurden im älteren Lexikon ausdrücklich als Kandidaten geführt. Körper und Verschluss sind überlieferter Bestand, ihre Definitionen sind noch unsicher. Bei Fenster, Hammer, Himmel und Nahrung sind Autorpräzisierungen berücksichtigt, ohne die offenen Grenzen zu verschweigen.
+
+**Überlieferte Stoff- und Funktionslesarten (Querverweise, keine zusätzlichen Primitive)**
+
+Weitere historische Beispieltypen (Lampe/Kerze, Schild/Monitor, Tasche/Fahrzeug, Haus, Buch/Stift, Regenschirm, Kühlmittel, Reinigungsmittel, Kleidung, Spielzeug, Nahrung, Arbeiter usw.) waren Funktions- bzw. Strukturkonstruktionen, keine bestätigten eigenständigen Konkreta-Primitive. Sinnvolle übergreifende Typen werden nachfolgend geprüft; die ursprünglichen Glossen erhalten dadurch keinen höheren Status.
+
+**2. Neue Kandidaten: Körper und Körperteile**
+
+Die eigenständigen Einträge in diesem Abschnitt sind N. Anatomische Unterarten, die sich bereits durch Ort/Teil plus einen vorhandenen Kern unterscheiden lassen, sind in der letzten Spalte zusammengefasst. Metaphorische Gebrauchsweisen werden nur übernommen, wenn der konkrete Struktur- oder Funktionskern erhalten bleibt.
+
+**Weitere anatomische Spezialisierungen ohne neuen allgemeinen Kern:** Stirn (obere Gesichtsfläche), Kinn (unteres Ende des Gesichts), Schläfe (seitlicher Kopfbereich), Nacken (hinterer Hals), Kehle (vorderer/innerer Halsbereich), Lid (beweglicher Augenverschluss), Augenbraue/Wimper (Haar am Auge), Gaumen (obere Mundbegrenzung), Zäpfchen (kleiner endständiger Fortsatz), Handgelenk/Knöchel/Knie/Ellenbogen (lokalisierte Gelenke), Daumen/Zeh (spezifizierte Finger), Becken (unterer tragender Rumpf), Gesäß (hinterer unterer Rumpf), Brustwarze (kleiner Fortsatz an der Brust), Nabel (Spur der früheren Verbindung), Gefäße/Arterien/Venen (Kanäle mit Richtung und Funktion), Leber (Stoffwechselorgan), Milz (spezielles Organ), Blase (dehnbares Gefäß), Gebärmutter (Gefäß/Entwicklungsorgan), Hautporen (kleine Öffnungen). Diese Lesarten sind wichtig für spätere Übersetzungsproben; sie sind noch keine nachgewiesenen eigenen Primitive. Anatomische Eindeutigkeit ggf. durch Lage und charakteristische Funktion spezifizieren.
+
+**3. Neue Kandidaten: Pflanzen, Lebewesen und Wachstumsstrukturen**
+
+**4. Neue Kandidaten: Natur, Stoffe, Formen und räumliche Strukturen**
+
+**5. Neue Kandidaten: Werkzeuge, technische und gebaute Strukturen**
+
+Hier stehen produktive Grundtypen mit mehreren Alltagsinstanzen im Vordergrund. Gerätearten, die lediglich ihre spezielle Verwendung bezeichnen, werden nicht automatisch zu Primitiven.
+
+**6. Prüfregister: naheliegende Spezialisierungen und noch unzureichend definierte Typen (P)**
+
+Diese Einträge werden mitgeführt, damit die semantischen Bereiche nicht verlorengehen. Sie zählen nicht als eigenständige neue Primitivkandidaten; ihre mögliche Zerlegung oder genauere Abgrenzung hat Vorrang. Insbesondere Mensch, Tier, Pflanze und Pilz sind wichtige Alltagsreferenzen, doch die bisherigen intuitiven Kriterien reichen zur biologischen Typdefinition noch nicht aus.
+
+**7. Konsolidierung und Grenzen**
+
+- **Vorrangige neue, besonders produktive Kandidaten:** Kopf, Rumpf, Arm, Hand, Fuß, Hals, Zahn, Zunge, Kiefer, Flügel, Schwanz, Faser, Skelett/Rahmen, Stiel, Stamm, Wurzel, Blatt, Kern, Schicht, Kante, Spitze, Stab, Faden, Ring, Kette, Tropfen, Blase, Welle, Strahl, Grube, Insel, Rad, Achse, Griff, Feder, Ventil, Trichter, Schiene, Brücke, Speicher, Zeichen, Spur, Sensor. Das ist eine Prüfreihenfolge, keine neue Freigabestufe. Die übrigen Einträge sind vorläufige Kandidaten; Spezialisierungen und unzureichend definierte Typen stehen gesondert im Prüfregister. Keine künstliche Mindestanzahl.
+
+- **Naheliegende Zusammenschlüsse:** Haut/Rinde → Schale/Hülle; Ohr/Auge → Sensor mit Sinnesmodalität, falls keine praktische Notwendigkeit zur Kurzform; Flosse → Flügel; Sehne → Strang + Zugübertragung; Nerv → Kanal + Information; Niere → Filter mit Stoff-/Regulationsbezug; Herz → Pumpe; Muskel → Motor/Aktor; Tür → Verschluss; Tasche → Gefäß/Hülle; Batterie → Speicher; Tunnel → Kanal. Diese Ersetzungen sind semantische Arbeitshypothesen, keine bereits bewiesenen grammatischen Ableitungen.
+
+- **Typ und Instanz:** Ein defektes Auge bleibt Auge; ein defekter Hammer bleibt Hammer. Ein als Briefbeschwerer verwendeter Hammer ist in dieser konkreten Instanz zusätzlich Beschwerer. Seine Masse allein definiert kein Hammersein. Ebenso ist ein Arm kein Bein bloß weil er sich vorübergehend abstützt; eine als Stütze konstruierte Gliedstruktur kann dagegen beide relevanten Typkerne erfüllen.
+
+- Keine Spezialbegriffe aus Tests als bestätigte Primitive importiert. Keine der elf abstrakten Neuvorschläge des Work-Durchlaufs (Kontakt, Suche usw.) wurde hier übernommen. Auch bereits verwendete Konkreta-Platzhalter sind nicht automatisch Bestand.
+
+- Die Sammlung ist ein erster breit angelegter Durchgang. Tier-/Pflanzentaxonomie, eng medizinische Anatomie, bestimmte Stoffarten und Geräteklassifikationen sind nicht vollständig erschlossen. Die Kandidaten sind nicht einzeln durch A/B/C-Übersetzungsproben oder empirische Merkmalsbefragungen abgesichert. Grenzfälle sind im Eintrag sichtbar; eine fehlende Generalisierung wird nicht durch künstliche Metaphern erzwungen.
+
+**Quellen und Vorgehen**
+
+Bestandsabgleich: `Sprache_Lexikon.md` (Körper, Öffnung, Verschluss, konkrete Kerne Netz–Nahrung, Gefäß und Stoff-/Funktionsbezüge), `Lexikon.md` (Abschnitt Konkrete Kerne und bisherige Kandidaten), `Sprachsystem_Lexikon_v1.md` (positiv bewertete Kandidaten), `Sprache_Lexikon_neu.md` (experimentelle Fassung), `Sprache_Sprachsystem.md`, `Sprache_Ergaenzungsdokument.md` (§1.2, 4.4–4.5), `Konzept.md`, `Kandidaten.md`, `UEBERSICHT_Transkript_korrigiert.md`, `Plansprache_Transkript_nachgeprueft.txt`, `Sprache_Ideensammlung_und_Skalentests.md`, Nachträge vom 03., 04. und 05.12.2026 sowie `Sprache_Semantische_Definitionsraeume.md`. Der überlieferte Status hat Vorrang vor späteren bloßen Beispielverwendungen. Der experimentelle Weg-Kandidat ist bereits in `Sprache_Lexikon_neu.md` dokumentiert und wird separat vom sicheren Bestand geführt.
+
+Alltagssprachliche Orientierung: deutsche und englische Komposita/Mehrfachbedeutungen sowie eigene struktur- und funktionsbezogene Grenzproben. Stichproben zum Kopf/Bein und Rücken: [Duden Kopf](https://www.duden.de/rechtschreibung/Kopf), [Duden Bein](https://www.duden.de/rechtschreibung/Bein), [ZDL Kopf](https://www.zdl.org/?q=Kopf), [engl. head (Wiktionary)](https://en.wiktionary.org/wiki/head), [Cambridge leg](https://dictionary.cambridge.org/dictionary/english/leg?topic=the-legs-and-feet-of-non-human-animals), [Cambridge spine](https://dictionary.cambridge.org/de/worterbuch/englisch/spine?topic=books-and-parts-of-books). [Database of Semantic Shifts: Body Parts → Parts](https://datsemshift.ru/compare_taxons?tag_name1=Body+Parts&tag_name2=Parts) als Hinweis auf weitere Vergleichsmöglichkeiten. Nicht alle Wörterbuchvolltexte waren abrufbar; die übrigen Gebrauchsbeispiele beruhen auf allgemeinem Sprachwissen und eigenen Prüfanalogien. Diese sind keine Behauptung über empirische Häufigkeit. Merkmalserhebungen nach dem Nachtrag vom 05.12. sind ein späterer Prüfweg, hier nicht durchgeführt.
+
+**Zweiter Entwicklungsdurchgang**
+
+**Autorentscheidung:** Der Autor befürwortet die Konkreta-Entwicklung der ersten Runde und die vorgeschlagenen Zusammenführungen. Insbesondere die Familien Schale/Hülle–Haut/Rinde, Herz/Pumpe, Muskel/Aktor, Gehirn/Steuerzentrum, Haar/Faser, Kiefer/Klemmbacke und Skelett/Rahmen bilden die Arbeitsgrundlage für die weitere Erschließung. Die Zustimmung gilt dem Ansatz und den Zusammenführungsrichtungen; die exakte Definition, vollständige Ersetzbarkeit in allen Rollen und endgültige lexikalische Festlegung bleiben Gegenstand weiterer Prüfung. Die Status S, B, N, P bleiben erhalten.
+
+**Entwicklungsziel:** Eine im Alltag und in fachlichen Situationen vollständig verwendbare Sprache. Typen sind so zu definieren, dass die intuitive Referenz erhalten bleibt und sinnvolle struktur- oder funktionsgleiche Instanzen eingeschlossen sind. Ein beschädigter Gegenstand bleibt seinem Typ zugehörig. Zufällige Nutzung einer Instanz, bloße Homonymie und beliebige metaphorische Assoziation rechtfertigen keine Ausweitung. Konkreta dürfen auch stoffliche oder biologische Arten bezeichnen, deren typbestimmende Merkmale nicht allein über Form und Zweck erfasst werden können. Für solche Arten keine künstliche Generalisierung erzwingen. Die folgenden Vorschläge sind N, soweit nicht ausdrücklich P (Prüfregister) oder Erweiterung eines vorhandenen Kerns.
+
+**Umfang der Runde 2:** 85 neue Arbeitskandidaten (N), 39 Prüfregistereinträge (P, einschließlich häufiger Referenzen und möglicher Spezialisierungen) und 4 ausdrücklich gekennzeichnete Erweiterungen vorhandener Kerne. Die Prüfregistereinträge zählen nicht als unabhängige Primitive.
+
+**8. Stoffe, Stoffformen und stoffliche Produkte**
+
+**9. Landschaft, natürliche Anordnungen und Aufenthaltsräume**
+
+**10. Bauliche Anordnungen und Alltagsorte**
+
+**11. Mechanik, Verbindungen und formgebende Werkzeuge**
+
+**12. Wahrnehmbare Information, Kennzeichnung und transportierbare Einheiten**
+
+**13. Biologische Arten und sehr häufige Alltagsreferenzen: gesondertes Prüfregister (P)**
+
+Biologische Artbegriffe sind für eine funktionierende Sprache unerlässlich, aber eine verallgemeinerte Körperform oder Aufgabe erfasst sie oft unzureichend. Die nachfolgenden Referenzen werden nicht als neue unabhängig bestätigte Primitive gezählt. Art-/Abstammungsbezug ist ein möglicher Definitionsweg; eine aus den vorhandenen Primitiven eindeutig ausführbare Klassifikationsregel liegt noch nicht vor. Die Prototypen werden mitgeführt, damit die Weiterentwicklung nicht nur mechanische Strukturen abdeckt.
+
+**14. Zusammenführungen und Schwerpunktprüfung nach Runde 2**
+
+**15. Alltagsabdeckung und nächste Definitionsgrenzen**
+
+- **Wasser trinken, Brot kaufen, ein Messer benutzen, einen Topf auf einen Herd stellen:** Wasser und Brot sind stoffliche Referenzen; Gefäß, Schneide, Platte, Nahrung, Feuer/Wärme liefern Struktur- und Funktionsbausteine. Herd als Wärmequelle + tragende Arbeitsfläche prüfen. Konkreta allein lösen weder Essen/Trinken noch Kauf/Zahlungsrichtung.
+
+- **Im Bett schlafen, in einer Schule lernen, im Krankenhaus behandelt werden:** Bett/Raum/Funktionsort sind beschreibbar. Die genaue Übersetzung benötigt bestehende Wachheit/Information/Folge und gegebenenfalls Modalität; Schlaf und Schule als neue selbständige Wurzeln werden dadurch nicht bewiesen.
+
+- **Eine Karte lesen, eine Datei übertragen, mit einem Schlüssel ein Schloss öffnen:** Karte/Datei/Zeichen und Schlüssel/Verschluss decken Gegenstandstypen ab. Wahrnehmung, Information, Durchgang sowie Verursachung der Passagemöglichkeit decken Teile der Vorgänge. Ein Quellen-/Empfängerbezug und Referenzbindung bleiben gesonderte Aufgaben.
+
+- **Einen Stecker in eine Buchse stecken, mit einem Hebel eine Last heben, einen Reifen flicken:** Die konkreten Rollen und Formbezüge sind durch die neuen Kandidaten unterscheidbar. Die genaue Einbettung des Gegenstands in die Aufnahme bzw. die Veränderung des Zustands muss grammatisch prüfbar sein.
+
+- **Hund und Katze unterscheiden, Gemüse und Obst kaufen:** Die Unterscheidung ist alltagssprachlich häufig und darf nicht durch beliebig breite Gestaltdefinitionen verloren gehen. Natürliche Arten sowie produkt-/zweckgebundene Lebensmittelkategorien brauchen einen eigenen, möglichst wirtschaftlichen Klassifikationsansatz. Die biologische Systematik ist keine Voraussetzung für jede Alltagsäußerung; sie liefert jedoch Gegenproben zu intuitiven Definitionen.
+
+- **Abdeckung statt Wortzahl:** Die neuen Kerne bilden ein Arbeitsinventar. Es ist keine vollständige Sprache und kein Beweis der Eigenständigkeit aller Einträge. Keine Änderungen am bestätigten Sprachsystem; keine neuen abstrakten Work-Primitive übernommen. Die nächsten Qualitätsprüfungen müssen konkrete Übersetzungslücken aufdecken, nicht willkürlich weitere Benennungen vermehren.
+
+**Sprachliche Grundlage der Runde 2:** Deutscher/englischer Alltagsgebrauch, gezielte Analogien und Abgrenzungen am vorhandenen Lexikon. Wörterbuchstichproben: [bed](https://dictionary.cambridge.org/dictionary/english/bed), [socket](https://dictionary.cambridge.org/dictionary/english/socket), [patch](https://dictionary.cambridge.org/dictionary/english/patch), [mould](https://dictionary.cambridge.org/dictionary/english/mould), [field](https://dictionary.cambridge.org/dictionary/english/field), [cell](https://dictionary.cambridge.org/dictionary/english/cell). Die Wörterbücher stützen exemplarisch die gebräuchlichen Lesarten, nicht die hier vorgeschlagenen gemeinsamen Definitionen. Keine umfassende empirische Nennungsstudie und keine vollständige individuelle A/B/C-Übersetzungsvalidierung durchgeführt. Bei als Erweiterung oder P gekennzeichneten Zeilen keine zusätzliche Kandidatenwurzel zählen; bei ausdrücklich genannten Zusammenführungsrisiken den Kern als Arbeitskandidat erhalten, ohne Dopplung verbindlich festzuschreiben.
+
+**16. Allgemein–Spezial-Beziehungen (Autorpräzisierung 05.12.2026)**
+
+**Bestätigt:** Ein Primitiv kann einen allgemeinen typbestimmenden Kern und eine konventionelle, alltagsrelevante Speziallesart besitzen (Flüssigkeit → Wasser). Speziallesarten gehören zum Primitivlexikon; sie bilden keine vierte Klasse unabhängiger Grundwurzeln. „Spezialinstanz“ meint hier eine spezifische Art bzw. Lesart, keinen einzelnen Gegenstand. Die allgemeine Bedeutung bleibt nutzbar. **Autorpräzisierung:** Allgemeine und spezielle Lesart haben dieselbe Lautform; die Unterscheidung erfolgt ausschließlich aus dem Kontext. Keine lautliche Kennzeichnung oder eigene Ableitungsform vorsehen. Die ursprüngliche Statuskennzeichnung der Kerne bleibt erhalten. Die unten aufgeführten weiteren Beziehungen sind Kandidaten, keine bestätigten Zusammenlegungen.
+
+**Abgleich des gesamten Konkreta-Lexikons (Runden 1 und 2)**
+
+Bevorzugt werden sehr häufige, intuitive Prototypen, für die keine zusätzliche unabhängige Wurzel nötig erscheint. Ein englisches oder deutsches Polysem allein ist kein ausreichender Grund; die Speziallesart muss vom allgemeinen Kern tatsächlich erfasst sein. Wo mehrere gleich plausible Speziallesarten konkurrieren, keine willkürliche automatische Zuordnung erzwingen.
+
+**Prüfresultat:** Die wichtigsten zusätzlichen Allgemein–Spezial-Beziehungen liegen bei Stoffen, Himmelskörpern und den bereits breit definierten Körper-/Funktionsstrukturen. Die Liste enthält bewusst auch Konflikte und Abgrenzungen, um unkontrollierte Mehrdeutigkeit zu vermeiden. Viele Prototypen sind bereits in den Definitionen enthalten; hier geht es um deren mögliche konventionelle Benennung mit derselben Wurzel, keine neuen Primitive. Für übrige Einträge wurde keine zusätzliche eindeutige alltagsdominante Speziallesart festgelegt. Weitere Beispiele wie Eis (Wasser + Festigkeit), Batterie (Speicher + Energie), Schule (Ort + Lernen) und Fisch werden im neuen `Lexikon_Komposita.md` geprüft. Kodierung von Zahlen, Farbe und Chemie ist ein eigener Entwicklungsbereich; alltagssprachliche Spezialnamen können parallel dazu existieren.
 
 ## Modell, Referenz und Zuordnung
+
+#### Gemeinsame Angaben – Konkreta, Stand 07.12.2026
+
+| Familie | Vorschlag für einen gemeinsamen Kern / verbleibende Trennung |
+|---|---|
+| Bild – Karte – Modell – Schablone – Gussform – Stempel | Strukturübertragung: Bild stellt wahrnehmbare Merkmale dar, Karte erhält räumliche Beziehungen, Modell ausgewählte Eigenschaften, Schablone/Gussform/Stempel erzeugen oder prüfen eine entsprechende Gestalt. Darstellung und tatsächliche Erzeugung getrennt halten. |
 
 ### Modell / Muster / Vorlage (E)
 
 **Kern:** Etwas, das ausgewählte Eigenschaften einer anderen tatsächlichen oder möglichen Struktur wiedergibt oder für deren Erzeugung vorgibt. Miniaturhaus, Schnittmuster, Bauplan, Prototyp, Vorbild, Modellorganismus, Simulation, Geschäftsmodell, mathematisches Modell, Formelschema. Māori *tauira* (Modell, Muster, Beispiel, Probe, Vorlage); finnisch *malli* (Modell, Muster, Vorlage). Ein bloß ähnlicher Gegenstand ist kein Modell. Darstellung und Erzeugung unterscheiden; Schablone, Gussform, Bild und Karte nicht automatisch streichen. Ein Bauplan kann vor dem Gegenstand existieren. Test: `Haus_Modell:Holzkörper` (Holzkörper bildet Haus nach); `Modell_Material:Holz` (Nachbildung aus Holz); `Ich_Mittel:Modell` (ich verwende eine Nachbildung/Vorlage). Modellrolle Haus→Nachbildung experimentell, keine neue Rollenregel.
+
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Modell | Abgrenzbare Struktur, deren ausgewählte Eigenschaften oder Beziehungen diejenigen eines anderen Gegenstands oder Systems gezielt wiedergeben. | Modellhaus, anatomisches Modell, Computermodell, prototype/model. Kann dreidimensional, bildlich oder informationsstrukturell sein. Bloße Ähnlichkeit ohne Darstellungsbezug genügt nicht. |
 
 ### Referenz / Maßstab (N)
 
@@ -324,6 +616,12 @@ Semantische Bausteine, keine freigegebene Kompositumsyntax. Insbesondere juristi
 
 **Erweiterter Kern:** Richtungsbeziehung zweier von einem gemeinsamen Bezugspunkt ausgehender Ausrichtungen; konkrete Spezialinstanz Ecke als Zusammenlauf unterschiedlich gerichteter Begrenzungen. Zimmerecke, aufgeklappte Schere, Gelenkstellung, Spreizung, Abzweigung, Neigung relativ zu einer Referenzrichtung, geometrischer Winkel. Japanisch 角 (*kaku*: Winkel/Ecke/Horn; Lesungen und Register unterscheiden), arabisch *zāwiya* (Ecke/Winkel). `Gelenk_Ecke:90°` experimentell; autorvorgeschlagene kontextuelle Kurzform `Gelenk_Möglichkeit:90°`, analog `x_Möglichkeit:5`. Präziser mathematischer Winkel über lexikalisiertes Kompositum Ecke + Menge prüfen (keine neue Kompositumsnotation). Spitze ist nicht jeder Winkel; Ort/Position und Konfiguration sind bereits vorhanden.
 
+#### Stand 07.12.2026 – Konkreta
+
+| Kern | Definition | Synonyme und Speziallesarten; Abgrenzung |
+|---|---|---|
+| Ecke / Winkelstelle | Örtlicher Zusammenlauf unterschiedlich gerichteter Begrenzungen. | Ecke, Winkel, Eckpunkt, Zimmerecke, Einwinkelung, Nische, corner; ein Winkelwert ist eine abstrakte Größe, die Ecke ein geometrischer Bereich. Knick ist Richtungswechsel einer Bahn, Kante länglicher Zusammenlauf von Flächen. |
+
 ## Weitere Lösungen ohne zusätzliche Wurzel vorläufig
 
 - Spielraum, Freiheit im Sinne von Realisierbarkeit: Möglichkeit und Bereich/Quantifizierung; konkrete Bereichsbindung testen. Keine Gleichsetzung physischer Möglichkeit und Erlaubnis.
@@ -335,8 +633,13 @@ Semantische Bausteine, keine freigegebene Kompositumsyntax. Insbesondere juristi
 
 Alle neuen Rollenlesarten sind Testmaterial, nicht verbindliche Grammatik. Die genannten fremdsprachlichen Lesarten sind Recherchehinweise aus dem bisherigen Chat; die fachübergreifenden Anwendungen sind semantische Prüfproben, keine Behauptungen über alle Referenzsprachen.
 
-
 ## Zeichen und festgehaltene Inhalte
+
+#### Gemeinsame Angaben – Konkreta, Stand 07.12.2026
+
+| Familie | Vorschlag für einen gemeinsamen Kern / verbleibende Trennung |
+|---|---|
+| Zeichen – Schrift – Etikett – Beleg – Siegel – Dokument | Zeichen verweist; Schrift ordnet sprachliche Zeichen; Etikett bindet an Instanz; Dokument hält zusammengehörige Information; Beleg/Siegel dienen einer überprüfbaren Geltung. Wahrheit ist nicht vorausgesetzt. Spezifikation von Zeichen/Information/Funktion vorrangig testen. |
 
 ### Zeichen / Spur / Signal / Merkmal / Indiz (E)
 
@@ -344,11 +647,28 @@ Alle neuen Rollenlesarten sind Testmaterial, nicht verbindliche Grammatik. Die g
 
 **Positionsproben:** A `Zeichen_Farbe:Rot` – das betrachtete Warnzeichen ist rot. B `Feuer_Zeichen:Rauch` – Rauch deutet auf Feuer hin; `Krankheit_Zeichen:Fieber` – Krankheit äußert sich durch Fieber; `Tiger_Zeichen:Streifen` – Tiger zeichnet sich durch Streifen aus. C `Ich_Wahrnehmung:Zeichen` – ich nehme ein Anzeichen wahr. Aktives Kennzeichnen: `Ich_Folge:Weg_Zeichen` – ich bringe Zeichen zur Kennzeichnung des Wegs hervor. B-Rolle: A ist der durch das Merkmal angezeigte/charakterisierte Bezug, C das betreffende Merkmal. Keine Umkehrung ohne entsprechende Konstruktion. Alle neuen Rollenproben experimentell.
 
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Zeichen / Marke | Wahrnehmbare unterscheidbare Form oder Stelle, die konventionsgemäß auf einen Inhalt, Zustand oder Bezug verweist. | Buchstabe, Wegzeichen, Symbol, Markierung, sign. Eine natürliche Spur kann Information liefern ohne Konvention; Spur separat. |
+| Spur | Materielle oder erkennbare Folge früherer Anwesenheit, Bewegung oder Tätigkeit, die Rückschlüsse auf ihren Ursprung erlaubt. | Fußspur, Reifenspur, Kratzspur, trace, digitale Spur. Spur als Fahrbahn ist Weg/Schiene; Abdruck als spezifische Form der Spur. |
+
 ### Dokument / Aufzeichnung / Inschrift (E)
 
 **Kern:** Festhaltung eines Inhalts in einer dauerhaft oder wiederholt zugänglichen Form. Alltagsinstanzen: Einkaufszettel, Foto, Tonaufnahme, Urkunde, Notiz, Zeichnung; Technik: Messprotokoll, Datenaufzeichnung, Programmcode; Wirtschaft: Buchung, Beleg; Biologie: gespeicherte genetische Information als Prüfanwendung. Dokument betont den festgehaltenen Inhalt bzw. die abgegrenzte Aufzeichnung, Speicher dessen zeitliche Verfügbarkeit, Datei die technische Handhabbarkeit. Wahrheit und amtliche Geltung sind nicht vorausgesetzt. Vorhandenes Dokument erweitern, keine neue Wurzel Aufzeichnung. Māori *tuhi* (schreiben, zeichnen, aufzeichnen), chinesisch *wén* (Muster, Schrift, Literatur; historische Register unterscheiden). Sanskrit *sūtra* (Faden, Lehrsatz, Lehrtext) als Strukturvergleich, kein Fusionsbeweis.
 
 **Positionsproben:** `Dokument_Material:Papier` – Aufzeichnung auf Papier (Material des Trägers); `Papier_Dokument:Information` – Papier hält Information fest; `Kamera_Dokument:Optik` – Kamera hält optische Erscheinung fest (verbale Lesart erproben, bloße Fähigkeit und tatsächliches Aufzeichnen unterscheiden); `Ich_Mittel:Dokument` – ich verwende eine Aufzeichnung. `Ich_Dokument:Musik` – ich habe eine Musikaufzeichnung, kein Aufzeichnungsvorgang behauptet; `Ich_Folge:Dokument` – ich erstelle eine Aufzeichnung. Die direkte B-Lesart „festhalten“ darf nicht unbemerkt zwischen Träger, Urheber und Vorgang wechseln. Eine Aufzeichnung kann vorhanden sein, ohne gerade erzeugt zu werden.
+
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Buch / Trägerseite | Zusammenhängende, geordnet zugängliche Folge von Flächen, auf denen Information dauerhaft dargestellt werden kann. | Papierbuch, Heft, e-book als geordnete Seiten. Buch nicht jede Datei oder jeder Speicher. Einzelne Seite über Blatt/Fläche + Information; als Primitiv fraglich. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Dokument | Abgrenzbare, dauerhaft oder wiederholt zugängliche Zusammenstellung aufgezeichneter Information mit bestimmbarer Einheit. | Schriftstück, digitales Dokument, Urkunde, Aufnahme. Buch ist ein geordnetes Mehrseitenformat; Datenspeicher hält Information allgemein. Ein Dokument muss nicht wahr oder amtlich sein. |
 
 ### Schrift / Schreiben / Text (E/P)
 
@@ -359,6 +679,64 @@ Alle neuen Rollenlesarten sind Testmaterial, nicht verbindliche Grammatik. Die g
 #### Frühere Prüfidee aus Punkt_9_2 – aktive Kurzform verworfen
 
 **Positionsproben:** `Schrift_Farbe:Rot` – Schrift ist rot; `Papier_Schrift` – auf dem Papier befindet sich Schrift; `Ich_Wahrnehmung:Schrift` – ich nehme Schrift wahr (Verstehen nicht vorausgesetzt). `Ich_Folge:Schrift` – ich schreibe/erzeuge Schrift; `Ich_Folge:Papier_Schrift` – ich beschreibe Papier. Direkte aktive Kurzform `Ich_Schrift` = ich schreibe als Prüfidee, noch nicht beschlossen; Schreibender und Schriftträger dürfen nicht durch einen willkürlichen Wechsel der B-Rolle gleichgesetzt werden. Schreiben kann über Folge sicherer zerlegt werden; Lesen verlangt Erfassung des Inhalts. Keine passive Grundlesart „ich bin gezeichnet/beeinflusst“ allein wegen einer deutschen Verbform. Autorregel: keine eigenen Passivprimitive; Folge/Ursache und Rollenperspektive nutzen.
+
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Schrift | System dauerhaft oder wiederholt darstellbarer Zeichen, das sprachliche Information durch eine geordnete Zeichenfolge zugänglich macht. | Handschrift, Druckschrift, Brailleschrift, writing. Bild und Zeichen sind allgemeiner; Schrift muss nicht optisch sein. Schriftart ist Darstellungstyp. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Schrift | Handschrift | Schrift ist breiter als ihre manuelle Erzeugung. Kandidat, kein zwingender Default. |
+
+### Datei / Dateneinheit (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Datei / Dateneinheit | Als eine handhabbare Einheit abgegrenzter Bestand gespeicherter Information in einem Informationssystem. | Textdatei, Bilddatei, Tondatei, file. Dokument betont zusammengehörigen Inhalt, Datei dessen technische Handhabbarkeit. Datei kann auch ausführbare Anweisungen enthalten. |
+
+### Etikett / Schild (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Etikett / Schild | An einem bestimmten Gegenstand oder Ort angebrachtes sicht- oder wahrnehmbares Informationselement zu dessen Kennzeichnung. | Namensschild, Preisschild, Flaschenetikett, label/tag. Zeichen ist die Informationseinheit; Etikett betont die Zuordnung zur bezeichneten Instanz. Warnschild kann auf einen anderen Bezugsbereich verweisen. |
+
+### Beleg / Nachweisobjekt (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Beleg / Nachweisobjekt | Abgrenzbarer Informationsträger oder identifizierbares Zeichen, dessen vorgesehene Funktion die Dokumentation oder Überprüfung eines bestimmten Sachverhalts ist. | Kassenbon, Zeugnis, Eintrittsnachweis, Quittung, receipt. Ein falscher Beleg erfüllt seine Beweisfunktion nicht, bleibt seiner beabsichtigten Typzuordnung nach Beleg. Bloße Wahrheit oder Information genügt nicht. |
+
+### Siegel (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Siegel | An einer Struktur oder einem Dokument angebrachte kennzeichnende oder verbindende Markierung, die Unversehrtheit oder Authentizität anzeigen soll. | Wachssiegel, Plombe, amtliches Siegel, seal. Dichtung verhindert Stoffpassage; Siegel macht Veränderung erkennbar oder bestätigt Zuordnung. Stempel erzeugt ggf. ein Siegel. |
+
+### Paket / Packstück (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Paket / Packstück | Zusammengefasste, als Einheit handhabbare Menge von Inhalt, die für Aufbewahrung, Beförderung oder Übergabe abgegrenzt wurde. | Postpaket, Warenpaket, Datenpaket, package. Bündel betont parallele oder eng zusammengefasste Elemente; Paket die handhabbare Übergabeeinheit. Leere Verpackung ist Hülle/Gefäß. |
+
+### Flicken (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Flicken | Lokal auf oder in eine bestehende Struktur eingefügtes Materialstück, das eine begrenzte Beschädigung, Lücke oder Schwäche beheben soll. | Hosenflicken, Reifenflicken, Reparaturpflaster, patch. Softwarepatch als Reparaturanalogie; kleiner Landfleck ohne Reparaturabsicht gehört zu Fläche/Fleck. |
+
+### Fleck (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Fleck | Örtlich abgegrenzter Abschnitt, der sich durch Farbe, Material oder eine andere wahrnehmbare Oberflächeneigenschaft von seinem Umfeld abhebt. | Schmutzfleck, Farbfleck, Hautfleck, Lichtfleck, spot/patch. Absicht und Substanzauftrag optional; Flicken ist Reparaturelement. Zeichen hat eine Verweisfunktion. |
+
+### Maske (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Maske | Auf einem Körper oder Informationsausschnitt angeordnete Abdeckung bzw. selektive Begrenzungsstruktur, die bestimmte Merkmale verbirgt oder nur bestimmte Bereiche wirksam werden lässt. | Gesichtsmaske, Atemschutzmaske, Lackiermaske, Bildmaske, mask. Filter selektiert einen Durchgang; Maske selektiert sichtbare/zugängliche Flächen. Eingabemaske als Schnittstellenanalogie prüfen. |
 
 ## Information und Übertragung
 
@@ -391,6 +769,12 @@ Keine neue Definition: Sprache_Lexikon_neu.md führt den experimentellen Kandida
 ### Stimme (vorhandener Kandidat; Präzisierung als Prüfkern)
 
 Stimme bereits unter Punkt 1 als Kandidat definiert: einem Individuum oder einer eigenständigen Quelle zuordenbarer wahrnehmbarer Ausdruck bzw. Beitrag. Präzisierter konkreter Prüfkern: **einer Quelle zuordenbare akustische Äußerung** (Sprechstimme, Tierruf, musikalische Stimme); nicht zwingend intentional oder informativ. A `Stimme_Qualität` – Stimme klingt angenehm (Qualitätsdimension im Kontext); B `Kind_Stimme` – Kind hat eine Stimme; C `Ich_Wahrnehmung:Stimme` – ich höre/nehme eine Stimme wahr. Arabisch *ṣawt* (Klang, Stimme, Wahlstimme), japanisch *koe* (Stimme, geäußerte Meinung), englisch *voice*, spanisch *voz*. Wahlstimme/Beitrag als abstrakte Erweiterung prüfen, nicht vorschnell akustisch gleichsetzen.
+
+#### Stand 07.12.2026 – Konkreta
+
+| Kern / Status | Allgemeiner Kern und intuitive Speziallesarten | Grenzen |
+|---|---|---|
+| Stimme / Ausdruck (N) | Einem Individuum oder einer eigenständigen Quelle zuordenbarer wahrnehmbarer Ausdruck bzw. Beitrag. Sprechstimme, Tierruf, Meinungsäußerung, Wahlstimme, musikalische Stimme. | Stimme nicht mit Klang gleichsetzen; eine heisere Stimme enthält keine Meinung, schriftliche Wahlstimmen sind nicht akustisch. Individueller Ausdruck und Beitrag als gemeinsame Kernhypothese prüfen. Vorherige Sprachbelege: engl. voice, span. voz, jap. koe (声); Vorkommenshäufigkeit der einzelnen übertragenen Lesarten noch ungeprüft. |
 
 ### Ausdruck (P)
 
@@ -586,7 +970,6 @@ Die Lesart folgt aus dem Kontext, keine zusätzliche allgemeine Aussage über Wa
 - Medium über Mittel, Träger, Kanal oder Speicher spezifizieren; keine zusätzliche Wurzel allein für die deutsche Mehrfachbelegung.
 - Mitteilung, Dokument, Zeichen, Stimme und Übertragung konsequent als dieselben Kerne in A/B/C prüfen. Neue Lesarten bleiben experimentell, insbesondere Urheber-/Trägerbindung und Einbettungen.
 
-
 ## Weg und Führung
 
 ### Weg / Bahn / Verlauf / Verfahren (E)
@@ -597,15 +980,51 @@ Die Lesart folgt aus dem Kontext, keine zusätzliche allgemeine Aussage über Wa
 
 **Satzproben (Rollenlesarten experimentell):** A `Weg_Beginn:Haus` – der betrachtete Weg beginnt am Haus; B `Ich_Weg:Brücke` – mein Weg verläuft über die Brücke (C benennt die kontextuell eindeutige Route; Lage oberhalb nicht allgemein aus Weg ableiten); C `Ich_Mittel:Weg` – ich nutze das betreffende Verfahren. „Der Weg ist das Ziel“: Durchleben/Ausführen des Vorgangs selbst ist erstrebenswert unabhängig von der Zielerreichung. `Ich_Wunsch:Ich_Weg` als Prüfidee; allgemeiner `Ich_Wunsch:Ich_Tätigkeit` – ich wünsche mir die Tätigkeit selbst. Die Unabhängigkeit vom Endergebnis ist damit noch nicht explizit ausgedrückt. Keine Identitätsbehauptung zwischen Weg und Ziel.
 
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Weg / Bahn (experimenteller Bestand) | Gerichteter, zusammenhängender räumlicher Verlauf einer konkreten Fortbewegung oder Weitergabe. | Durchlaufene Strecke, Flugbahn. Der bisherige experimentelle Kern meint realisierten Verlauf. Fußweg und Fahrbahn als physische Strukturen sowie geplante Routen sind mögliche Erweiterungen, keine bereits bestätigte Lesart. |
+
 ### Schiene / Führung / Lenkung (E; positiv bewertet)
 
 **Kern:** Einwirkung oder Struktur, die den Verlauf eines anderen Vorgangs auf bestimmte Möglichkeiten ausrichtet. Schiene, Schubladenführung, Wegführung, Anleitung, Erziehung, Leitung von Menschen, Unternehmensführung, Programmsteuerung, Wellenführung, magnetischer Einschluss, Ausrichtung eines Lösungsverfahrens durch Nebenbedingungen. Führung setzt keine vollständige Kontrolle voraus; statische Führungsschiene kann unbenutzt sein. Māori *arataki* als Vergleichshinweis für führen, leiten, anleiten. A `Führung_Qualität` – die Führung ist gut; B `Schiene_Führung:Rad` – die Schiene führt das Rad; `Ich_Führung:Du` – ich leite dich; C `Ich_Wunsch:Führung` – ich wünsche Führung. Die direkten Rollenlesarten sind Prüfproben; tatsächliche Lenkung und bereitgestellte Führungsstruktur unterscheiden. Folge zur Herbeiführung nutzen.
 
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Schiene / Führung | Längliches Element, das die Bewegungsbahn eines anderen Körpers festlegt und seitliche Abweichung begrenzt. | Eisenbahnschiene, Schubladenführung, Führungsschiene, rail/guide. Ruhendes Stützbein und bloße Strecke genügen nicht. |
+
 ## Gliederung und Anschlussstrukturen
+
+#### Gemeinsame Angaben – Konkreta, Stand 07.12.2026
+
+| Familie | Vorschlag für einen gemeinsamen Kern / verbleibende Trennung |
+|---|---|
+| Fuß – Bein – Fundament/Sockel – Sitz/Unterlage – Bett | Belastungsaufnahme und Abstützung. Bein ist Glied, Fuß Kontaktende, Fundament unterliegender Lastverteiler, Bett aufnehmende Lagezone. Bett könnte eine Erweiterung von Sitz/Unterlage sein. |
 
 ### Glied / Segment / Abschnitt (E); Station / Stufe (P)
 
 **Kern Glied:** Strukturell abgegrenzte Einheit innerhalb eines zusammenhängenden oder gegliederten Ganzen. Körperglied, Kettenglied, Textabschnitt, Musiktakt, Arbeitszyklus, Arbeitsschritt, Rechenschritt, Entwicklungsphase, Organisationseinheit, Zwischenstation. Frühere Erweiterung vom 06.12. erhalten; japanisch *fushi* und koreanisch *madi* sind bereits dokumentierte Vergleichsbelege. `Kette_Teil:Glied` – die Kette enthält ein Glied; `Glied_Material:Metall` – dieses Kettenglied besteht aus Metall. Station als Funktionsstelle im Gesamtsystem (Haltestelle, Tankstelle, Messstation, Produktionsstation, Raumstation, Zwischenstation); Stufe als abgesetzte Einheit mit anderem Niveau (Treppenstufe, Entwicklungsstufe). Station und Stufe als Speziallesarten von Glied prüfen, Funktion/Niveau bei Bedarf spezifizieren. Ein beliebiger Ort ist keine Station. Diskretisierung und Vorgänger/Nachfolger können einzelne Schritte spezifizieren. Vollständige Ersatzübersetzungen noch nicht belegt; ältere Einträge nicht streichen.
+
+#### Stand 07.12.2026 – Konkreta
+
+| Kern / Status | Allgemeiner Kern und intuitive Speziallesarten | Grenzen |
+|---|---|---|
+| Glied / Segment (Erweiterung) | Räumlicher oder zeitlicher Strukturabschnitt; Körperglied, Kettenglied, Sprachabschnitt, Musiktakt. | Koreanisch [madi](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=90954) belegt Körpergliederung und Rede-/Musikabschnitte. Abgrenzung zu Teil, Element und Abschnittsgrenze bleibt prüfbar. |
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Glied / Segment (N; Erweiterung autorbestätigt 06.12.2026) | Abgegrenzter räumlicher oder zeitlicher Abschnitt einer gegliederten Folge oder Struktur. Körpersegment, Kettenglied, Sprachabschnitt, Musiktakt, Arbeitszyklusabschnitt. | Korean. [madi 마디](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=90954) bezeichnet auch Körpersegmente, Redeeinheiten und musikalische Takte. Gliederungsstelle und dazwischenliegendes Glied perspektivisch verschieden; Verhältnis zu Teil/Element prüfen. Einzelner Taktschlag: Impuls. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Stufe | Abgesetzte Fläche oder Zone eines gestuften Verlaufs, die gegenüber der benachbarten Zone ein anderes Niveau einnimmt. | Treppenstufe, Geländestufe, Absatz (step). Abstrakte Stufe einer Entwicklung als Ordnungsanalogie. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Station | Örtlich zugeordnete Funktionsstelle innerhalb eines größeren Transport-, Arbeits- oder Versorgungssystems. | Bahnstation, Ladestation, Messstation, Pflegestation. Der Ort kann vorübergehend unbenutzt sein. Kein beliebiger Ort ist Station; Knotenpunkt nur bei struktureller Vernetzung. |
 
 ### Knoten / Gliederungsstelle (Bestand/E)
 
@@ -619,15 +1038,47 @@ Lokalisierte Verknüpfung mehrerer Elemente; Knoten, Knotenpunkt. **Kandidat.**
 - B: kein belegtes Beispiel.
 - C: kein belegtes Beispiel.
 
+#### Stand 07.12.2026 – Konkreta
+
+| Kern / Status | Allgemeiner Kern und intuitive Speziallesarten | Grenzen und Ausdrucksprüfung |
+|---|---|---|
+| Knoten (Erweiterung) | Verknüpfungsstelle; Seilknoten, Netz-/Verkehrsknoten, elektrischer Knoten, funktionaler Anschluss. | Berührung ohne funktionale Verknüpfung genügt nicht. Japanisch 接点 (setten) als vorheriger Beleg für Kontaktpunkt und Gemeinsamkeit; kein Nachweis einer allgemeinen Fusion mit Knoten. Nabel behält seine besondere Zentral-/Ansatzrolle. |
+| Elektrode (P) | Leitfähiges Element, über das elektrischer Kontakt zu einem Medium oder anderen Teil hergestellt wird. | Als konventionelles Kompositum Knoten bzw. Anschlussbereich + Elektrizität prüfen, wenn die Funktionsbeschreibung nicht ausreicht. Weder jeder elektrische Anschluss noch jeder Pol ist eine Elektrode. Mund/Nabel nicht pauschal gleichsetzen. |
+| Kontaktstelle (P) | Gemeinsame Berührungsstelle zweier Oberflächen bzw. funktionaler Kontakt. | Knoten für funktionale Verknüpfung. Rein geometrischer Kontakt über gemeinsame Lage der Oberflächen denkbar, aber Rollenbindung noch offen. Keine neue Wurzel entschieden. |
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Gliederungsstelle / Knoten (E/P) | Markierter Übergang, an dem Abschnitte einer zusammenhängenden Struktur zusammentreffen. Pflanzenknoten, Gelenk, Seilknoten, Abschnittsgrenze. | Jap. [fushi 節](https://dictionary.cambridge.org/us/dictionary/japanese-english/%E7%AF%80): Gelenk, Astknoten, Text-/Liedabschnitt; korean. [madi 마디](https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=90954): Stängelknoten, Gelenk, Schnurknoten. Knoten/Gelenk erweitern; bewegliches Gelenk als Speziallesart. |
+
+| Referenzwort | Sprachlicher Befund | Auswirkung auf Bestand (Vorschläge) |
+|---|---|---|
+| Französisch nœud | Seilknoten, Verbindungsstelle, Muskelverhärtung, zentraler Problempunkt. | Knoten um konzentrierte Verknüpfungs- und Verdichtungsstellen prüfen; reine Muskelverdickung kann Klumpen sein, Problemstelle abstrakter Bezug. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Knoten | Örtlich konzentrierte Verknüpfungs- oder Verzweigungsstelle von Strängen, Wegen oder funktionalen Verbindungen. | Seilknoten (Speziallesart), Netzknoten, Verkehrsknoten, elektrischer Knoten, Anschluss- und funktionale Kontaktstelle. Bloße Berührung ohne Verknüpfungsfunktion reicht nicht; ein Schwellknoten fällt eher unter Verdickung. |
+
 ### Brücke / Überbrückung (E; als eigener Kandidat beibehalten)
 
 **Kern:** Struktur, die einen Übergang zwischen getrennten Bereichen unter Überwindung oder Umgehung einer dazwischenliegenden Trennung ermöglicht. Konkrete Alltagsinstanz: Flussbrücke, Steg, Überführung; auch Zahnbrücke, elektrische Überbrückung eines Widerstands, Adapter zwischen inkompatiblen Systemen, Zwischenfinanzierung über einen Liquiditätsengpass, mathematische Hilfskonstruktion zur Überwindung einer Schwierigkeit. Die Lage oberhalb eines Hindernisses ist konkrete Speziallesart, keine zwingende Eigenschaft aller Register. Kopplung/Verbindung (bereits experimentell dokumentiert) setzt keinen zu überwindenden Zwischenbereich voraus; daher Brücke nicht vorschnell darin auflösen. Tunnel/Kanal können einen durch einen Bereich hindurch führenden Weg bereitstellen; mögliche gemeinsame Generalisierung als Hindernisüberwindung bleibt offen. Oberes/Unteres und räumliche Spezifikation für Über-/Unterführung; keine neue Lagegrammatik.
 
 **Satzproben:** `Fluss_Brücke` – der Fluss besitzt eine Überquerungsstruktur; `Ich_Folge:Fluss_Brücke` – ich schaffe eine solche Struktur am Fluss; `Ich_Mittel:Brücke` – ich nutze die Brücke; `Ich_Weg:Brücke` – mein Weg verläuft über die Brücke (kontextuelle Routenlesart). `Brücke_Material:Holz` – die Brücke besteht aus Holz. Statische Struktur und tatsächliche Überquerung/Beförderung unterscheiden: `Ich_Folge:Du_Ort:Haus` – ich bringe dich zum Haus, ohne eine bestimmte Route zu behaupten. Für „ich bringe dich über den Fluss“ ist zusätzlich der tatsächlich durchlaufene Weg eindeutig zu spezifizieren; keine vollständige validierte Konstruktion dafür behaupten. Keine neue aktive/passive Wurzel allein für Hinüberbefördern.
 
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Brücke | Tragende Verbindung über einen dazwischenliegenden, sonst schwer passierbaren Abstand oder Bereich. | Flussbrücke, Zahnbrücke, elektrische Brücke, bridge. Kanal kann im umgebenden Material liegen; Brücke überspannt es. |
+
 ### Hafen / Anschlussstelle / Schnittstelle (E; positiv bewertet)
 
 **Kern:** Funktional ausgebildete Anschlussstelle, an der eigenständige Systeme zur Übergabe von Inhalten, Einheiten oder Leistungen zusammentreffen. Schiffshafen, Anlegestelle, Raumhafen, Andockstelle, Ladeanschluss, technischer Datenport, Schnittstelle, Übergabestelle. Keine aktuelle Übergabe notwendig. Gegen Knoten: Hafen betont Anschließen und Übergabe zwischen eigenständigen Systemen; Verknüpfung allein reicht nicht. Eine Schnittstelle kann abstrakt/informationstechnisch sein, ohne physisches Andocken. Umschlagplatz als spezialisierte Station bzw. Hafen bei Übergabefunktion; keine eigene Wurzel allein wegen des deutschen Fachworts. A `Hafen_Ort:Fluss` – der betreffende Hafen liegt am Fluss; B `Schiff_Mittel:Hafen` – das Schiff nutzt einen Hafen; C `Ich_Ort:Hafen` – ich befinde mich am Hafen. Direkte `A_Hafen:C`-Rolle bleibt zu testen.
+
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Hafen / Anlegestelle | Ausgebildeter Bereich, an dem bewegliche Träger zur Übergabe von Personen, Stoffen oder Versorgung an eine stationäre Struktur anschließen. | Schiffshafen, Anlegestelle, Raumhafen, docking port. Hafen kann als baulicher Bereich mehrere Anschlüsse umfassen; Datenport ist eine Funktionsanalogie, nicht automatisch ein Hafen. |
 
 ### Netz (Altstand 30.11.2026)
 
@@ -636,6 +1087,16 @@ Struktur aus miteinander verbundenen Elementen; Netz, Netzwerk, Geflecht. **Kand
 - A: kein belegtes Beispiel.
 - B: kein belegtes Beispiel.
 - C: kein belegtes Beispiel.
+
+#### Stand 07.12.2026 – Konkreta
+
+| Begriff | Synonyme, Referenzlesarten und Ergebnis | Status / weiterer Kern |
+|---|---|---|
+| Flechte / Geflecht | Zopf, Flechtwerk, Haargeflecht, geflochtener Korb. | N (offen): strukturierte Anordnung verflochtener Stränge, auch ohne offene Maschen. Netz/Geflecht/Gewebe prüfen. Flechte als symbiotischer Organismus ist andere Lesart; keine Fusion allein aufgrund Wortform. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Netz | Struktur aus vielen miteinander verbundenen Elementen mit mehreren Verknüpfungsstellen. | Fischernetz; Spinnennetz, Geflecht, Verkehrsnetz, Computernetz (network). Ein regelmäßiges Raster allein genügt nicht. |
 
 ### Bein (Altstand 30.11.2026)
 
@@ -647,6 +1108,20 @@ Autorbeispiel: Menschenbein, Tischbein und andere Stützen.
 - B: kein belegtes Beispiel.
 - C: kein belegtes Beispiel.
 
+#### Stand 07.12.2026 – Konkreta
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Säule / Stütze (E/P) | Längliche aufragende Struktur; bei Stützfunktion trägt sie einen Körper. Säule, Pfosten, Stützbein, Rauchsäule. | Jap. [hashira 柱](https://dictionary.cambridge.org/dictionary/japanese-english/%E6%9F%B1), [column](https://dictionary.cambridge.org/dictionary/english-japanese/column): Stützsäule, Rauchsäule. Bein als Stützglied bleibt funktional, Rauchsäule ist bloße Form; Stab/Strang als mögliche allgemeine Formlesart. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Bein | Vom Hauptkörper ausgehendes längliches Glied, das diesen abstützt und ggf. fortbewegt. | Menschenbein; Pferdebein, Tischbein, Stativbein, Stützsäule eines Körpers. Ein beliebiger Fortsatz genügt nicht; engl. leg als Reiseetappe ist gesondert ableitbar. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Bein | Anatomisches Bein | Stütz-/Fortbewegungsglied → Bein eines Menschen/Tieres. |
+
 ### Gelenk (Altstand 30.11.2026)
 
 Bewegliche Verbindung zwischen Strukturen; Gelenk, Scharnier. **Kandidat.**
@@ -655,6 +1130,20 @@ Bewegliche Verbindung zwischen Strukturen; Gelenk, Scharnier. **Kandidat.**
 - B: kein belegtes Beispiel.
 - C: kein belegtes Beispiel.
 
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Gelenk | Bewegliche Verbindungsstelle zwischen unterscheidbaren Körperteilen. | Kniegelenk; Scharnier, Kugelgelenk, Gelenk eines Roboterarms. Feste Naht ist kein Gelenk. |
+
+| Referenzbegriff | Arbeitskern / Prüfansatz | Anwendungen / Grenze |
+|---|---|---|
+| Scharnier | Siehe Gelenk. | Türscharnier, Klappscharnier. **Kein eigener Kandidat.** |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Gelenk | Körpergelenk | Bewegliche Verbindung → biologisches Gelenk; Scharnier mögliche weitere Spezialisierung. |
+
 ### Raster (Altstand 30.11.2026)
 
 Regelmäßige räumliche Anordnung von Elementen; Raster, Gitter. **Kandidat.**
@@ -662,6 +1151,12 @@ Regelmäßige räumliche Anordnung von Elementen; Raster, Gitter. **Kandidat.**
 - A: kein belegtes Beispiel.
 - B: kein belegtes Beispiel.
 - C: kein belegtes Beispiel.
+
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Raster | System regelmäßig angeordneter Plätze, Linien oder Zellen. | Karopapier; Gitterraster, Pixelraster, Koordinatenraster (grid). Elemente brauchen nicht materiell verbunden zu sein. |
 
 ## Querverweise – Ergänzungen zu weiteren Primitiven
 
@@ -677,9 +1172,52 @@ Länglicher, begrenzter Raum zur Weiterleitung; Kanal, Leitung, Rinne. **Kandida
 - B: kein belegtes Beispiel.
 - C: kein belegtes Beispiel.
 
+#### Stand 07.12.2026 – Konkreta
+
+| Kern / Status | Allgemeiner Kern und intuitive Speziallesarten | Grenzen und Ausdrucksprüfung |
+|---|---|---|
+| Kanal (Erweiterung) | Funktional oder räumlich abgegrenzter Durchleitungsweg; Wasserkanal, Rohr, Stromleitung, Informationskanal. | Fähigkeit zur Leitung eines Materials ist keine Wegstruktur. `Kupfer_Fähigkeit:Kupfer_Durchgang:Ladung` als experimentelle Konstruktion für elektrische Leitfähigkeit; Ladung ist abstrakter Kandidat, Einbettung nicht allgemein validiert. Wärmeleitung nicht mit elektrischem Strom gleichsetzen. |
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Schlauch / Rohr (E/P) | Länglicher umschlossener Hohlkörper, der Stoffe aufnehmen oder weiterleiten kann. Gartenschlauch, Luftschlauch, Reifenschlauch, Weinschlauch. | Dt. [Schlauch](https://www.duden.de/rechtschreibung/Schlauch), engl. [hose](https://dictionary.cambridge.org/dictionary/english/hose). Flexibilität und Durchleitungsfunktion typabhängig; Kanal/Gefäß/Hülle prüfen. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Kanal | Räumlich oder funktional abgegrenzter Durchleitungsweg für Stoffe, Energie oder Information; eine seitliche materielle Begrenzung ist nicht zwingend. | Wasserkanal (Speziallesart), Rohrleitung, Rinne, Gehörgang, Stromleitung, Informationskanal. Keine aktuelle Passage vorausgesetzt. Ein massiver leitfähiger Stoff ist noch kein Kanal, solange kein Durchleitungsweg zugeordnet ist. |
+
+| Referenzbegriff | Arbeitskern / Prüfansatz | Anwendungen / Grenze |
+|---|---|---|
+| Nerv / Signalleitung | Länglicher Übertragungsweg für Steuer- oder sensorische Signale zwischen Funktionsabschnitten. | Nerv; Signalkabel, Datenleitung. Als möglicher Spezialfall von Kanal und Durchgang/Information prüfen. |
+| Darm | Längerer innerer Kanal, der Stoff weiterleitet und dabei Bestandteile aufnimmt oder abgibt. | Darm; Absorptions-/Prozesskanal als Analogie. Als Kanal + Stoffaufnahme ggf. redundant. |
+| Tunnel | Länglicher, überwiegend umschlossener Durchgang durch einen umgebenden Körper oder Bereich. | Straßentunnel, Erdtunnel, Tunnel im Gewebe; verschlüsselter Datentunnel als funktionale Analogie. Vermutlich Kanal + umgebender Körper. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Gang / Korridor (P) | Länglicher, zum Passieren bestimmter Bereich zwischen Begrenzungen oder Funktionsräumen. | Hausflur, Korridor, Engpass, corridor. Kanal leitet allgemein Medien; Gang betont begehbaren Zugang. Physische Struktur vs. realisierter Weg unterscheiden. |
+| Schacht (P) | Überwiegend steil oder senkrecht verlaufender länglicher Hohlraum, der tieferliegende Bereiche zugänglich macht oder mit ihnen verbindet. | Aufzugsschacht, Brunnenschacht, Lüftungsschacht, shaft. Spezifischer Kanal, nicht der feste Schaft eines Werkzeugs. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Kanal | Wasserkanal | Prototypische Leitung für Wasser; Rohr, Graben und Gehörgang bleiben mögliche Spezialisierungen. |
+
 ### Fahrzeug / Träger (Querverweis)
 
 - Fahrzeug/Träger: beweglicher Körper zur Beförderung anderer Einheiten. Auto, Schiff, Transportplattform. Fahrspur über Weg/Führung bzw. Strang/Streifen und Fahrzeugbezug; konkrete Form und Funktion trennen. Strecke als Maß über Raumbereich, als Verlauf über Weg.
+
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Fahrzeug / Träger | Beweglicher Körper, der für die Beförderung anderer Körper oder Personen bestimmt ist. | Auto, Wagen, Schiff, Flugzeug, Transportplattform, vehicle/carrier. Historische Funktionskonstruktion; Motor nicht zwingend, bloßer aktuell bewegter Gegenstand genügt nicht. |
+
+| Referenzbegriff | Arbeitskern / Prüfansatz | Anwendungen / Grenze |
+|---|---|---|
+| Boot / Schwimmkörper | Tragender, zur Bewegung oder zum Aufenthalt auf einer Flüssigkeitsoberfläche bestimmter Körper. | Boot, Floß, Schwimmkörper, pontoon. Fahrzeug + Flüssigkeit/Tragfunktion könnte ersetzen. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Fahrzeug/Träger | Auto | Naheliegende Alltagsspezialisierung, aber Prototyp kulturell und kontextuell abhängig. Fahrrad/Boot/Flugzeug ggf. Komposita. |
 
 ### Kopplung / Verbindung (Querverweis)
 
@@ -691,20 +1229,39 @@ Länglicher, begrenzter Raum zur Weiterleitung; Kanal, Leitung, Rinne. **Kandida
 
 `Ich_Schrift` bedeutet Schrift haben bzw. Beschriftung tragen, nicht „ich schreibe“. Die im Nachtrag Punkt 9 aufgeführte direkte aktive Kurzform ist verworfen. `Ich_Folge:Schrift` – ich schreibe/erzeuge Schrift; `Ich_Folge:Du_Schrift` – ich beschrifte dich. Keine positionsabhängige Umdeutung und keine eigenen Passivprimitive. Diese Korrektur hat Vorrang vor der früheren Prüfidee.
 
-
-
 ## Geschlecht, strukturelle Einfügung und Einbettung
 
 Arbeitsstand 10.12.2026. Autorentscheidung: Erweiterung auf allgemeine strukturelle Einfügung und Einbettung bestätigt. Dieser Nachtrag ersetzt die engere Fassung des Geschlechtsnachtrags; keine zusätzlichen Einträge für Einfügung/Einbettung. Erweiterung bestehender Kandidaten Stecker/Zapfen und Fassung/Buchse; keine zusätzlichen Wurzeln und keine neue Grammatik. Ältere Definitionen bleiben bis zur abschließenden Erprobung erhalten. Querverweis: allgemeines Lexikon, Geschlecht (gleichrangige Rollen, keine Negationspaarung).
+
+#### Gemeinsame Angaben – Konkreta, Stand 07.12.2026
+
+| Familie | Vorschlag für einen gemeinsamen Kern / verbleibende Trennung |
+|---|---|
+| Stecker/Zapfen – Fassung/Buchse – Öse – Klammer/Schließe | Anschlussfähige Gegenformen und verbindende Bauteile; besonders komplementäre Stecker/Fassung-Paarung prüfen. Verschluss, Kiefer und Ring liefern bereits Teilkerne. |
 
 ### Männlichkeit / Stecker / Zapfen / Einfügung (E)
 
 **Arbeitskern (Erweiterung autorbestätigt):** Beitrag einer Einheit, die in eine andere Struktur integriert wird oder dafür bestimmt ist. Konkrete Register: Zapfen, Stecker, Außengewinde, Schlüssel, passender Einsatz, Puzzleteil, Implantat; abstrakt Wort im Satz, Zitat im Text, Gen im Genom, Modul im Programm. Biologisch männliche Fortpflanzungsrolle als konventionelle Speziallesart. Keine notwendige tatsächliche Einfügung, spezielle mechanische Gegenform, Aktivität, Beweglichkeit, Dominanz oder Übertragungsrichtung. Integration in einen strukturellen oder funktionalen Zusammenhang ist entscheidend; bloße Ergänzung beliebiger Art genügt nicht.
 
+#### Stand 07.12.2026 – Konkreta
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Zapfen / Dübel / Wirbel (E) | Stiftartiges, einsetzbares oder hervorstehendes Anschlussglied. Holzdübel, Steckzapfen, Aufhängepflock, Stimmwirbel. | Frz. [cheville](https://www.cnrtl.fr/definition/cheville): Verbindungsstift, Stopf-/Aufhängezapfen, Stimmwirbel, Knöchel. Bestehenden Zapfen/Stift erweitern; Knöchelanalogie begründet keine pauschale Fusion mit Gelenk. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Stecker / Zapfen | Hervorstehendes, zum Einsetzen in eine passende Aufnahme bestimmtes Anschlussglied. | Netzstecker, Holzverbindungszapfen, Anschlussstutzen, plug/tenon. Stopfen schließt eine Öffnung; Stecker stellt eine Verbindung her. Nadel ist zum punktuellen Eindringen/Positionieren bestimmt. |
+
 ### Weiblichkeit / Fassung / Buchse / Einbettung (E)
 
 **Arbeitskern (Erweiterung autorbestätigt):** Bereitstellung einer Struktur, in die eine andere Einheit strukturell oder funktional integriert wird oder integriert werden kann. Konkrete Register: Buchse, Gelenkpfanne, Innengewinde, Schloss, passende Aufnahme, Mauer als Einbettungsstruktur; abstrakt Satz, Text, Genom, Basissystem in ihrer jeweiligen Einbettungsrolle. Biologisch weibliche Fortpflanzungsrolle als konventionelle Speziallesart. Keine notwendige tatsächliche Aufnahme, Passivität oder Nachgiebigkeit. Gefäß bezeichnet allgemeineren Aufnahmebereich.
 
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Fassung / Buchse | Ausgebildete Vertiefung oder umgebende Aufnahmeform, die einen bestimmten Gegenkörper an einer Anschlussstelle positioniert. | Lampenfassung, Steckbuchse, Augenhöhle, Gelenkpfanne, socket. Gefäß hält beliebigen Inhalt; Fassung ist auf passenden Gegenkörper und dessen Lage ausgelegt. |
 
 ### Geschlecht (Altstand 30.11.2026)
 
@@ -715,7 +1272,6 @@ Quelle: Vokabeln Z. 88–90, 439–441; Autor 30.11..
 - A: Geschlecht_Eigenschaft – Geschlecht ist spezifizierbare Eigenschaft (Prüfbeispiel).
 - B: Mensch_Geschlecht:männlich – Der Mensch ist männlich (männlich als vorläufiger Spezifikationswert, keine Lautform).
 - C: Mensch_Eigenschaft:Geschlecht – Geschlecht als Eigenschaft (Prüfung: spezifiziert keinen Wert).
-
 
 ### Gemeinsame Informationen
 
@@ -744,8 +1300,6 @@ Quelle: Vokabeln Z. 88–90, 439–441; Autor 30.11..
 - Molex, Connector Mating Fundamentals: https://supplychain.molex.com/content/molex/molex-dot-com/language-masters/en/trends-insights/engineering-insights/connector-mating.html
 - Bestandsabgleich: Lexikon_Konkreta.md, Abschnitt 11 und Zusammenführungen; Sprache_Lexikon.md, Geschlecht. Referenzsprachliche und mythologische Hinweise aus vorheriger Chatdiskussion nicht erneut verifiziert.
 
-
-
 ## Sinneserscheinungen, Licht und Farbe
 
 ### Optik (Altstand 30.11.2026)
@@ -767,6 +1321,16 @@ Klang (Original ohne weitere Definition). **Bestand.**
 - C: kein belegtes Beispiel.
 
 **XY-Ergänzung (30.11.2026):** XY: akustische Erscheinung, Geräusch; Intensität/Lautstärke als mögliche skalare Lesart. `Klang_Menge` – lauter Klang (Prüfbeispiel, keine bestätigte Übersetzung). (Vokabeln, Z. 321–325)
+
+#### Stand 07.12.2026 – Konkreta
+
+| Kern / Status | Allgemeiner Kern und intuitive Speziallesarten | Grenzen |
+|---|---|---|
+| Klang (Bestand, abstrakter Querverweis) | Akustische Erscheinung; Ton, Laut, Geräusch. | Stimme hat einen eigenen Ausdrucks-/Quellenbezug. Farbton, Umgangston und Muskeltonus nicht pauschal Klang zuordnen. |
+
+| Begriff | Synonyme, Referenzlesarten und Ergebnis | Status / weiterer Kern |
+|---|---|---|
+| Donner | Dröhnen, Getöse, donnernder Klang, engl. thunder auch lautes Getöse. | P: Klang mit großer Intensität bzw. kurzer Schallimpuls. |
 
 ### Geruch (Altstand 30.11.2026)
 
@@ -828,6 +1392,17 @@ Sichtbares Farbspektrum, im Original als Zahl 0–9 vorgesehen. **Bestand; keine
 
 ## Material, Stoffzustände und physikalische Größen
 
+#### Gemeinsame Angaben – Konkreta, Stand 07.12.2026
+
+| Begriff | Synonyme, Referenzlesarten und Ergebnis | Status / weiterer Kern |
+|---|---|---|
+| Kohle | Steinkohle, Holzkohle, Zeichenkohle, Glutkohle; span. carbón umfasst verschiedene Kohlearten. | P: Brennstoff/Nahrung, Stein oder verkohlter Stoff; eigenständige Alltagsstoffart offen. Keine Wurzel nur für Kohlenstoffbezeichnung. |
+
+| Familie | Vorschlag für einen gemeinsamen Kern / verbleibende Trennung |
+|---|---|
+| Schlamm/Brei – Teig – Knetmasse – Creme | Zusammenhängende leicht verformbare Masse zwischen frei fließender Flüssigkeit und formstabilem Festkörper; stoffliche Zusammensetzung und Formhaltigkeit variieren. Statt vier sehr ähnlicher allgemeiner Konsistenzkerne zunächst eine breite Massendefinition und spezifizierte stoffliche/zweckbezogene Lesarten prüfen. |
+| Sand/Korn – Staub – Flocke – Splitter | Diskrete Stoffeinheiten, unterschieden durch Größe, Form und Herkunft. Korn kann generischer Einzelkörper einer Schüttung bleiben; Flocke und Splitter enthalten zusätzliche Geometrie bzw. Abtrennungsherkunft. |
+
 ### Material (Altstand 30.11.2026)
 
 **Kandidat; möglicher semantischer Partner von Thema.** Stoff, der zur physischen Zusammensetzung eines Gegenstands oder Systems beiträgt. Die alternative Kernlesart von Thema ist inhaltlicher bzw. informationeller Bezug (abstrakt); Material ist stoffliche Konstitution (konkret). Die bisherige breite Definition von Thema einschließlich stofflicher Lesart bleibt als historische Alternative erhalten, soll aber gegen diese Trennung getestet werden. Kein festes morphologisches Verhältnis vorgegeben.
@@ -836,6 +1411,12 @@ Sichtbares Farbspektrum, im Original als Zahl 0–9 vorgesehen. **Bestand; keine
 - B: Ich_Material:Fleisch (Autor: ich bestehe aus Fleisch); Buch_Material:Holz; Tisch_Material:Metall. Ein spezifizierter Stoff muss nicht das ausschließliche Material sein; Vollständigkeit bzw. Anteil bei Bedarf spezifizieren.
 - C: kein belegtes Beispiel.
 - Gegenprobe: Buch_Thema:Holz (Buch handelt von Holz), Ich_Thema:Fleisch (inhaltlicher Bezug; Sprechen nur bei entsprechendem Kontext), Ich_Thema:Du (inhaltliche Beschäftigung mit dir; nicht zwingend Reden). Flasche_Material:Glas vs. Flasche_Inneres:Wasser (räumlicher Inhalt) vs. Flasche_Teil:Deckel (Bestandteil) vs. Ich_Mittel:Flasche (Verwendung). Material nicht allein mit Teil, Element, Inneres, Mittel oder Körper gleichsetzen.
+
+#### Stand 07.12.2026 – Konkreta
+
+| Bestehender Kern | Konkretum bzw. bisherige Beispiele | Status / Abgrenzung |
+|---|---|---|
+| Material | Stoff, aus dem etwas besteht | Bestand; Relation bzw. Stoffbezug, keine eigenständige konkrete Stoffart. |
 
 ### Gewicht (Altstand 30.11.2026)
 
@@ -857,6 +1438,20 @@ Gasförmiger Zustand, bzw. Luft. **Bestand; Autorenkorrektur.**
 
 **XY-Ergänzung (30.11.2026):** XY: gasförmiger Zustand oder prototypisch Luft; historischer Gegenvorschlag Schwere/Unvermögen zu fliegen ist sachlich ungeeignet (Gase haben Masse; Festkörper können fliegen). Gemeinsam mit Flüssigkeit/Festigkeit als gleichrangige Zustandsgruppe untersuchen. (Vokabeln, Z. 455–460)
 
+#### Stand 07.12.2026 – Konkreta
+
+| Bestehender Kern | Konkretum bzw. bisherige Beispiele | Status / Abgrenzung |
+|---|---|---|
+| Gasförmigkeit | Luft als Prototyp | Bestand; Gas ist allgemeiner als Luft. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Luft | Gasgemisch einer gewöhnlichen bewohnbaren Atmosphäre, insbesondere der Erdatmosphäre. | Atemluft, Raumluft, Druckluft, Luftpolster. Reiner Stickstoff, reiner Sauerstoff und jedes beliebige Gas sind nicht Luft. Vorhandene Gasförmigkeit bleibt der allgemeinere Zustand. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Gasförmigkeit / Gas | Luft | Naheliegend; Luft ist atmosphärisches Gasgemisch, kein beliebiges Gas. Speziallesart gasförmiger Stoff, keine generelle Gleichsetzung von Zustand und Stoff. |
+
 ### Flüssigkeit (Altstand 30.11.2026)
 
 Flüssiger Zustand, Wasser; alleinstehend Wasser, sonst ggf. Zustand. **Bestand.**
@@ -867,6 +1462,20 @@ Flüssiger Zustand, Wasser; alleinstehend Wasser, sonst ggf. Zustand. **Bestand.
 
 **XY-Ergänzung (30.11.2026):** XY: flüssiger Zustand oder prototypisch Wasser. Zähigkeit als historischer Gegenvorschlag ist kein komplementärer Zustand; zähe Flüssigkeiten bleiben flüssig. (Vokabeln, Z. 457–458)
 
+#### Stand 07.12.2026 – Konkreta
+
+| Bestehender Kern | Konkretum bzw. bisherige Beispiele | Status / Abgrenzung |
+|---|---|---|
+| Flüssigkeit | Wasser als prototypischer Stoff | Bestand; Flüssigkeit ist allgemeiner als Wasser. Keine zweite Definition allein nach Position voraussetzen. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Wasser (Speziallesart, keine eigene Wurzel) | Flüssigkeit in der konventionellen Alltagslesart Wasser. | Trinkwasser, Meerwasser; H₂O unabhängig von Aggregatzustand systematisch kodieren. Autorbestätigt, siehe Allgemein–Spezial-Register. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Flüssigkeit | Wasser | **Autorbestätigt.** Alltagswasser als Speziallesart; chemisches H₂O phasenunabhängig separat kodieren. Die separate N-Kandidatur Wasser in §8 ist damit als Speziallesart einzuordnen; keine zusätzliche unabhängige Wurzel. |
+
 ### Festigkeit (Altstand 30.11.2026)
 
 Fester Zustand, Stein, Metall. **Bestand.**
@@ -876,6 +1485,12 @@ Fester Zustand, Stein, Metall. **Bestand.**
 - C: kein belegtes Beispiel.
 
 **XY-Ergänzung (30.11.2026):** XY: fester Zustand, prototypisch Stein/Metall; Weichheit/Instabilität als historische Gegenlesart nicht mit Nicht-Festkörper gleichsetzen. (Vokabeln, Z. 459–460)
+
+#### Stand 07.12.2026 – Konkreta
+
+| Bestehender Kern | Konkretum bzw. bisherige Beispiele | Status / Abgrenzung |
+|---|---|---|
+| Festigkeit | Stein, Metall als historische Prototypen | Bestand; fester Zustand ist keine Stoffart. Stein und Metall in Abschnitt 4 als getrennte Stoff-/Strukturkandidaten prüfen. |
 
 ### Temperatur (Altstand 30.11.2026)
 
@@ -896,6 +1511,334 @@ Autor: Temperaturintervall. Die Bedeutung der unspezifizierten Konstruktion mit 
 - A: kein belegtes Beispiel.
 - B: kein belegtes Beispiel.
 - C: kein belegtes Beispiel.
+
+### Elektrizität / Blitz (Kandidat, abstrakter Querverweis; Stand 07.12.2026)
+
+| Kern / Status | Allgemeiner Kern und intuitive Speziallesarten | Grenzen und Ausdrucksprüfung |
+|---|---|---|
+| Elektrizität / Blitz (N, abstrakter Querverweis) | Elektrische Erscheinungen im Zusammenhang mit elektrischen Ladungen; Gewitterblitz als intuitive natürliche Speziallesart. | Tamil [miṉ மின்](https://agarathi.com/word/%E0%AE%AE%E0%AE%BF%E0%AE%A9%E0%AF%8D): Blitz, Glanz; elektrische Wortbildungen. Historisches Register und moderne technische Erweiterung unterscheiden; allgemeine Beleuchtung, Energie, Ladung, Strom und Impuls bleiben unterscheidbar. Nicht jeder Lichtblitz ist elektrisch. Keine doppelte Wurzel für denselben Kern. |
+
+### Impuls (Bestand, abstrakter Querverweis; Stand 07.12.2026)
+
+| Kern / Status | Allgemeiner Kern und intuitive Speziallesarten | Grenzen |
+|---|---|---|
+| Impuls (Bestand, abstrakter Querverweis) | Zeitlich konzentrierter Stoß bzw. Ausschlag; Taktschlag, Herzschlag, Puls. | Nicht gleich Taktabschnitt; physikalischer Bewegungsimpuls besitzt eigenes technisches Register. |
+
+| Begriff | Synonyme, Referenzlesarten und Ergebnis | Status / weiterer Kern |
+|---|---|---|
+| Blitz | Lichtblitz, Geistesblitz, engl. flash auch plötzlich auftretende Empfindung oder Idee. | P: Impuls (siehe abstraktes Lexikon), Lichtimpuls als spezielle Lesart. |
+
+### Rückstand / Rest (Bestätigter Kern; Stand 07.12.2026)
+
+| Primitiv | Knapper allgemeiner Arbeitskern | Synonyme, Speziallesarten und Beispiele |
+|---|---|---|
+| Rückstand / Rest | Anteil oder Stoff, der nach einer Veränderung, Nutzung, Entnahme oder Auflösung eines Ausgangsganzen verbleibt. | Rest, Überbleibsel, Rückstände, Asche, Bodensatz, Rückstände eines chemischen Vorgangs, Produktionsrest, sterbliche Überreste; spanisch residuo (verbleibender Anteil und Produkt der Zersetzung). Ein nutzbarer Rest ist ebenfalls Rückstand; Schmutz/Abfall sind nur kontextuell Reststoffe. Rückstand im Wettbewerb als übertragene Distanzlesart nicht automatisch eingeschlossen. |
+
+| Begriff | Synonyme, Referenzlesarten und Ergebnis | Status / weiterer Kern |
+|---|---|---|
+| Asche | Verbrennungsrückstand, Vulkanasche, sterbliche Überreste; engl. ash als Esche andere Herkunft. | P: Rückstand; Vulkanasche zusätzlich Partikel/Wolke. Nicht alle Rückstände sind Asche; bei unklarem Kontext Kompositum Rückstand + Feuer. |
+| Abfall | Müll, Reststoff, Ausschuss, Abraum, Abfallstoff, engl. waste. | P: Rückstand als Rest; Nutzlosigkeit/Entsorgung optional. Noch nutzbarer Rückstand ist kein Abfall; unbenutztes weggeworfenes Produkt kann Abfall sein ohne Verarbeitung. |
+| Kot | Exkrement, Mist, Ausscheidung, ältere Lesart Straßenschmutz. | P: Rückstand bzw. ausgeschiedener Stoff; Abgrenzung von Ausschwitzung (Flüssigkeit an Oberfläche). |
+
+### Klumpen / Knolle (Kandidat; Stand 07.12.2026)
+
+| Kern | Definition | Synonyme und Speziallesarten; Abgrenzung |
+|---|---|---|
+| Klumpen / Knolle | Räumlich konzentrierte, zusammenhängende Stoffansammlung oder kompakter Teilkörper. | Knolle, Klumpen, Ballen, Erdscholle, Gerinnsel, Verklumpung; engl. lump, frz. grumeau, jap. katamari (Masse, Klumpen, Bündel, Gruppe). Ein Klumpen kann frei liegen; Erhebung benötigt umgebende Bezugsfläche, Haufen muss nicht zusammenhängen. Knolle als pflanzlicher Speicher ist eine Speziallesart; bereits vorhandener Kern Bündel/Haufen nicht ohne Prüfung streichen. |
+
+| Referenzwort | Sprachlicher Befund | Auswirkung auf Bestand (Vorschläge) |
+|---|---|---|
+| Japanisch katamari 塊 | Klumpen, Masse, Bündel, Gruppe. | Klumpen/Haufen/Bündel als Familienkandidaten; Menge allein sagt nichts über räumliche Zusammengehörigkeit. |
+
+### Ausschwitzung / Schweiß (Kandidat; Stand 07.12.2026)
+
+| Kern | Definition | Synonyme und Speziallesarten; Abgrenzung |
+|---|---|---|
+| Ausschwitzung / Schweiß | Flüssigkeit, die an einer Körperoberfläche durch Austritt oder dortige Feuchtigkeitsbildung erscheint. | Schweiß, Exsudat, austretender Pflanzensaft, austretende Feuchtigkeit; span. sudor auch Feuchtigkeit aus Pflanzen, Stein/Gefäßen, engl. sweating auch Kondensation. Vorgang der Absonderung und Stoff unterscheiden; Regen auf der Haut ist keine Ausschwitzung. Ein aus innerer Versorgung stammender Stoff kann als Nährmedium und nach Austritt als Ausschwitzung bezeichnet werden. Kondensation ist ein Grenzfall ohne Austritt aus dem Körper. |
+
+### Schmutz / Verunreinigung (Kandidat; Stand 07.12.2026)
+
+| Kern | Definition | Synonyme und Speziallesarten; Abgrenzung |
+|---|---|---|
+| Schmutz / Verunreinigung | Stoff oder Beimengung, die in einem betrachteten Zustand an einer Stelle unerwünscht ist oder die angestrebte Reinheit beeinträchtigt. | Dreck, Unrat, Staub auf einer Oberfläche, Störstoff, Kontamination; engl. dirt auch Erde; Erde ist nur im passenden Kontext Schmutz. Ein ungenutzter sauberer Rückstand ist nicht notwendig Schmutz. Nichtmateriale Störungen zunächst Analogie. |
+
+### Schleim (Kandidat; Stand 07.12.2026)
+
+| Begriff | Synonyme, Referenzlesarten und Ergebnis | Status / weiterer Kern |
+|---|---|---|
+| Schleim | Sekret, Mucus, Schleimstoff, zäher Überzug, Schleimgel. | N (offen): kohäsives, zähflüssiges, oft gleitfähiges Medium; Vergleich mit Brei/Gel/Harz und Ausschwitzung. Stoffkonsistenz und Austritt sind verschiedene Merkmale. |
+
+| Referenzwort | Zusätzlicher Befund | Konsequenz |
+|---|---|---|
+| Französisch glaire | Historisch rohes Eiweiß, eiweißhaltiger Überzug für Buchbindungen, zäher Körperschleim. | Schleim/Gel als konsistenzbezogener Stoffkern: viskoses, häufig fadenziehendes oder gelartiges Medium. Ein klebriger Schleim ist nicht automatisch ein Klebstoff; der Unterschied zwischen Konsistenz und Bindefunktion bleibt. |
+| Japanisch nebari 粘り | Klebrigkeit, Zähflüssigkeit und Beharrlichkeit. | Abstrakter Kern Zähigkeit/Beharrlichkeit als Erweiterung prüfen; Schleim, Harz, Klebstoff bleiben stoffliche Spezialbereiche. Haftung an anderer Oberfläche ist nicht dasselbe wie Viskosität im Stoffinneren. |
+
+### Stein (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Stein | Abgrenzbares festes Stück mineralischen Materials. | Kiesel, Felsbrocken, Naturstein; Kunststein bei gleicher Materialstruktur. Nicht jedes feste Objekt ist Stein. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Stein | Natürlicher Stein | Bereits prototypisch; keine pauschale Gleichsetzung mit Festigkeit oder jedem festen Stoff. |
+
+### Metall (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Metall | Stoffklasse mit metallischer Bindung und typischer elektrischer Leitfähigkeit, Verformbarkeit und Glanz. | Eisen, Kupfer, Aluminium, Legierung. Nicht jedes glänzende oder feste Material ist Metall; keine separate Eigenschaft „metallisch“ erfinden. |
+
+### Erde / Boden (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Erde / Boden | Lockeres oder zusammenhängendes oberes Material eines Landbereichs, das als Untergrund oder Wachstumsmedium dient. | Gartenboden, Ackererde, Untergrund (soil/ground). Fußboden als Auflagefläche, Planet Erde als Eigenname; nicht automatisch derselbe Stoffkern. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Erde/Boden | Gartenerde | Kultivierbarer lockerer Oberboden; Erdboden weiter, Planet Erde separat. |
+
+### Sand / Korn (Kandidat; Stand 07.12.2026)
+
+| Begriff | Synonyme, Referenzlesarten und Ergebnis | Status / weiterer Kern |
+|---|---|---|
+| Krümel | Krume, Brösel, Erdkrümel, crumb auch geringe Menge. | P: Korn / kleiner abgelöster Teil / Splitter. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Sand / Korn | Kleine voneinander abgrenzbare feste Einzelkörper, die in großer Zahl eine lose Schüttung bilden. | Sandkörner; Kies, Granulat, Pulver bei feinerem Maßstab. Korn als Einzeleinheit vs. Sand als Menge; Einzel-/Mengenlesart spezifizieren. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Sand/Korn | Mineralsand bzw. Sandkorn | Korn als Einzelstruktur vs. Sand als Menge; keine automatische Gleichsetzung beider. |
+
+### Tropfen (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Tropfen | Kleine abgesetzte Flüssigkeitseinheit, deren Zusammenhalt durch Oberflächenspannung geprägt ist. | Wassertropfen; Öltropfen, Schmelztropfen, droplet. Tropfenförmiges festes Objekt nur Formanalogie. |
+
+### Blase (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Blase | Abgegrenzter, meist rundlicher Raum mit Gas oder Flüssigkeit, umgeben von einer dünnen flexiblen Grenze oder einem anderen Medium. | Luftblase im Wasser, Seifenblase, Hautblase, Harnblase als Gefäß mit elastischer Hülle. Preisblase ist abstrakte Analogie; nicht pauschal. |
+
+### Schaum (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Schaum | Verbund zahlreicher Gasblasen in einer flüssigen oder festen Trägersubstanz. | Badeschaum, Bierschaum, Schaumstoff, foam. Wolke enthält schwebende Partikel; Schaum geschlossene/offene Gaszellen im Träger. |
+
+### Feuer (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Feuer | Sich selbst erhaltende, Wärme freisetzende Verbrennungsreaktion mit typischer Licht- oder Gluterscheinung. | Lagerfeuer, Kerzenflamme, Brand. Heiße Lampe und Licht allein sind kein Feuer. Flamme sichtbare Gasreaktionszone als Spezifikation. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Feuer | Sichtbares Verbrennungsfeuer | Flamme als sichtbarer Bereich kann spezifiziert werden; Feuer und Lichtquelle bleiben verschieden. |
+
+### Kristall (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Kristall | Fester Körper mit regelmäßig wiederkehrender räumlicher Ordnung seiner Bausteine. | Salzkristall, Eiskristall, Quarz, crystal. Regelmäßige äußere Facetten können fehlen; Raster als Ordnungsprinzip nicht identisch mit stofflichem Körper. |
+
+### Holz (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Holz | Vom tragenden oder leitenden Pflanzengewebe gebildeter verholzter Stoff. | Baumholz, Holzbrett, wood. Künstlicher Holzersatz ist ggf. strukturell ähnlich, aber keine identische Stoffart. |
+
+### Fleisch (Kandidat; Stand 07.12.2026)
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Fleisch / Füllsubstanz (E/P) | Materielle Haupt- oder Füllsubstanz eines biologischen Körpers, gegenüber Hülle/Gerüst. Fleisch, Fruchtfleisch, weiche Innenmasse. | Māori [kiko](https://maoridictionary.co.nz/search?keywords=kiko): Fleisch, Inhalt, Körper, Substanz. Deutsches Fruchtfleisch stützt gemeinsame Lesart. Material allgemein wäre zu weit; Nährmedium nicht automatisch Fleisch. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Fleisch | Weiches, vorwiegend zelluläres Gewebe eines lebenden oder ehemals lebenden Körpers, das einen erheblichen Teil seiner Masse bildet. | Tierfleisch, Fruchtfleisch, flesh/pulp. Botanisches Fruchtfleisch und Muskelfleisch spezifizieren; Knochen/Hülle ausgeschlossen. |
+
+### Staub (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Staub | Menge sehr kleiner trockener Feststoffteilchen, die sich leicht verstreuen oder auf Oberflächen ablagern. | Hausstaub, Mineralstaub, dust. Wolke bezeichnet deren schwebende Anordnung; Staub die Stoffform. |
+
+### Schlamm / Brei (Kandidat; Stand 07.12.2026)
+
+| Begriff | Synonyme, Referenzlesarten und Ergebnis | Status / weiterer Kern |
+|---|---|---|
+| Schlamm / Brei | Schlick, Matsch, Paste, Schlammgemisch, industrieller Klärschlamm (sludge). | Bisherigen Kern beibehalten, als formbare oder fließfähige Stoffmasse mit dispergierten Festanteilen prüfen. Teig, Schleim und Ton nicht automatisch gleich. |
+
+| Referenzwort | Zusätzlicher Befund | Konsequenz |
+|---|---|---|
+| Französisch pâte | Teig, Paste, weiche feste Stoffe, Stoffe zwischen fest und flüssig; auch fügsame Person. | Den bestehenden Schlamm/Brei-Kern allgemeiner als zusammenhängende weiche, streich- oder knetbare Stoffmasse prüfen. Ton, Teig, Creme und Paste können je nach Konsistenz darunter fallen. Dünnflüssige Suspension und formstabiler Ton bleiben Grenzfälle. Die Personenlesart entspricht der allgemeineren Verformbarkeit. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Schlamm / Brei | Feinkörnige oder weich strukturierte Masse mit Flüssigkeitsanteil, die sich verformen lässt und nur begrenzt frei fließt. | Erdschlamm, Getreidebrei, Paste, slurry. Gegen Flüssigkeit und festes Kornmaterial abgrenzen. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Teig (P) | Formbare, zusammenhaltende Mischung mit einem stark verformbaren Feststoff-Flüssigkeits-Gefüge. | Brotteig, Keksteig, dough, Modellier- oder Kittmasse als Formanalogie. Nahrung ist für den allgemeinen Konsistenzkern nicht nötig. Nähe zu Knetmasse und Schlamm/Brei: Zusammenführung prüfen. |
+| Creme / Salbe (P) | Streichfähiger Stoffkörper, der eine weiche, zusammenhängende Schicht auf einer Oberfläche bilden kann. | Hautcreme, Salbe, Cremefüllung, Polierpaste. Teig und Schlamm/Brei können strukturell ähnlich sein; Auftragbarkeit als zusätzliche typische Bestimmung. Kandidat mit hohem Zusammenführungspotenzial. |
+
+### Eis (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Eis | Durch Gefrieren aus flüssigem Wasser entstandener oder als feste Wasserphase vorliegender Stoff. | Eiswürfel, Gletschereis, Wassereis. Andere gefrorene Stoffe nur mit entsprechender Spezifikation; Wasser+Festigkeit als möglicher Ersatz. |
+
+### Glas (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Glas | Amorpher, typischerweise harter und spröder Feststoff aus erstarrter Schmelze oder gleichartiger ungeordneter Struktur. | Fensterglas, Glasfaser, Glasperle, Vulkanglas, farbiges Glas. Durchsichtigkeit ist typisch, aber nicht zwingend; das Trinkglas ist ein Gefäß. Kunststoffe mit glasigem Zustand sind ein Grenzfall der weiten Materialdefinition. |
+
+### Keramik (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Keramik | Überwiegend anorganischer, nichtmetallischer Werkstoff, dessen Zusammenhalt durch Brennen, Sintern oder vergleichbare Herstellung entsteht. | Porzellan, Ziegel, Töpferware, technische Keramik. Ton vor dem Brennen gehört zu Ton/Masse. Glas separat aufgrund seiner anderen Struktur; glasierte Keramik ist ein Verbund. |
+
+### Kunststoff (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Kunststoff | Aus natürlichen oder synthetischen Polymeren gebildeter, technisch gestalteter Werkstoff. | Plastikflasche, Kunststofffolie, Kunststoffgehäuse, Kunstfaser. Eine pflanzliche Faser ist nicht allein aufgrund ihrer polymeren Zusammensetzung Kunststoff. Gummi ist ein benachbarter elastomerer Werkstofftyp. |
+
+### Gummi (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Gummi | Werkstoff mit großer reversibler elastischer Verformbarkeit im gewöhnlichen Gebrauchsbereich. | Kautschuk, Gummiband, Reifenmaterial, elastomerer Dichtring. Eine Stahlfeder ist ein elastisches Element, aber kein Gummiwerkstoff. |
+
+### Papier (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Papier | Aus zusammengefügten feinen Fasern gebildeter, typischerweise dünner, flächiger und relativ steifer Werkstoff. | Schreibpapier, Karton, Filterpapier, Pappe. Papierblatt ist Blatt aus Papier; digitales paper als Informationsdokument gehört zu Dokument. Textiles Gewebe hat überwiegend Fadenstruktur. |
+
+### Leder (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Leder | Aus tierischer Haut gewonnener, für dauerhafte Verwendung stabilisierter flächiger Werkstoff. | Schuhleder, Lederbezug, Lederband. Kunstleder ist funktional und optisch verwandtes Ersatzmaterial, nicht dieselbe stoffliche Herkunft. Schale/Haut bezeichnet die ursprüngliche Körperstruktur. |
+
+### Öl / Fett (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Öl / Fett | Stofffamilie überwiegend wasserabweisender, typischerweise lipider oder ölartig kohlenwasserstoffbasierter Substanzen. | Speiseöl, Schmieröl, Körperfett, Maschinenfett. Flüssigkeit/halbfeste Konsistenz unterscheiden; Schmierung ist eine Anwendung. Wasserabweisung allein reicht nicht. Chemische Abgrenzung von Fett und Mineralöl offen. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Öl/Fett | Speiseöl bzw. Körper-/Speisefett | Konkurrierende Prototypen; zunächst keine eindeutige engere Defaultlesart festlegen. |
+
+### Salz (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Salz | Stoff aus ionisch verbundenen Bestandteilen; Alltagsprototyp Natriumchlorid. | Kochsalz, Streusalz, Mineralsalz, Düngesalz. Zucker ist trotz ähnlicher Kristallform kein Salz; Salzigkeit ist Geschmack. Kochsalz als kontextabhängige Speziallesart prüfen. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Salz | Kochsalz | Allgemeine Stofffamilie → typischer Alltagsstoff NaCl; chemischer Code gesondert. |
+
+### Zucker (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Zucker | Süß schmeckende, kleine wasserlösliche Kohlenhydrate im gewöhnlichen stofflichen Sinn. | Haushaltszucker, Traubenzucker, Fruchtzucker. Süßstoff kann Zucker ersetzen, ist aber keine Zuckerart. Stärke und Zellulose sind verwandte, größere Kohlenhydrate. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Zucker | Haushaltszucker | Zuckerfamilie → Saccharose; Süßstoff bleibt unterschieden. |
+
+### Ton / Knetmasse (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Ton / Knetmasse | Feinkörniger oder zusammenhängender Werkstoff, der im feuchten oder weichen Zustand gezielt formbar ist und die neue Gestalt hinreichend beibehält. | Töpferton, Modelliermasse, Knete, plastischer Lehm. Schlamm/Brei kann seine Form verlieren; Ton als mineralische Stoffart enger als die funktionale Knetmasse. Zusammenführung nur als Arbeitskern. |
+
+### Harz / Klebstoff (Zusammenführungskandidat; Stand 07.12.2026)
+
+| Begriff | Synonyme, Referenzlesarten und Ergebnis | Status / weiterer Kern |
+|---|---|---|
+| Wachs | Bienenwachs, Pflanzenwachs, Modellierwachs, Bohnerwachs, wax; körperhaft bei gewöhnlicher Temperatur, formbar/schmelzbar, häufig wasserabweisend. | P: formbare/härtende Stoffe und Öl/Fett bzw. Harz vergleichen. Engl. wax im Sinn Wachsen ist kein Beleg für selben Stoffkern. Kein überzeugender breiterer Kern belegt. |
+
+| Referenzwort | Zusätzlicher Befund | Konsequenz |
+|---|---|---|
+| Französisch cire | Modellierwachs, Wachs zum Formen, Siegelwachs aus Harz/Schellack. | Wachs und Harz haben überlappende formbare, abdichtende Stoffregister. Kerzenwachs bleibt als Beispiel eines formbaren, schmelzbaren Stoffs ohne zwingende Haftung. Keine eigene Wurzel aufgrund der ermittelten Verwendungen erzwingen. |
+
+- **Harz/Klebstoff (Zusammenführungskandidat, noch keine bestätigte Fusion):** Haftender, formbarer oder zunächst fließfähiger Stoff, der Körper verbindet, Zwischenräume ausfüllt oder Oberflächen dauerhaft bedeckt. Prototypen: Baumharz, Leim; weitere Anwendungen Gießharz, Kunstharzlack, Dichtmasse, Verbundstoffmatrix. Aushärten ist typisch, aber nicht notwendig (dauerhaft klebrige Klebstoffe). Die breite Definition ist gegen Wachs, Knetmasse und nicht haftende Beschichtungsstoffe zu prüfen. Harz ist nicht mit Blut/Pflanzensaft als Versorgungsmedium gleichzusetzen. Keine zusätzliche Wurzel Harz ausschließlich für die Farbe Bernstein. Quellen: [IUPAC Gold Book: resin](https://goldbook.iupac.org/terms/view/RT07166), [Production and preservation of resins](https://doi.org/10.1111/brv.12414), [IEEE Resins](https://technav.ieee.org/topic/resins/).
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Klebstoff (siehe Zusammenführungskandidat Harz/Klebstoff oben) | Stoff, dessen typbestimmende Verwendung darin besteht, durch Haftung Materialoberflächen miteinander zu verbinden. | Leim, Sekundenkleber, Klebepaste, Klebstoffschicht. Klebeband ist Band mit Klebstoff; zufällig klebriger Zucker ist dadurch noch kein Klebstofftyp. |
+
+### Pigment / Farbstoff (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Pigment / Farbstoff | Stoff, der einem anderen Stoff oder einer Oberfläche bei Zugabe oder Auftrag charakteristische optische Farbe verleiht. | Malpigment, Textilfarbstoff, Lebensmittelfarbe, Tinte. Pigment im engeren Fachsinn ist ungelöst; Farbstoff kann gelöst sein. Farbe selbst bezeichnet die optische Eigenschaft. |
+
+### Waschmittel / Reinigungsstoff (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Waschmittel / Reinigungsstoff | Stoff, der für das Lösen, Abtrennen oder Entfernbar-Machen unerwünschter Anhaftungen bestimmt ist. | Seife, Spülmittel, Reinigungsmittel, Detergens. Wasser kann aktuell als Reinigungsmittel dienen; der Stoff Wasser ist nicht allgemein durch diese Verwendung definiert. |
+
+### Medikament / Wirkstoff (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Medikament / Wirkstoff | Für eine gezielte Beeinflussung körperlicher Zustände oder biologischer Vorgänge verwendungsbestimmter Stoff oder stoffliches Präparat. | Arzneimittel, Antibiotikum, Salbe mit Wirkstoff. Nahrung erhält einen Träger, Medikament greift gezielt in einen Zustand ein; Überschneidungen möglich. Wirkstoff enger als Präparat. |
+
+### Gift (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Gift | Stoff, der unter relevanten Aufnahmebedingungen einen biologischen Träger durch seine stoffliche Wirkung schädigt. | Pflanzengift, Tiergift, toxische Chemikalie, Giftstoff. Dosis und Bezugsorganismus entscheidend. Ein mechanischer Fremdkörper ist nicht allein aufgrund seiner Schädigung Gift; Arznei kann bei anderer Dosis giftig wirken. |
+
+### Flocke (Kandidat; Stand 07.12.2026)
+
+| Begriff | Synonyme, Referenzlesarten und Ergebnis | Status / weiterer Kern |
+|---|---|---|
+| Schnee | Flocken, Kristallniederschlag, Schneedecke, Bildrauschen (engl. snow). | P: Eis/Flocke/Regen; keine zusätzliche Wurzel allein für diese Lesarten erzwingen. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Flocke | Kleine, lockere oder dünne, unregelmäßig geformte Einzeleinheit eines Stoffes. | Schneeflocke, Haferflocke, Farbflocke, flake. Korn betont kompakte Teilchenform; Kristall innere Ordnung; Flocke beschreibt lose oder dünne Gestalt. |
+
+### Schuppe (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Schuppe | Eine von mehreren kleinen, meist flachen oder gekrümmten, an einer Oberfläche angeordneten und häufig überlappenden Einheiten. | Fischschuppe, Reptilienschuppe, Zapfenschuppe, schuppenartige Dachdeckung. Eine abgelöste Schuppe behält ihren Typ. Einzelne beliebige Platte ist keine Schuppe. |
+
+### Splitter / Span (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Splitter / Span | Kleines längliches, dünnes oder kantiges Materialstück, das durch Abtrennung aus einem größeren Körper hervorgegangen ist. | Holzspan, Glassplitter, Metallsplitter, chip/sliver. Ein absichtlich als Plättchen gegossener Gegenstand muss kein Splitter sein. Bruchstück allgemein über Teil und Herkunft. |
+
+### Lösung / gelöster Stoffverband (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Lösung / gelöster Stoffverband | Stoffgemisch, in dem eine Substanz auf molekularer oder ionischer Ebene in einer anderen verteilt ist. | Salzwasser, Zuckerlösung, gefärbte Flüssigkeit. Körniges Gemisch, Suspension und Emulsion sind keine Lösungen in diesem Sinn. Mathematische Lösung ist ein anderer Bedeutungsbereich. |
+
+### Gemisch (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Gemisch | Stoffkörper oder Stoffmenge aus mehreren stofflich unterscheidbaren Bestandteilen. | Gewürzmischung, Luftgemisch, Baustoffmischung, Legierung als Stoffverband; Homogenität optional. Gegen Verbindung als chemische Stoffart abgrenzen. Teil + Material/Menge könnte den Kern ersetzen. |
 
 ## Referenten, Ansprache und Fragebezug
 
@@ -1069,6 +2012,12 @@ Beschäftigung, Arbeit, Prozess, Handlung, etwas, das man tut. **Bestand.**
 
 **XY-Ergänzung (30.11.2026):** XY Beschäftigung: Arbeit, Handlung, Aktivität; Arbeiter als charakteristische/gewöhnliche Tätigkeit, nicht zwingend aktuelle. Tätigkeit von biologischem Leben unterscheiden; Pflanzen sind nicht tätigkeitlos. (Vokabeln, Z. 408–414, 510–511)
 
+#### Stand 07.12.2026 – Konkreta
+
+| Referenz | Präzisierung der Alltagsinstanz | Grenze / möglicher Aufbau |
+|---|---|---|
+| Arzt / Lehrer / Verkäufer / Arbeiter | Personen mit charakteristischer zugewiesener oder gewöhnlicher Tätigkeit bzw. Rolle. | Personen-/Lebendigkeit und Funktion/Tätigkeit/Information usw. prüfen; keine mechanisch definierte biologische Art. |
+
 ### Zustand (Original: `¬Tätigkeit`) (Altstand 30.11.2026)
 
 Zustand, Ergehen, wie es um etwas/jemanden steht. **Bestand.**
@@ -1081,6 +2030,12 @@ Zustand, Ergehen, wie es um etwas/jemanden steht. **Bestand.**
 
 ## Mittel, Funktion, Fähigkeit und Absicht
 
+#### Gemeinsame Angaben – Konkreta, Stand 07.12.2026
+
+| Familie | Vorschlag für einen gemeinsamen Kern / verbleibende Trennung |
+|---|---|
+| Lager/Depot – Speicher – Paket – Probe/Portion | Zeitliche Verfügbarkeit, örtliche Ansammlung, handhabbare Übergabeeinheit und ausgewählter Einzelanteil sind keine automatisch gleichen Typen. Depot möglicherweise Speicher + Ort. |
+
 ### Mittel (Original: `~Tätigkeit`) (Altstand 30.11.2026)
 
 Werkzeug, Mittel, Art der Realisierung, womit/wie etwas getan wird; Benutzung. **Bestand; `Ich_Mittel:Gitarre`.**
@@ -1090,6 +2045,20 @@ Werkzeug, Mittel, Art der Realisierung, womit/wie etwas getan wird; Benutzung. *
 - C: kein belegtes Beispiel.
 
 **XY-Ergänzung (30.11.2026):** XY Werkzeug: tatsächliches Verwenden eines Gegenstands, Stoffes oder einer Eigenschaft; auch Realisierungsmittel einer Situation. `Ich_Mittel:Nahrung` – Ich verwende Nahrung (historische Übertragung; im Kontext essen möglich). Funktion beschreibt dagegen Verwendungszweck/Rolle, unabhängig von aktueller Verwendung; Eis kann Nahrung, Kühlmittel oder Schlagwerkzeug sein. Sprache als Informationsmittel oder Informationsgefäß; Auge/Ohr als Mittel der Wahrnehmung von Optik/Klang. (Vokabeln, Z. 277–295, 502, 513)
+
+#### Stand 07.12.2026 – Konkreta
+
+| Bestehender Kern | Konkretum bzw. bisherige Beispiele | Status / Abgrenzung |
+|---|---|---|
+| Mittel | Werkzeug, Instrument | Bestand; allgemeine instrumentelle Rolle. Typbestimmung eines Werkzeugs und aktuelle Nutzung unterscheiden. |
+
+| Referenzbegriff | Arbeitskern / Prüfansatz | Anwendungen / Grenze |
+|---|---|---|
+| Instrument / Werkzeug | Bereits vorhandenes Mittel; zweckbestimmter Gegenstand ist funktionale Typbeschreibung. | Musikinstrument, Werkzeug, Messinstrument. **Kein zusätzliches Primitiv** allein aufgrund der deutschen Benennung. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Bremse (P) | Funktionsbauteil, dessen Bestimmung darin besteht, eine Bewegung zu verlangsamen oder zu halten. | Fahrrad-/Autobremse, Feststellbremse, mechanische Bremse. Der Vorgang Bremsen ist bereits über Folge und Geschwindigkeit Minus ausdrückbar; hier nur konkreter Bauteiltyp. Eigenständigkeit gegenüber typbestimmendem Mittel besonders prüfen. |
 
 ### Funktion (Altstand 30.11.2026)
 
@@ -1110,6 +2079,12 @@ Quelle: Vokabeln Z. 421–426.
 - A: kein hinreichend begründetes Beispiel.
 - B: Ich_Fähigkeit:Schwimmen – Ich besitze Schwimmfähigkeit.
 - C: Ich_Eigenschaft:Fähigkeit – Ich bin fähig (unspezifiziert, Prüffall).
+
+#### Stand 07.12.2026 – Konkreta
+
+| Kern / Status | Allgemeiner Kern und intuitive Speziallesarten | Grenzen und Ausdrucksprüfung |
+|---|---|---|
+| Leiter / Isolator (P) | Material oder Bauteil mit hoher bzw. geringer elektrischer Leitfähigkeit; je nach Funktion auch thermisch. | Fähigkeit/Durchgang und Widerstand. `Gummi/Fähigkeit:Gummi_Durchgang:Ladung` nur kontextuell, keine absolute Unmöglichkeit bei beliebiger Spannung. Leitfähigkeit ist Stoffeigenschaft, Widerstand eines konkreten Bauteils hängt auch von seiner Geometrie ab. Keine eigene Wurzel. |
 
 ### Absicht (Altstand 30.11.2026)
 
@@ -1155,6 +2130,12 @@ Fähigkeit zur Speicherung von Information. **Bestand; unbenannte Originalzeile.
 
 **XY-Ergänzung (30.11.2026):** Informationsspeicherung als Funktion eines Systems; Sprache/Buch als Informationsmittel bzw. -träger. Das Speichern und Abrufen unterscheidet sich von aktuellem Verstehen. (XY: Vokabeln, Z. 502; bestehendes Forschungsregister)
 
+#### Stand 07.12.2026 – Konkreta
+
+| Bestehender Kern | Konkretum bzw. bisherige Beispiele | Status / Abgrenzung |
+|---|---|---|
+| Gedächtnis / Information | Gedächtnis, Buch, Festplatte als Informationsspeicher | Historische Konstruktionsidee; Speicher unten als konkreter funktionaler Kandidat. |
+
 ### Unzulänglichkeit (Original: `¬Qualität`) (Altstand 30.11.2026)
 
 Schlechtheit, Unzulänglichkeit; `Fahrrad_Zustand:Unzulänglichkeit` defekt. **Bestand.**
@@ -1164,6 +2145,24 @@ Schlechtheit, Unzulänglichkeit; `Fahrrad_Zustand:Unzulänglichkeit` defekt. **B
 - C: `Fahrrad_Zustand:Unzulänglichkeit` — Das Fahrrad ist defekt. (Autor; Arbeitsnamen)
 
 **XY-Ergänzung (30.11.2026):** XY: Schlechtheit als semantischer Partner, nicht notwendigerweise jede fehlende Qualität. Intakt/defekt als Funktionszustand prüfen. (Vokabeln, Z. 20–23, 402–406; Autor 30.11.)
+
+### Speicher (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Speicher | Struktur, die zugeführte Materie, Energie oder Information über ein Intervall verfügbar hält und spätere Entnahme ermöglicht. | Vorratstank, Akku, Datenspeicher, Gedächtnis (storage). Gefäß betont räumliche Aufnahme; Speicher zeitliche Verfügbarkeit. Historisch als Konstruktion vorgesehen; neue eigenständige Kandidatur offen. |
+
+| Referenzbegriff | Arbeitskern / Prüfansatz | Anwendungen / Grenze |
+|---|---|---|
+| Batterie / Akkumulator | Einheit, die Energie speichert und bei Bedarf in einer für ein System nutzbaren Form bereitstellt. | Batterie, Akku, Energiespeicher. Elektromechanische Details sind Spezifikationen; wahrscheinlich Speicher + Energie. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Lager / Depot (P) | Örtlich abgegrenzter Funktionsbereich zur zeitweiligen Ansammlung und Bereitstellung von Gegenständen oder Versorgungsgütern. | Warenlager, Materialdepot, Güterlager. Speicher ist der allgemeine Verfügbarkeitskern; Zeltlager bedeutet zeitweiligen Aufenthaltsverband, nicht zwingend Depot. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Speicher | Gedächtnis / Datenspeicher | Konkurrierende stoffliche, energetische, biologische und technische Spezialformen. Batterie als Speicher+Energie bevorzugt prüfen. |
 
 ## Raum, Zeit, Richtung und Bewegung
 
@@ -1246,6 +2245,12 @@ Konfiguration, Haltung, relative Positionierung von Komponenten. **Bestand.**
 - C: kein belegtes Beispiel.
 
 **XY-Ergänzung (30.11.2026):** XY: Haltung, relative Position der Komponenten; Änderung der Konfiguration ohne Ortswechsel (z. B. Bewegung am Platz), Ortsänderung für Fortbewegung. Tanzen erfordert bei präziser Aussage mehr als irgendeine Haltungsänderung. (Vokabeln, Z. 358–363)
+
+#### Stand 07.12.2026 – Konkreta
+
+| Kern / Status | Allgemeiner Kern und intuitive Speziallesarten | Grenzen |
+|---|---|---|
+| Konfiguration (Erweiterung, abstrakter Querverweis) | Relative räumliche oder zeitliche Anordnung von Komponenten oder Ereignissen; Rhythmus als zeitliches Muster. | Regelmäßigkeit nicht zwingend; Rhythmus erfordert wahrnehmbare zeitliche Gliederung, nicht bloß eine beliebige zeitliche Folge. |
 
 ### Gemeinsame Informationen aus demselben Altstand
 
@@ -1423,6 +2428,16 @@ Teil, Teilmenge. **Bestand; im Original auch `~¬Anzahl`.**
 
 **XY-Ergänzung (30.11.2026):** XY: Teil eines Ganzen, diskretes Element oder kontinuierlicher Teilbereich. Einheit als definierter Teil eines Zeit-/Raumbereichs; Skalierung muss konventionell spezifiziert sein. (Vokabeln, Z. 476–477, 507–508)
 
+#### Stand 07.12.2026 – Konkreta
+
+| Referenzbegriff | Arbeitskern / Prüfansatz | Anwendungen / Grenze |
+|---|---|---|
+| Organ / Modul | Abgegrenzter Teil eines größeren Systems mit einer eigenen charakteristischen Teilfunktion. | Herz/Lunge als Organ; Maschinenmodul, Funktionsbaugruppe. Vermutlich Teil plus Funktion; eigenständiger Nutzen zu prüfen. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Portion / Probe (P) | Als Einzelmenge gezielt aus einem größeren Bestand abgegrenzter Anteil; bei Probe zur Untersuchung, bei Portion zur einzelnen Verwendung. | Essensportion, Materialprobe, Blutprobe, sample. Teil/Menge plus Zweck unterscheiden beide Rollen. Kein allgemeiner eigener Kern, wenn vorhandene Konstruktionen genügen (P). |
+
 ### Mehrheit (Altstand 30.11.2026)
 
 Historisch sowohl zahlenmäßige Mehrheit als auch Vergleichsüberlegenheit (mehr von etwas). Zwei mögliche Lesarten: Anteil größer als Hälfte eines Bezugsbereichs oder höherer Wert relativ zu Vergleichsgröße. Als eigener Kandidat nur bis zur Prüfung von Plus/Minus, Anzahl und Menge. **Kandidat.**
@@ -1559,6 +2574,16 @@ Natürlichkeit, Wildheit, Ungeplantheit. **Bestand.**
 
 ## Körper und Versorgung
 
+#### Gemeinsame Angaben – Konkreta, Stand 07.12.2026
+
+| Referenz | Präzisierung der Alltagsinstanz | Grenze / möglicher Aufbau |
+|---|---|---|
+| Milch | Von Säugetieren gebildete Nährflüssigkeit; zusätzlich alltagssprachliche funktionale Produktanaloga. | Pflanzendrink kann Milch ersetzen; biologischer Stoffkern und Produktanalogie unterscheidbar. |
+
+| Familie | Vorschlag für einen gemeinsamen Kern / verbleibende Trennung |
+|---|---|
+| Individuum – biologischer Typ – Funktionsrolle | Artzugehörigkeit, typbestimmende Gestalt und aktuell ausgeübte Rolle getrennt halten. Ein Hund wird nicht zur Katze durch andersartige Tätigkeit, ein defekter Hammer bleibt Hammer, ein Stein kann als Hammer dienen. |
+
 ### Körper (Altstand 30.11.2026)
 
 Körper (Original ohne Definition). **Bestand.**
@@ -1566,6 +2591,12 @@ Körper (Original ohne Definition). **Bestand.**
 - A: kein belegtes Beispiel.
 - B: kein belegtes Beispiel.
 - C: kein belegtes Beispiel.
+
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Körper | Materiell zusammenhängender, räumlich abgrenzbarer Träger. | Menschlicher Körper; Festkörper, Himmelskörper, Maschinenkörper (body). Organismus nicht vorausgesetzt; vorläufiger Kern. |
 
 ### Nahrung (Altstand 30.11.2026)
 
@@ -1579,7 +2610,746 @@ Autorbeispiele für den Bedeutungskern (keine verbindliche Übersetzung vorgegeb
 
 **XY-Ergänzung (30.11.2026):** XY: etwas, das gegessen werden kann oder zum Essen bestimmt ist; spezielle historische Lesart, ersetzt nicht den heute breiteren Kandidaten (Zufuhr zur Aufrechterhaltung eines Prozesses). Funktionale Definitionen von Fahrzeug, Instrument, Haus, Nahrung als Testfälle. (Vokabeln, Z. 277–295, 493–498)
 
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Nahrung | Zufuhrstoff oder zugeführter Inhalt, dessen Aufnahme einen Träger oder Vorgang erhält oder verstärkt. | Menschliche Nahrung; Futter, Brennstoff fürs Feuer, Mobbing als Nahrung für Wut. Bloßer Auslöser oder schädigende Zufuhr ohne diese Wirkung genügt nicht. |
+
+| Referenz | Präzisierung der Alltagsinstanz | Grenze / möglicher Aufbau |
+|---|---|---|
+| Gemüse | Für die Ernährung verwendete pflanzliche Teile, typischerweise nicht als süßes Obst eingeordnet. | Wurzel, Blatt, Frucht, Samen und Stiel können Gemüse sein; Ernährungskategorie, keine Abstammungsgruppe. |
+| Brot | Durch Garen einer typischen Getreide- oder vergleichbaren Teigmasse hergestelltes Nahrungsmittel. | Nahrung + Teig + Herstellung als Prüfansatz. Ein runder Brotlaib ist nicht allein aufgrund seiner Form Brot. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Nahrung | Menschliches Essen | Zufuhrstoff, der einen Vorgang erhält → Nahrungsmittel für Menschen; nicht alle Nahrung ist Essen. |
+
+### Ader / Maserung (Kandidat; Stand 07.12.2026)
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Ader / Maserung (N) | Länglicher, oft verzweigter, vom umgebenden Stoff unterscheidbarer Verlauf innerhalb eines Körpers. Blutader, Erzader, Blattader, Holz-/Steinmaserung, Filon. | Span. [veta](https://dle.rae.es/veta): andersartige Stofflage, Marmor-/Holzmaserung, Erzgang; dt./engl. Ader/vein ebenso biologische und mineralische Register. Kein tatsächlicher Durchfluss nötig; Kanal hat eine Durchleitungsstruktur. |
+
+### Stumpf / Stummel (Kandidat; Stand 07.12.2026)
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Stumpf / Stummel (N) | Kurzer, am ursprünglichen Ansatz verbliebener Rest eines zuvor längeren Glieds. Baumstumpf, Gliedstumpf, Zahn-/Bleistiftstummel. | Span. [muñón](https://dle.rae.es/mu%C3%B1%C3%B3n): verbliebener Gliedstumpf, Schulterpartie, zylindrischer Lagerzapfen. Dt. Stumpf und Stummel sehr produktiv. Rückstand + Ansatz möglicherweise ausreichend; Abgrenzung zu absichtlich kurzen Zapfen. |
+
+### Lappen / Lobe (Kandidat/Prüfregister; Stand 07.12.2026)
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Lappen / Lobe (N/P) | Abgegrenzter flächiger oder rundlich vorspringender Teil, der mit einer Hauptstruktur zusammenhängt oder als Stück vorliegt. Stofflappen, Ohrläppchen, Lungenlappen, Blattlappen. | Dt. [Lappen](https://www.duden.de/rechtschreibung/Lappen), span. [lóbulo](https://dle.rae.es/l%C3%B3bulo): Ohr-/Organlappen, Blatt- und Bogenloben. Teil/Blatt/Tuch/Erhebung prüfen; dünn und flexibel sind typische, keine zwingenden Merkmale. |
+
+### Nabel / Nabe (Bestätigter Kern; Stand 07.12.2026)
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Nabel / Ansatzpunkt (E, S-Kern bleibt) | Lokal ausgeprägte Anschluss-, Bezugs- oder Endstelle einer Struktur. Nabel, Nabe, zentraler Ansatz. | Hawaiianisch [piko](https://wehe.hilo.hawaii.edu/?q=piko): Nabel, Scheitel, Berggipfel, Seilende. Belegt weitere Bezugsstellen, aber kein Anlass, jeden Endpunkt automatisch zum Nabel zu machen. Zentral-/Anschlussrolle beibehalten; Gipfel zu Spitze. |
+
+| Primitiv | Knapper allgemeiner Arbeitskern | Synonyme, Speziallesarten und Beispiele |
+|---|---|---|
+| Nabel / Nabe | Örtlich ausgeprägter Zentral- oder Ansatzbereich einer umgebenden Struktur, an dem Teile, Verbindungen oder eine frühere Verbindung ansetzen. | Bauchnabel, Radnabe, Nabel eines Schneckenhauses, zentraler Ansatzpunkt, Nabel der Welt; spanisch ombligo auch Zentrum. Bloße geometrische Mitte ohne besondere Struktur- oder Bezugsrolle genügt nicht in der konkreten Lesart. |
+
+### Knopf / Knospe (Kandidat; Stand 07.12.2026)
+
+| Kern | Definition | Synonyme und Speziallesarten; Abgrenzung |
+|---|---|---|
+| Knopf / Knospe | Kleines, lokal abgesetztes, häufig rundliches Element an einer größeren Struktur. | Knopf, Knospe, Knubbel, Pickel, Bedienknopf, Knauf; frz. bouton, niederl. knop. Ein flaches Touch-Bedienfeld kann funktional Knopf heißen; Gegenprobe für den Formkern. Nicht jede Erhebung ein abgesetztes Element. Autor bewertet bouton positiv. |
+
+### Mensch (Bestätigter Kern; Stand 07.12.2026)
+
+| Primitiv | Knapper Arbeitskern | Abgrenzung |
+|---|---|---|
+| Mensch | Lebewesen der menschlichen Art. | Person als allgemeiner sozialer Handlungsträger ist keine automatisch identische Definition. |
+
+| Referenzbegriff | Arbeitskern / Prüfansatz | Anwendungen / Grenze |
+|---|---|---|
+| Mensch / Person (siehe bestätigten Kern oben) | Menschlicher Organismus bzw. im Personenregister eigenständiger sozialer Handlungsträger. | Mensch, einzelne Person. Diese beiden Kerne sind nicht automatisch gleich (juristische Person, Tier/Maschine als Akteur); Mensch als häufiger konkreter Referenztyp aus Alltag, Person/Akteur separat prüfen. |
+
+### Baum (Bestätigter Kern; Stand 07.12.2026)
+
+| Primitiv | Knapper Arbeitskern | Abgrenzung |
+|---|---|---|
+| Baum | Hauptachse mit daraus hervorgehender verzweigter Krone; prototypisch verholzter Pflanzenkörper. | Auch Stammbaum, Entscheidungsbaum und andere baumförmige Strukturen nach bisherigem Arbeitskern. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Baum (siehe bestätigten Kern oben) | Aufrechte, dauerhaft tragende Hauptachse mit aus ihr hervorgehender verzweigter Krone. | Laub-/Nadelbaum; Stammbaum, Entscheidungsbaum, Verzeichnisbaum als Strukturmodell. Baumartige Strukturen brauchen keine Blätter; botanische Spezifikation über Lebendigkeit/Material. |
+
+### Gras (Bestätigter Kern; Stand 07.12.2026)
+
+| Primitiv | Knapper Arbeitskern | Abgrenzung |
+|---|---|---|
+| Gras | Typischerweise halmartige, schmalblättrige Pflanze der Grasgruppe bzw. entsprechende Vegetation. | Halm als Strukturteil bleibt Stiel/Schaft; keine Gleichsetzung mit Gras. |
+
+| Referenz | Präzisierung der Alltagsinstanz | Grenze / möglicher Aufbau |
+|---|---|---|
+| Gras (siehe bestätigten Kern oben) | Pflanzen der Grasgruppe bzw. alltagssprachlich dichter Bestand grasartiger Pflanzen. | Halm ist bereits Stiel/Schaft bzw. P-Register; einzelnes grasförmiges Blatt genügt nicht. |
+
+### Blüte (Bestätigter Kern; Stand 07.12.2026)
+
+| Primitiv | Knapper Arbeitskern | Abgrenzung |
+|---|---|---|
+| Blüte | Reproduktiver Entwicklungsbereich einer Blütenpflanze. | Blume als Gesamtpflanze ggf. konventionelle Speziallesart; genaue Reichweite weiter prüfen. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Blüte (siehe bestätigten Kern oben) | Spezialisierter äußerer Entwicklungsbereich eines Organismus, der der Fortpflanzung bzw. Bildung neuer Keime dient. | Pflanzenblüte; Blütenstand als mehrere Blüten. „Blütezeit“ oder blühende Wirtschaft sind Zustandsmetaphern; als Primitiv enger biologischer Typ, Generalisierung offen. |
+
+| Referenz | Präzisierung der Alltagsinstanz | Grenze / möglicher Aufbau |
+|---|---|---|
+| Blume | Pflanze, deren auffällige Blüte im gegebenen Kontext im Vordergrund steht. | Blüte ist bereits konkreter Teil; Pflanze kann nach Verblühen weiter derselben Art angehören. |
+
+### Insekt (Bestätigter Kern; Stand 07.12.2026)
+
+| Primitiv | Knapper Arbeitskern | Abgrenzung |
+|---|---|---|
+| Insekt | Tier mit charakteristischem Insektenkörperbau, typischerweise drei Beinpaare. | Larven und verletzte Individuen bleiben Insekten. |
+
+| Referenz | Präzisierung der Alltagsinstanz | Grenze / möglicher Aufbau |
+|---|---|---|
+| Insekt (siehe bestätigten Kern oben) | Gliederfüßer der Insektenklasse mit typischem dreiteiligem Körper und drei Beinpaaren im adulten Grundbauplan. | Spinnen ausgeschlossen; Larven oder verletzte Individuen bleiben Insekten. |
+
+### Spinnentier (Bestätigter Kern; Stand 07.12.2026)
+
+| Primitiv | Knapper Arbeitskern | Abgrenzung |
+|---|---|---|
+| Spinnentier | Tier der intuitiven Spinnentiergruppe, typischerweise vier Beinpaare. | Spinnen, Skorpione, Milben, Zecken; nicht alle Tiere mit acht Beinen gehören dazu. |
+
+### Tier (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Tier | Tierischer Organismus; prototypisch eigenständige Nahrungsaufnahme und koordinierte Reaktion. | Prioritärer Kandidat |
+
+| Referenzbegriff | Arbeitskern / Prüfansatz | Anwendungen / Grenze |
+|---|---|---|
+| Tier | Biologischer Organismus, dessen Lebensweise typischerweise auf eigenständiger Nahrungsaufnahme und koordinierter körperlicher Reaktion beruht. | Hund, Vogel, Fisch, Insekt. Intuitive, keine biologisch vollständige Artdefinition; sessile Tiere zeigen Grenzen. Menschen biologisch Tiere; kommunikative Einschränkung ggf. spezifizieren. |
+
+| Referenz | Präzisierung der Alltagsinstanz | Grenze / möglicher Aufbau |
+|---|---|---|
+| Hund | Domestizierter Haushund, unabhängig von Rasse, Größe und Tätigkeit. | Wach-/Begleit-/Hütefunktion kann auch anderen Tieren zukommen; sie definiert keine Tierart. |
+| Katze | Hauskatze bzw. bei expliziter Spezifikation verwandte Katzenarten. | Krallen, Fell, Jagd und Gestalt charakterisieren, genügen aber nicht zur sicheren Artabgrenzung. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Tier | Fisch? Hund? | **Offen.** Keine pauschale Zuordnung eines einzigen Tiers als Speziallesart von Tier. Fisch, Vogel, Säugetier sind mögliche intuitive Lebensformkerne; siehe Komposita-Lexikon. |
+
+### Pflanze (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Pflanze | Typischerweise ortsgebundener, wachsender Organismus mit Stoffbildung aus Umweltaufnahme. | Prioritärer Kandidat |
+
+| Referenzbegriff | Arbeitskern / Prüfansatz | Anwendungen / Grenze |
+|---|---|---|
+| Pflanze | Lebender Organismus mit typischerweise ortsgebundenem Wachstum und Stoffbildung über Umweltaufnahme, oft mit Photosynthese. | Baum, Gras, Blume. Nichtphotosynthetische Pflanzen bleiben Pflanzen; Pilz/Bakterien nicht durch Ortsbindung allein ausgeschlossen. Taxonomisch präzise Definition noch offen. |
+
+### Pilz (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Pilz | Organismus der Pilzgruppe, meist fädig oder einzellig, mit Stoffaufnahme aus der Umgebung. | Prioritärer Kandidat |
+
+| Referenzbegriff | Arbeitskern / Prüfansatz | Anwendungen / Grenze |
+|---|---|---|
+| Pilz | Organismus mit ausgedehntem Fadengeflecht oder einzelliger verwandter Lebensform, der Stoffe durch Aufnahme aus seiner Umgebung gewinnt. | Speisepilz, Schimmelpilz, Hefe; Pilzform eines Bauteils ist Kopf+Stiel. Biologische Gruppengrenze nicht vollständig durch diese intuitive Beschreibung erfasst (auch andere Organismen nehmen Stoffe auf); Artbegriff vor endgültiger Festlegung prüfen. |
+
+### Säugetier (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Säugetier | Tier der säugenden, typischerweise behaarten Lebensform. | Prioritärer Kandidat |
+
+### Vogel (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Vogel | Gefiedertes Tier mit Schnabel und Flügeln. | Prioritärer Kandidat |
+
+| Referenz | Präzisierung der Alltagsinstanz | Grenze / möglicher Aufbau |
+|---|---|---|
+| Vogel | Lebewesen der Vogelgruppe; typischerweise Federn, Flügel, Schnabel, Eier. | Flugfähigkeit ist keine notwendige Bedingung; Pinguin und Strauß bleiben Vögel. Feder/Hülle als Strukturregister gesondert. |
+
+### Fisch (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Fisch | Alltagsgruppe aquatischer Wirbeltiere mit typischen Flossen und Kiemen. | Prioritärer Kandidat |
+
+| Referenz | Präzisierung der Alltagsinstanz | Grenze / möglicher Aufbau |
+|---|---|---|
+| Fisch | Alltagsgruppe aquatischer Wirbeltiere mit typischen Kiemen und Flossen. | Wale und Delfine sind keine Fische; kein einzelnes Form- oder Lebensraummerkmal genügt. Biologische Fischgruppen sind nicht eine einzige enge Abstammungsklade. |
+
+### Lebewesen (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Lebewesen | Biologischer Organismus. | Kandidat; Lebendigkeit + Körper prüfen |
+
+### Mikrobe (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Mikrobe | Mikroskopisch kleiner Organismus. | Kandidat; Größe und Lebendigkeit prüfen |
+
+| Referenz | Präzisierung der Alltagsinstanz | Grenze / möglicher Aufbau |
+|---|---|---|
+| Mikrobe / Erreger | Mikroskopischer Organismus bzw. biologische Einheit, die eine Erkrankung verursachen kann. | Bakterien können harmlos sein; Viren sind keine Zellen; Erreger ist eine kausale Rolle, keine einheitliche Art. |
+
+### Bakterium (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Bakterium | Organismus der bakteriellen Gruppe. | Kandidat |
+
+### Virus (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Virus | Biologische Vermehrungsstruktur, die auf Wirtszellen angewiesen ist. | Kandidat; kein Lebewesenstatus vorausgesetzt |
+
+### Reptil (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Reptil | Intuitive Gruppe typischerweise schuppiger Wirbeltiere. | Kandidat |
+
+### Amphibium (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Amphibium | Intuitive Tiergruppe mit typischer Entwicklung zwischen Wasser und Land. | Kandidat |
+
+### Krebstier (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Krebstier | Gliedertier mit charakteristischem gegliedertem Außenpanzer und Anhängen. | Kandidat |
+
+### Wurm (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Wurm | Längliches, weichkörperiges Tier ohne ausgeprägte Laufglieder. | Kandidat |
+
+| Referenz | Präzisierung der Alltagsinstanz | Grenze / möglicher Aufbau |
+|---|---|---|
+| Wurm | Alltagstyp länglicher weicher Tiere ohne deutliche Glieder zum Laufen; mehrere biologisch verschiedene Gruppen. | Wurm als schraubenförmiges Getriebeteil ist Formanalogie. Morphologischer Sammeltyp, keine taxonomische Einheit. |
+
+### Schnecke (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Schnecke | Weichkörperiges Kriechtier mit muskulösem Fuß. | Kandidat |
+
+### Muschel (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Muschel | Weichkörperiges Tier mit zwei verbundenen Schalen. | Kandidat |
+
+### Qualle (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Qualle | Gallertartiges, typischerweise freischwimmendes Nesseltier. | Kandidat |
+
+### Kopffüßer (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Kopffüßer | Meerestier mit unmittelbar am Kopfbereich ansetzenden Armen. | Kandidat |
+
+### Schlange (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Schlange | Längliches schuppenbedecktes Wirbeltier mit typischerweise fehlenden Laufgliedern. | Ausdrücklich nur Kandidat |
+
+### Nagetier (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Nagetier | Säugetier mit charakteristischen nachwachsenden Nagezähnen. | Ausdrücklich nur Kandidat |
+
+### Huftier (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Huftier | Intuitiver Typ eines auf Hufen gehenden Säugetiers. | Ausdrücklich nur Kandidat |
+
+### Raubtier (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Raubtier | Tier mit typischer Jagd auf andere Tiere; Alltagslesart. | Kandidat, nicht automatisch Ordnung Carnivora |
+
+### Gliedertier (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Gliedertier | Tier mit gegliedertem Körper, Außenpanzer und gegliederten Anhängen. | Kandidat |
+
+### Weichtier (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Weichtier | Tier der Weichtiergruppe mit typischerweise weichem Hauptkörper. | Kandidat |
+
+### Parasit (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Parasit | Organismus, der auf Kosten eines Wirts lebt. | Kandidat; relationale Zerlegung prüfen |
+
+### Kraut (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Kraut | Pflanze mit überwiegend unverholzten Trieben. | Kandidat |
+
+### Moos (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Moos | Typischerweise kleine, flächig oder polsterartig wachsende Pflanze der Moosgruppe. | Ausdrücklich nur Kandidat |
+
+### Farn (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Farn | Pflanze der Farngruppe, typischerweise mit gegliederten Wedeln. | Ausdrücklich nur Kandidat |
+
+### Alge (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Alge | Überwiegend aquatischer photosynthetischer Organismus der intuitiven Algengruppe. | Kandidat |
+
+### Ranke / Kletterpflanze (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Ranke / Kletterpflanze | Kletternd oder windend wachsender Pflanzentyp bzw. dessen Fortsatz. | Kandidat; Strukturteil und Lebensform trennen |
+
+### Kopf (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Kopf | Gegenüber dem übrigen Körper deutlich ausgebildeter, endständiger Haupt- oder Wirkabschnitt. | Menschen-/Tierkopf; Hammerkopf, Schrauben-/Nagelkopf, Duschkopf, Druckkopf, Kohlkopf (head). Nicht jedes obere Ende ist ein Kopf. Leiter einer Organisation, Briefkopf und Denken nur bei expliziter analoger Rolle; keine pauschale Aufnahme. |
+
+- **Kopf als Grenztest:** Tierkopf, Nagelkopf und Hammerkopf teilen eine am übrigen Körper abgegrenzte Haupt-/Endpartie. Kohlkopf ist kompakte Wuchsform, Duschkopf und Druckkopf sind Wirkmodule. Briefkopf bezeichnet die obere Informationszone, Kopf einer Organisation die leitende Rolle, Kopf einer Münze eine Seite mit Bild. Letztere sind nicht allein wegen der gleichen deutschen/englischen Wortform in die Definition einzuschließen. Bei rein kugeliger Form ohne Restkörper muss der Bezug (z. B. Pflanzenstiel/Wuchsstruktur) bestimmbar sein.
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Kopf | Anatomischer Kopf | Haupt-/Endabschnitt → Menschen-/Tierkopf; kein bloßes oberes Ende. |
+
+### Rumpf (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Rumpf | Zentraler zusammenhängender Hauptkörper, an den abgesetzte Glieder oder Wirkabschnitte anschließen. | Menschlicher Rumpf; Flugzeugrumpf, Schiffsrumpf, Fahrzeugchassis (trunk/fuselage). Gegenüber Körper enger: Hauptabschnitt einer gegliederten Struktur. |
+
+| Referenzbegriff | Arbeitskern / Prüfansatz | Anwendungen / Grenze |
+|---|---|---|
+| Hüfte | Seitlicher tragender Übergangsbereich vom Rumpf zu den unteren Stützgliedern. | Menschliche Hüfte, Tierhüfte, Beckenansatz. Dachgrat (hip) nur Formanalogie; wahrscheinlich Spezifikation von Rumpf/Bein/Gelenk. |
+| Brust | Vorderer oberer Bereich des Rumpfs, typischerweise die äußere Begrenzung des Brustkorbs. | Menschliche Brust; Vogelbrust, Brustpanzer. Geringe eigenständige Generalisierung; Vorderes/Rumpf/Schale prüfen. |
+| Flanke | Seitliche ausgedehnte Fläche eines orientierten Körpers. | Körperflanke; Bergflanke, Gebäudeflanke, Flanke einer Formation. Wahrscheinlich Seitliches plus Fläche; als Kandidat zur Kürze. |
+
+### Arm (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Arm | Vom Hauptkörper ausgehendes längliches Betätigungsglied, das dessen Reichweite für Interaktion oder Manipulation erweitert. | Menschenarm; Roboterarm, Kranarm, Greifarm, Hebelarm, Schwenkarm. Flussarm gehört strukturell eher zu Ast; Armlehne ist Stütze für einen Arm. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Arm | Anatomischer Arm | Betätigungsglied → menschlicher Arm. |
+
+### Hand / Greifer (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Hand / Greifer | Endständiges Betätigungselement, das durch gezieltes Umfassen oder Anlegen Gegenstände aufnehmen und manipulieren kann. | Menschliche Hand; Roboterhand, Greifzange, Krebsschere. Uhrzeiger (hand) und Helfer (a hand) sind andere Lesarten. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Hand/Greifer | Menschenhand | Greifendes Endglied → anatomische Hand. |
+
+### Finger (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Finger | Einer von mehreren schmalen, einzeln betätigbaren oder greifend wirkenden Fortsätzen eines Endglieds. | Handfinger; Greiferfinger, mechanischer Tastfinger, fingerförmiger Vorsprung bei entsprechender Funktion. Zeh als Finger des Fußes prüfbar; Daumen als opponierbarer Finger. |
+
+### Fuß (Kandidat; Stand 07.12.2026)
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Ferse / hinterer Ansatz (E/P) | Rückwärtige oder untere, oft tragende Endpartie eines orientierten Glieds oder Körpers. Ferse, Schuhabsatz, Skiheck, Bogenansatz. | Frz. [talon](https://www.cnrtl.fr/definition/talon): Ferse, Absatz, hinteres Skiende, Kielende, Griffende eines Bogens. Fuß/Hinteres ggf. ausreichend; Aufnahme als Spezialregister bevorzugt. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Fuß | Unterer oder aufliegender Endabschnitt eines Körpers oder Stützglieds, über den dieser auf seiner Unterlage steht. | Menschenfuß; Möbelfuß, Lampenfuß, Säulenfuß, Bergfuß (foot). Bein ist das Glied, Fuß dessen Auflage-/Basisteil. Bei Bergfuß ist die untere Ansatzregion gemeint. |
+
+| Referenzbegriff | Arbeitskern / Prüfansatz | Anwendungen / Grenze |
+|---|---|---|
+| Ferse | Hinterer Auflageabschnitt eines Fußes oder entsprechend geformter Basis. | Menschliche Ferse; Schuhabsatz, heel einer Fußform. Schmaler Spezialkandidat; ggf. Hinteres des Fußes ausreichend. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Fuß | Anatomischer Fuß | Auflage-Endabschnitt → Menschenfuß. |
+
+### Hals (Kandidat; Stand 07.12.2026)
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Hals / Engpass (E) | Verengter Verbindungsabschnitt zwischen breiteren Bereichen. Hals, Flaschenhals, Landenge, Meerengenpassage, Engstelle. | Türkisch [boğaz](https://sozluk.gov.tr/gts?ara=bo%C4%9Faz): Kehle, Gefäßhals, Gebirgspass, Meerenge. Starker Grund, den bisherigen Endkörperbezug zu lockern. Auch Engpass ohne nachfolgenden Kopf. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Hals | Verengter Verbindungsabschnitt zwischen einem Hauptkörper und dessen Endbereich oder endständiger Öffnung. | Menschenhals; Flaschenhals, Gitarrenhals, neck eines Gefäßes, Landenge bei gleicher Struktur. Engstelle ohne Endabschnitt ggf. bloß verengter Kanal. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Hals | Anatomischer Hals | Verengter Verbindungsabschnitt → Hals eines Organismus. |
+
+### Schulter (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Schulter | Seitlicher Übergangs- oder Ansatzbereich eines Hauptkörpers, an dem ein Glied ansetzt oder sich der Querschnitt merklich ändert. | Menschenschulter; Flaschenschulter, shoulder einer Welle. Straßenrandstreifen ist verwandte Randlesart; engere Definition gegen bloßen Übergang prüfen. |
+
+### Knick (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Knick | Örtlich konzentrierter Richtungswechsel eines länglichen Verlaufs. | Ellenbogen, gebeugtes Knie als Form; Rohrknie (elbow), Flussknie, Kabelknick. Auch ohne Gelenk möglich. |
+
+### Bogen (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Bogen | Durchgehend gekrümmter, länglicher Verlauf oder entsprechend geformter Körper. | Augenbrauenbogen, Fußgewölbe, Brückenbogen, Rohrbogen, arch. Knick: abrupter Wechsel; Bogen: über eine Strecke verteilt. |
+
+### Rücken (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Rücken | Ausgedehnte rückwärtige Hauptfläche eines orientierten Körpers, gegenüber seiner Vorder- oder Wirkseite. | Menschenrücken; Buchrücken, Messerrücken, Rücken einer Lehne. Rückseite beliebiger Fläche ist allgemeiner; Eigenständigkeit gegenüber Hinteres prüfen. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Rücken | Menschenrücken | Rückwärtige Hauptfläche → anatomischer Rücken; Buchrücken weiter. |
+
+### Grat (Kandidat; Stand 07.12.2026)
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Grat / Kamm (E) | Länglich hervortretende, häufig obere Kante einer Struktur. Bergkamm, Hahnenkamm, Wellenkamm, Dachfirst. | Frz. [crête](https://www.cnrtl.fr/definition/cr%C3%AAte): Hahnenkamm, Gebirgsgrat, Wellenkamm. Längliche Erhebung; Haarkamm als Zinkenwerkzeug nicht automatisch gleicher Kern. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Grat | Längliche erhöhte Kante oder Rückenlinie zwischen seitlich abfallenden Bereichen. | Bergrücken, Dachfirst, Nasenrücken, Rücken einer Schneide (ridge). Unterschied zu Rücken: Linienform/Erhöhung. |
+
+### Gesicht (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Gesicht | Orientierte sichtbare Vorderfläche eines Körpers, an der seine typischen Ausdrucks-, Bedien- oder Erkennungsmerkmale liegen. | Menschliches Gesicht; Zifferblatt (clock face), Gerätefront, watch face. Bloße Vorderseite genügt nicht immer; geometrische face eines Würfels eher Fläche. |
+
+### Bauch (Kandidat; Stand 07.12.2026)
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Bauch / Wölbung (E/P) | Ausgeprägter rundlich erweiterter Bereich eines Körpers. Bauch, Ausbauchung, Schwellung, Blase, Ausbuchtung. | Māori [puku](https://maoridictionary.co.nz/word/6145): Bauch, Schwellung, Tumor, Klumpen, Blase, Mitte. Starkes Indiz für Erhebung/Beule/Bauch; Hauptkörper gegenüber lokaler Erhebung noch unterscheiden. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Bauch | Nach außen gewölbter Hauptbereich eines Körpers zwischen seinen verengten oder begrenzenden Endabschnitten. | Menschlicher Bauch; Flaschenbauch, Schiffsbauch, belly eines Instruments. Innerer Bauchraum ist separater Raumbereich. |
+
+### Auge (Kandidat; Stand 07.12.2026)
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Auge / Öhr (P) | Örtlich abgegrenzter runder oder geschlossener Ausschnitt bzw. Aufnahmestelle. Nadelöhr, Masche, Fach, Auge. | Türk. [göz](https://sozluk.gov.tr/gts?ara=g%C3%B6z): Auge, Zimmer, Loch, Schublade, Waagschale; [austronesische mata-Familie](https://acd.clld.org/valuesets/326-223b95230e5eb83070da048d49c7bb42): Auge, Öffnung, Masche, Knospe u. a. Sinnesfunktion und Form sind verschiedene tragfähige Kerne; nicht sämtliche Augen mit Öffnung gleichsetzen. Öhr/Masche ggf. Speziallesart der Öffnung. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Auge | Optisches Aufnahmesystem, das Licht aus seiner Umgebung räumlich oder gerichtet erfasst. | Menschen-/Tierauge; Kameraauge, optischer Sensor, electronic eye. Nadelöhr, Sturmauge, Fettauge und Knospenauge gehören zu Loch, Zentrum, Tropfen oder Keim; keine Vermengung. |
+
+### Ohr (Kandidat; Stand 07.12.2026)
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Ohr / Henkel / Öse (P) | Seitlich abgesetzter kleiner Fortsatz oder Ansatz zum Erfassen/Verbinden. Tassenhenkel, Lasche, Öse, Ohr. | Finn. [korva](https://www.suomisanakirja.fi/korva): Ohr, Henkel; russ. [uško](https://www.wordinf.ru/t/ushko): Öhr, Zugschlaufe. Ohr als Hörorgan weiterhin möglicher Sensor-Spezialtyp; äußere Ohrform kein notwendiges Merkmal des Hörens. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Ohr | Organ oder Aufnahmeelement zum Erfassen akustischer Schwingungen. | Menschliches Ohr; technisches Ohr, Mikrofon als Analogie. Tassen-/Topfohr (Henkel) ist Griff/Schlaufe; Ähren (ear of corn) separate Lesart. |
+
+### Nase (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Nase | Hervortretender, end- oder vorderständiger Abschnitt eines Körpers, der dessen Vorderkontur prägt. | Menschennase; Flugzeugnase, Fahrzeugnase, Gebäudenase, Vorsprung. Geruchssensor (electronic nose) teilt die Riechfunktion, nicht zwingend die Form; Geruchsfunktion separat spezifizieren. |
+
+### Mund / Mündung (Kandidat; Stand 07.12.2026)
+
+| Kern / Status | Allgemeiner Kern und intuitive Speziallesarten | Grenzen und Ausdrucksprüfung |
+|---|---|---|
+| Mund / Mündung (Erweiterungsprüfung) | Ein-/Austrittsbereich einer Struktur; Mund, Rohrmündung, Flussmündung, technische Schnittstelle für Stoff, Energie, Information. | Öffnung nicht zwingend bei übertragener technischer Lesart; Elektrode nicht generell Mündung. Vorheriger Tamil-Beleg für elektrischen Mund ist ein Einzelbeleg und hier nicht erneut verifiziert. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Mund / Mündung | End- oder Randbereich eines Körpers oder Kanals, an dem Stoffe, Energie oder Information ein- oder austreten können. | Menschenmund (Speziallesart), Flussmündung, Rohrmündung, Flaschenmund. Erweiterung auf funktionale Ein-/Ausgangsstellen als Prüflesart; eine Elektrode ist nicht zwingend eine Öffnung oder ein Endstück. Ein beliebiges Loch ist allgemeiner. |
+
+### Lippe (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Lippe | Vorspringender Rand einer Öffnung oder eines Übergangs, häufig flexibel und zum Anliegen oder Abdichten geeignet. | Menschenlippe; Dichtlippe, Gefäßlippe, lip eines Randes. Kein beliebiger Rand ohne ausgebildetes Profil. |
+
+### Zunge (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Zunge | Länglicher, oft flacher beweglicher Fortsatz, der aus einem Ansatzbereich hervorragt oder in eine Gegenform hineinragt. | Menschenzunge; Schuhzunge, Federzunge, tongue einer Nut-Feder-Verbindung, Landzunge als Formanalogie. Sprache (tongue) gehört zu Information/Kommunikation. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Landzunge / Halbinsel (P) | Schmaler oder abgesetzter Teil eines größeren Bereichs, der über einen Ansatz mit diesem verbunden und sonst von einem anderen Medium umgeben ist. | Halbinsel, Landzunge, pierartige Geländeform. Zunge deckt den schmalen Fortsatz bereits ab; Insel fehlt die durchgehende Landverbindung. Eigenständigkeit gering; nur bei eigener breiter Passagen-/Grenzlesart als N prüfen. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Zunge | Anatomische Zunge | Fortsatz → Mundzunge. |
+
+### Zahn (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Zahn | Harter, hervorstehender Teil einer Kante oder Reihe, der in Material oder ein Gegenstück eingreift. | Menschenzahn; Sägezahn, Zahnradzahn, Reißverschlusszahn, Kammzinken. Einzelner Dorn kann auch spitz sein, ohne Zahnreihe/Greifrolle. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Säge / Zahnreihe als Werkzeug (P) | Längliches oder scheibenförmiges Werkzeug mit einer Folge von Zähnen zur trennenden Materialbearbeitung durch Bewegung. | Handsäge, Sägeblatt, Kettensäge, saw. Bereits Zahn + Blatt/Kette + Funktion als plausible Zerlegung; hier Prüfregister zur Kürze, keine neue allgemeine Schneidenbedeutung. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Zahn | Anatomischer Zahn | Eingreifender harter Fortsatz → Zahn im Mund. |
+
+### Kiefer (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Kiefer | Paarig oder gegenüber einer Gegenfläche wirkendes bewegliches Glied zum Zusammendrücken, Beißen oder Klemmen. | Tierkiefer; Schraubstockbacke, Klemmbacke (jaw). Kieferknochen ist konkreter Bestandteil dieses Systems. |
+
+| Referenzbegriff | Arbeitskern / Prüfansatz | Anwendungen / Grenze |
+|---|---|---|
+| Zange / Klemme | Paar gegenüberliegend betätigbarer Wirkflächen, die einen Gegenstand durch Druck erfassen oder fixieren. | Greifzange, Schraubstock, Wäscheklammer, clamp. Überschneidung mit Hand/Kiefer; Kiefer ist Glied, Klemme Gesamtwerkzeug. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Kiefer | Anatomischer Kiefer | Klemmglied → biologischer Kiefer. |
+
+### Wange / Backe (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Wange / Backe | Seitlich angeordneter Flächenkörper, der einen mittleren Bereich begrenzt oder seitlich auf ihn einwirkt. | Menschenwange; Wangen einer Treppe, Bremsbacke, Seitenbacke einer Zange. Kiefer betont gegenüberliegende Klemmbewegung; Wange seitliche Position/Form. |
+
+### Haar / Faser (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Haar / Faser | Sehr dünnes längliches Einzelelement, dessen Länge seinen Querschnitt deutlich übersteigt und das sich biegen oder zu einem Bündel ordnen kann. | Kopfhaar; Fellhaar, Borste, Textilfaser, Glasfaser. Haar ist typischerweise körpergebunden; Faden als daraus gebildeter oder funktional fortlaufender Strang separat prüfen. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Haar/Faser | Körperhaar | Bestehende Zusammenführung: Körperhaar als konkrete Faserart. |
+
+### Nagel / Kralle (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Nagel / Kralle | Harter Endfortsatz eines Glieds, der schützt, kratzt oder in eine Oberfläche eingreifen kann. | Fingernagel, Tierkralle, Huf als breite Endhülle. Technischer Nagel ist Stift/Dorn mit Befestigungszweck; Homonymie nicht erzwingen. Nagel/Kralle gegenüber Schale/Dorn ggf. zu eng. |
+
+### Horn / Dorn (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Horn / Dorn | Harter, zugespitzter, aus einem Körper hervortretender Fortsatz. | Tierhorn; Pflanzendorn, Stachel, Sporn, technischer Dorn. Stumpfes Horn bleibt typbestimmt hornartig; Signalhorn ist nach akustischer Funktion zu benennen. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Horn/Dorn | Tierhorn oder Stachel | Keine eindeutige Speziallesart zwischen Tierhorn, Dorn und Stachel; semantische Grenzen im Hauptlexikon beachten. |
+
+### Schwanz (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Schwanz | Verlängerung am rückwärtigen Ende eines Körpers, vom Hauptkörper als Fortsatz abgesetzt. | Tierschwanz; Flugzeugheckfortsatz, Kometenschweif, Schweif (tail). Warteschlangenschwanz und Verteilungsende sind abgeleitete Endlesarten. |
+
+### Flügel (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Flügel | Seitlich ausladendes flächenhaftes Glied, das Flug, Strömungslenkung oder eine schwenkende Ausdehnung ermöglicht. | Vogelflügel; Flugzeugtragfläche, Rotor-/Ventilatorflügel, Türflügel. Gebäudeflügel ist seitlicher Hauptbauabschnitt (Strukturlesart prüfen). |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Flügel | Vogelflügel | Ausladendes flächiges Wirkglied → anatomischer Flügel; Flugzeugflügel bleibt allgemein. |
+
+### Flosse (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Flosse | Seitlich oder rückwärtig vorspringendes flächiges Element zur Steuerung, Stabilisierung oder Fortbewegung in einem Medium. | Fischflosse; Schwimmflosse, Stabilisierungsflosse, fin. Kühlrippe (cooling fin) hat ähnliche Form, andere Wirkweise. Prüfen, ob über Flügel spezifizierbar. |
+
+### Knochen (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Knochen | Starres inneres Tragelement eines gegliederten Körpers, das Kräfte aufnimmt und seine Form stützt. | Menschlicher Knochen; knochenartige innere Strebe, artificial bone. Starrer Außenpanzer ist Schale. |
+
+### Skelett / Rahmen (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Skelett / Rahmen | Tragende Grundstruktur aus mehreren verbundenen Elementen, an denen weitere Körperteile befestigt sind. | Menschliches Skelett; Gebäudeskelett, Fahrradrahmen, Gerüst, framework. Äußerer Rahmen eines Bildes kann nur begrenzend sein; Rahmenlesart prüfen. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Skelett/Rahmen | Knochenskelett | Tragende Grundstruktur → biologisches Skelett; technischer Rahmen bleibt allgemein. |
+
+### Wirbelsäule (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Wirbelsäule | Längs verlaufende zentrale Stützstruktur, an der weitere Glieder ansetzen und die gegliedert oder biegsam sein kann. | Menschliche Wirbelsäule; technisches Rückgrat, backbone eines Netzes als Analogie. Buchrücken gehört strukturell zu Rücken. |
+
+### Rippe (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Rippe | Seitlich vom Gerüst ausgehende längliche, häufig gebogene Verstärkung eines Körpers oder seiner Hülle. | Brustkorbrippe; Schiffs-/Flugzeugrippe, Verstärkungsrippe, Kühlrippe bei Profilähnlichkeit. Ast unterscheidet durch Verzweigungs- statt Stützrolle. |
+
+### Muskel / Aktor (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Muskel / Aktor | Element, das zugeführte Energie in gerichtete Kraft bzw. Bewegung eines anderen Körperteils umsetzt. | Skelettmuskel; künstlicher Muskel, hydraulischer oder elektrischer actuator. Motor als allgemeinere Antriebseinheit möglicherweise derselbe Kern. |
+
+| Referenzbegriff | Arbeitskern / Prüfansatz | Anwendungen / Grenze |
+|---|---|---|
+| Motor / Antrieb | Einheit, die zugeführte Energie in nutzbare mechanische Bewegung eines Systems umsetzt. | Elektromotor, Verbrennungsmotor, engine, Antrieb. Muskel/Aktor gleicher breiter Funktionskern mit biologischer Ausprägung; vorerst als potenzielle Zusammenführung markieren. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Muskel/Aktor | Biologischer Muskel | Energie in gerichtete Kraft/Bewegung umsetzendes Glied. |
+
+### Sehne (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Sehne | Längliches zugfestes, meist flexibles Element, das Zugkraft zwischen Körperteilen überträgt. | Muskel-Sehne; Zugseil, Bowdenzug, tension member, Bogensehne. Signal-/Stromkabel ohne Zugfunktion eher Kanal/Strang. |
+
+### Band (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Band | Flexibles flaches längliches Element, das um, an oder zwischen Körperteilen liegt und diese bindet, führt oder bewegt. | Gelenkband; Gurt, Klebeband, Förderband, Riemen. Seil ist strangförmig; Band kann auch bloß längliches flächiges Material sein. |
+
+### Herz / Pumpe (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Herz / Pumpe | Funktionsorgan, das ein Medium durch wiederholte oder kontinuierliche Kraftwirkung durch einen Kreislauf oder Leitungsweg fördert. | Biologisches Herz; Kunstherz, Wasserpumpe, Luftpumpe. Herz einer Stadt oder Maschine bedeutet Zentralteil/Wichtigkeit und gehört nicht automatisch zu Pumpe. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Herz/Pumpe | Biologisches Herz | Funktionseinheit zum Fördern eines Mediums → anatomische Pumpe. |
+
+### Gehirn / Steuerzentrum (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Gehirn / Steuerzentrum | Zentraler Funktionsbereich, der Informationen verarbeitet und daraus abgestimmte Steuerung anderer Teile erzeugt. | Gehirn; Robotersteuerung, Rechner als Steuerzentrale, brain eines Systems. Ein Speicher allein ist kein Gehirn; Intelligenz als Eigenschaft separat. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Gehirn/Steuerzentrum | Biologisches Gehirn | Informationsverarbeitende Steuerzentrale → anatomisches Gehirn. |
+
+### Lunge (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Lunge | Struktur mit großer wirksamer Kontaktfläche, die Gase zwischen einem Träger und seiner Umgebung austauscht. | Lunge; künstliche Lunge, Membran-Gasaustauscher. „Grüne Lunge“ als funktionale Analogie nur bei tatsächlichem Gasaustausch. |
+
+### Magen / Verarbeitungskammer (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Magen / Verarbeitungskammer | Aufnehmender Innenbereich, in dem zugeführter Stoff gesammelt und für weitere Verarbeitung umgewandelt wird. | Magen; Fermentations-/Reaktionskammer als Analogie. Reiner Speicher ohne Verarbeitung ist Gefäß. |
+
+### Drüse (Kandidat; Stand 07.12.2026)
+
+| Begriff | Synonyme, Referenzlesarten und Ergebnis | Status / weiterer Kern |
+|---|---|---|
+| Euter / Zitze | Milchdrüse, Brustdrüse; engl. nipple auch Sauger, Anschlussnippel, frz. mamelon auch Hügel. | P: Drüse/Nährmedium; Zitze als Erhebung/Knopf oder Anschlusszapfen prüfen. Euter als Organ nicht automatisch Zitze. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Drüse | Organ oder Einheit, die einen bestimmten Stoff erzeugt und gezielt an einen anderen Bereich abgibt. | Speicheldrüse; Schweißdrüse, Dosier-/Sekretionseinheit als Analogie. Abgabe ohne Erzeugung genügt nicht. |
+
+### Blut / Nährmedium / Kreislaufmedium (Kandidat; Stand 07.12.2026)
+
+- **Blut/Nährmedium:** Autor befürwortet die breite Nährstofflösungslesart. Arbeitskern: stoffliches Medium, das ein System mit benötigten Stoffen versorgt. Prototyp Blut; Pflanzensaft, Nährlösung, Zellkulturmedium als Anwendungen, Lymphe und andere Transportmedien als Grenzfälle. Zirkulation ist keine zwingende Voraussetzung des breiteren Vorschlags. Die ältere Kreislaufdefinition unten bleibt als dokumentierte engere Lesart erhalten. Blut ist biologisch keine reine Lösung, sondern enthält auch Zellen; Nährmedium ist daher geeigneter als wörtlich Nährstofflösung. Komposita bei Bedarf: Nährmedium + Mensch → menschliches Blut; Nährmedium + Baum → Baumsaft; Nährmedium + Zelle → Zellkulturmedium. Bildungen sind Kandidaten.
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Blut / Kreislaufmedium (älterer engerer Kern; siehe Nährmedium oben) | Im Inneren eines Systems zirkulierender Träger, der Stoffe zwischen Funktionsabschnitten verteilt. | Blut; Nährlösung, Wärmeträger in einem Kreislauf als Analogie. Ein bloßer Wasserstrom ist nicht automatisch Blut. Blut als spezifischer biologischer Stoff erfordert ggf. weitere Merkmale. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Blut/Kreislaufmedium | Blut | Biologischer Stoff im Kreislauf; allgemeines Medium bleibt breiter. |
+
+### Zelle (Kandidat; Stand 07.12.2026)
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Zelle / Wabe (E) | Abgegrenzte kleine Funktions- oder Raumeinheit innerhalb einer größeren Struktur. Zelle, Wabe, Kammer, Batteriezelle. | Finn. [kenno](https://www.suomisanakirja.fi/kenno): Wabe/Zelle; Zusammensetzungen für Solar- und Brennstoffzelle. Lebendigkeit ist spezielles Register, kein Erfordernis der allgemeinen Zelle. Wabe als Verband oder einzelne Zelle je Kontext. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Zelle | Abgegrenzte, als elementare Einheit organisierte Kammer oder Funktionseinheit eines Systems. | Biologische Zelle; Batteriezelle, Wabenzelle, Gefängniszelle, Tabellenzelle. Funktionale Autonomie und räumliche Abgrenzung können unterschiedlich relevant sein; Teil und Gefäß abgrenzen. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Zelle | Biologische Zelle | Organisierte elementare Einheit → Lebenseinheit; Batteriezelle und Tabellenzelle andere Ausprägungen. |
+
+### Gewebe (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Gewebe | Flächig oder räumlich zusammenhängender Verband vieler verflochtener oder zusammenwirkender kleiner Struktureinheiten. | Körpergewebe; Textilgewebe, tissue/fabric. Netz betont Verbindungen und Maschen; Gewebe zusammenhängende Materialbildung. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Gewebe | Biologisches Gewebe | Organisierter Materialverband; Textilgewebe konkurrierender Prototyp. |
+
 ## Hüllen, Öffnungen und selektive Durchleitung
+
+#### Gemeinsame Angaben – Konkreta, Stand 07.12.2026
+
+| Familie | Vorschlag für einen gemeinsamen Kern / verbleibende Trennung |
+|---|---|
+| Schale/Hülle – Kappe/Haube – Kruste – Schuppe – Manschette/Hülse | Schale als allgemeine äußere Begrenzung; Kappe als aufgesetzte Endhülle, Kruste als feste Oberflächenschicht, Schuppe als überlappende Einzeleinheit; Manschette/Hülse als abschnittsweise Umfassung. Prüfen, welche Unterschiede durch Teil, Ort, Material und Konfiguration hinreichend spezifizierbar sind. |
+| Gefäß – Becken – Kammer – Fassung – Gussform | Gemeinsam Aufnahmebereich mit begrenzender Struktur; Kammer als Teilraum, Fassung als lagebestimmende Aufnahme eines Gegenstücks, Gussform als gestaltgebende Aufnahme. Gefäß allein deckt den jeweils charakteristischen Zweck nicht ausdrücklich ab. |
 
 ### Öffnung (Altstand 30.11.2026)
 
@@ -1591,6 +3361,24 @@ Unregelmäßigkeit in geschlossener Hülle, Fehlen von Fläche, Loch, Körperöf
 
 **XY-Ergänzung (30.11.2026):** XY: Unterbrechung einer sonst geschlossenen Hülle, z. B. Fenster, Türöffnung, Loch. Historische Gegenform Hülle/Schale/Haut/Rinde als alternative Partneridee erhalten, nicht als Ersatz für den heutigen Verschluss festgelegt. (Vokabeln, Z. 446–448)
 
+#### Stand 07.12.2026 – Konkreta
+
+| Begriff | Synonyme, Referenzlesarten und Ergebnis | Status / weiterer Kern |
+|---|---|---|
+| Pore | Loch, kleine Öffnung, Hautpore, Poren im Gestein. | P: Öffnung; bei geschlossener Pore im Werkstoff Hohlraum/Inneres, keine durchgehende Passage voraussetzen. |
+
+| Primitiv | Knappe Definition | Alltagsinstanz und allgemeinere Anwendungen |
+|---|---|---|
+| Öffnung | Örtliche Unterbrechung einer sonst begrenzenden Fläche oder Hülle. | Loch in einer Wand; Körperöffnung, Fensteröffnung, Durchbruch, aperture. Eine Öffnung kann abgedeckt sein; Offenheit/Durchlässigkeit ist ein anderer Sachverhalt. |
+
+| Referenzbegriff | Arbeitskern / Prüfansatz | Anwendungen / Grenze |
+|---|---|---|
+| Loch / Pore | Siehe Öffnung; ein Hohlbereich ohne durchgehende Passage wird durch Grube/Höhle bzw. Inneres + Raumbereich beschrieben. | Loch in der Wand, Poren einer Membran. **Kein eigener Kandidat.** |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Tor / Portal (P) | Für den Durchtritt ausgebildeter größerer Zugang an einer Begrenzung, häufig mit Verschlusselement. | Gartentor, Stadttor, Portal, gate. Öffnung bezeichnet den Durchlassbereich, Verschluss das bewegliche Bauteil. Kombinierte Typbestimmung; keine freie Gleichsetzung von Portal und Türblatt. |
+
 ### Verschluss (Original: `¬Öffnung`) (Altstand 30.11.2026)
 
 Verschluss, Deckel, Fenster, Tür. **Bestand; Arbeitsname.**
@@ -1600,6 +3388,24 @@ Verschluss, Deckel, Fenster, Tür. **Bestand; Arbeitsname.**
 - C: kein belegtes Beispiel.
 
 **XY-Ergänzung (30.11.2026):** XY: historische Alternativpaarung Öffnung/Hülle; Verschluss und Hülle sind nicht immer identisch (Flaschenwand vs. Deckel). Schale bleibt separater Kandidat. (Vokabeln, Z. 446–448)
+
+#### Stand 07.12.2026 – Konkreta
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Stopfen / Pfropf (E/P) | Gegenstand oder Stoffansammlung, die einen Durchgang durch Einsetzen bzw. Ansammlung behindert. Korken, Pfropfen, Stöpsel, Verstopfung. | Frz. [bouchon](https://www.cnrtl.fr/definition/bouchon): Flaschenstopfen, Leitungsverstopfung, Stau; russ. [probka](https://yap.town/d/russian-to-english/%D0%BF%D1%80%D0%BE%D0%B1%D0%BA%D0%B0/): Stopfen, Verkehrsstau. Verschluss um nicht absichtlich gebildete Hindernisse prüfen; defekter Verschluss bleibt Bauteil. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Verschluss | Teil einer Struktur, der eine Öffnung bestimmungsgemäß verschließen kann. | Flaschendeckel; Tür, Stopfen, Ventilverschluss. Als Bauteil auch im offenen Zustand vorhanden; Zustandslesart separat. |
+
+| Referenzbegriff | Arbeitskern / Prüfansatz | Anwendungen / Grenze |
+|---|---|---|
+| Tür | Bewegliches oder entfernbares Element, das eine Passage in einer Begrenzung öffnet oder schließt. | Haustür, Fahrzeugtür, Klappe, gate. Fenster und Verschluss überlappen; vorerst spezifische Lesart von Verschluss mit Passagenzweck, Kandidat zur Prüfung. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Verschluss | Tür oder Deckel | Konkurrenz mehrerer Grundtypen; konkrete Auswahl später. |
 
 ### Fenster (Altstand 30.11.2026)
 
@@ -1611,6 +3417,16 @@ Autorbeispiel: Fenster als Öffnung in einer Wand oder als Verschluss; Browserfe
 - B: kein belegtes Beispiel.
 - C: kein belegtes Beispiel.
 
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Fenster | Begrenzter Ausschnitt in einer Fläche, der Einblick, Zugang oder die Darstellung eines abgegrenzten Inhalts ermöglicht. | Hausfenster; Sichtfenster, Browserfenster (window). Geometrische Öffnung und konkreter Verschluss unterscheiden; Eigenständigkeit gegenüber Öffnung offen. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Fenster | Gebäudefenster | Bereits prototypisch; Bildschirmfenster ist eine allgemeinere analoge Anwendung. |
+
 ### Schale (Altstand 30.11.2026)
 
 Struktur, die einen Inhalt umgibt und begrenzt; Schale, Hülle, Schüssel. **Kandidat.**
@@ -1621,6 +3437,29 @@ Struktur, die einen Inhalt umgibt und begrenzt; Schale, Hülle, Schüssel. **Kan
 
 **XY-Ergänzung (30.11.2026):** XY Hülle: Schale, Haut, Rinde, begrenzende Struktur; historisch Partner der Öffnung. Abgrenzung zu Verschluss und Gefäß prüfen statt einen doppelten Hülle-Eintrag anzulegen. (Vokabeln, Z. 446–453)
 
+#### Stand 07.12.2026 – Konkreta
+
+| Begriff | Synonyme, Referenzlesarten und Ergebnis | Status / weiterer Kern |
+|---|---|---|
+| Kapsel | Gehäuse, Hülle, Gelenkkapsel, Medikamentenkapsel, Raumkapsel. | P: Schale/Gefäß. |
+| Fell | Pelz, Behaarung, Überzug; engl. coat auch Tierfell, Mantel, Anstrich. | P: Hülle/Schale um faserige Bedeckung erweitern, Faser als Spezifikation. |
+
+| Referenzwort | Zusätzlicher Befund | Konsequenz |
+|---|---|---|
+| Französisch gangue | Umgebendes Gestein eines Minerals, umhüllende biologische Substanz, verdeckende geistige Hülle. | Schale/Hülle um umgebende, nicht notwendig dünne oder funktional absichtliche Stoffmassen erweitern. Ein Kristall im Gestein kann in einer Hülle liegen, ohne ablösbares Schalenbauteil. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Schale / Hülle | Umschließende oder anliegende Begrenzungsstruktur, die einen Inhalt von seiner Umgebung abgrenzt. | Eierschale; Nussschale, Haut, Rinde, Gehäuse, shell. Schüssel als aufnehmende Schale; Gefäß betont Aufnahme. |
+
+| Referenzbegriff | Arbeitskern / Prüfansatz | Anwendungen / Grenze |
+|---|---|---|
+| Haut | Siehe Schale/Hülle: anliegende äußere Grenzschicht eines Körpers. | Menschenhaut, Fruchthaut, Außenhaut eines Schiffs, skin eines Flugzeugs. **Kein zusätzlicher Kandidat neben Schale ohne nachgewiesenen Unterschied**; hier als Register aufgenommen. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Schale/Hülle | Haut | Biologische Außenhülle; Rinde, Gehäuse weitere mögliche Speziallesarten. Keine konkurrierenden automatischen Ableitungen. |
+
 ### Membran (Altstand 30.11.2026)
 
 Dünne Schicht zur Trennung zweier Bereiche; Membran, Trennschicht. **Kandidat.**
@@ -1629,6 +3468,12 @@ Dünne Schicht zur Trennung zweier Bereiche; Membran, Trennschicht. **Kandidat.*
 - B: kein belegtes Beispiel.
 - C: kein belegtes Beispiel.
 
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Membran | Dünne flächige Trennschicht zwischen zwei Bereichen. | Zellmembran; Trommelfell, Lautsprechermembran, Trennfolie. Durchlässigkeit ist optional; Abgrenzung zu Schale/Schicht prüfen. |
+
 ### Filter (Altstand 30.11.2026)
 
 Struktur zur selektiven Weiterleitung; Filter, Sieb. **Kandidat.**
@@ -1636,6 +3481,20 @@ Struktur zur selektiven Weiterleitung; Filter, Sieb. **Kandidat.**
 - A: kein belegtes Beispiel.
 - B: kein belegtes Beispiel.
 - C: kein belegtes Beispiel.
+
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Filter | Struktur, die beim Durchgang verschiedene Bestandteile nach einem Kriterium unterschiedlich passieren lässt. | Kaffeefilter; Sieb, Luftfilter, optischer Filter, Datenfilter. Kann selektiv durchlassen, zurückhalten oder abschwächen. |
+
+| Referenzbegriff | Arbeitskern / Prüfansatz | Anwendungen / Grenze |
+|---|---|---|
+| Niere | Funktionsorgan zur selektiven Abtrennung und Regulierung von Stoffen in einem zirkulierenden Medium. | Niere; künstliche Niere, Dialysesystem. Filter allein erfasst nicht alle Nierenleistungen; wahrscheinlich als spezieller Filter beschreibbar. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Filter | Sieb | Selektiver Durchgang → mechanisches Sieb; Filter nicht generell porös. |
 
 ### Gefäß (Altstand 30.11.2026)
 
@@ -1647,8 +3506,35 @@ Quelle: Vokabeln Z. 450–453.
 - B: Tank_Gefäß – Tank hat Behältercharakter (Prüfung der Klassifikation).
 - C: Wasser_Ort:Gefäß – Wasser ist am Ort des Gefäßes (Inneres bei Präzision ergänzen).
 
+#### Stand 07.12.2026 – Konkreta
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Tasche / Nische (E/P) | Lokal abgegrenzter Hohlraum oder Einschluss in einer größeren Struktur. Hosentasche, Lufttasche, Gesteinseinschluss, Zahnfleischtasche, Beutel. | Frz. [poche](https://www.cnrtl.fr/definition/poche): Tasche, Sack, Wasser-/Gas-/Mineraleinschluss. Bestehendes Gefäß/Hülle prüfen; Tasche kann auch ohne eigens hergestellte Behälterwand bestehen. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Gefäß | Struktur mit einem zur Aufnahme oder Aufbewahrung von Inhalt bestimmten Innenbereich. | Trinkgefäß; Tank, Flasche, Kiste, Blutgefäß (bei Leitungsfunktion eher Kanal). Ein leerer Behälter bleibt Gefäß; Hülle kann auch ohne eigenständigen Aufnahmeraum bestehen. |
+
+| Referenzbegriff | Arbeitskern / Prüfansatz | Anwendungen / Grenze |
+|---|---|---|
+| Tasche / Sack | Flexible oder teilflexible, zur Aufnahme und Beförderung von Inhalt bestimmte Hülle mit Öffnung. | Hosentasche, Beutel, Rucksack, bag/pouch. Wahrscheinlich Gefäß + Hülle + Flexibilität; kein separater Kern für jede Taschenart. |
+
+| Referenz | Präzisierung der Alltagsinstanz | Grenze / möglicher Aufbau |
+|---|---|---|
+| Flasche / Tasse / Kiste | Alltagsvarianten des Gefäßes: verengte Mündung, Trinkrand oder kastenförmige Hülle. | Über Gefäß, Hals/Mündung, Henkel, Platte/Konfiguration und Verschluss beschreiben; Typ und aktuell enthaltener Stoff unterscheiden. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Gefäß | Trinkgefäß/Tasse | Sehr häufig, aber Flasche, Schüssel und Kiste konkurrieren. Vorläufig keine einzige feste Speziallesart; Komposita möglich. |
 
 ## Werkzeuge und Befestigung
+
+#### Gemeinsame Angaben – Konkreta, Stand 07.12.2026
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Trommel (P) | Drehbarer oder schwingungsfähiger rundlicher Körper mit einem ausgeprägten Umfang oder einer bespannten Stirnfläche; die beiden gebräuchlichen Typen getrennt spezifizieren. | Kabeltrommel, Waschtrommel, Musiktrommel. Ersterer Kern Walze/Gefäß, letzterer Membran/Resonanzkörper. Kein eigener allgemeiner Typ ohne Nachweis eines einheitlichen Kerns. |
 
 ### Hammer (Altstand 30.11.2026)
 
@@ -1658,6 +3544,12 @@ Mittel zur Übertragung eines mechanischen Impulses durch einen Schlag; Hammer, 
 - B: kein belegtes Beispiel.
 - C: kein belegtes Beispiel.
 
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Hammer | Schlagwerkzeug mit einem zur konzentrierten Stoßübertragung bestimmten Schlagkörper. | Handhammer; Vorschlaghammer, Klavierhammer, Hammerstein. Typisch Gewicht am Stab; Stiel nicht zwingend, sonst Ausschluss mechanischer Hammerformen. Axt und bloßes Pendel sind Grenzfälle (Schlagkörper vs. schneidende Kante bzw. Schwingfunktion). |
+
 ### Anker (Altstand 30.11.2026)
 
 Element zur räumlichen Fixierung einer Struktur; Anker, Verankerung. **Kandidat.**
@@ -1665,6 +3557,12 @@ Element zur räumlichen Fixierung einer Struktur; Anker, Verankerung. **Kandidat
 - A: kein belegtes Beispiel.
 - B: kein belegtes Beispiel.
 - C: kein belegtes Beispiel.
+
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Anker | Element, das eine Struktur gegenüber einer tragenden Umgebung örtlich fixiert. | Schiffsanker; Erdanker, Wandanker, Verankerung eines Seils. Ein Bezugspunkt im Text ist eine übertragene Lesart, nicht automatisch materieller Anker. |
 
 ### Haken (Altstand 30.11.2026)
 
@@ -1674,6 +3572,12 @@ Gekrümmtes Element zum Erfassen oder Festhalten; Haken, Haltehaken. **Kandidat.
 - B: kein belegtes Beispiel.
 - C: kein belegtes Beispiel.
 
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Haken | Gekrümmter oder abgewinkelter Fortsatz zum Erfassen, Einhängen oder Festhalten. | Kleiderhaken; Angelhaken, Kranhaken, Widerhaken (hook). Bloße Kurve ohne entsprechende Gestaltrolle genügt nicht. |
+
 ### Keil (Altstand 30.11.2026)
 
 Sich verjüngender Körper zur Trennung oder Fixierung; Keil, Spaltkeil. **Kandidat.**
@@ -1681,6 +3585,322 @@ Sich verjüngender Körper zur Trennung oder Fixierung; Keil, Spaltkeil. **Kandi
 - A: kein belegtes Beispiel.
 - B: kein belegtes Beispiel.
 - C: kein belegtes Beispiel.
+
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Keil | Körper mit sich verjüngender Querschnittsform, der zwischen Flächen eindringt, trennt oder fixiert. | Spaltkeil; Türkeil, Keilform einer Schneide. Konischer Dorn ist verwandte, nicht identische Form. |
+
+### Griff / Henkel (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Griff / Henkel | Ausgebildeter Teil eines Körpers, über den ein anderer Träger den Körper kontrolliert greifen, tragen oder betätigen kann. | Türgriff, Tassenhenkel, Werkzeuggriff, handle. Ein Hand/Greifer hält aktiv; Griff ist greifbarer Ansatz am Objekt. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Griff/Henkel | Handgriff | Greif-/Betätigungselement → manueller Griff. |
+
+### Schneide / Klinge (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Schneide / Klinge | Körper oder Kante mit schmalem, zum Trennen von Material bestimmten Wirkbereich. | Messerklinge, Rasierklinge, Sägeblatt, blade. Keil als Form kann Schneide bilden, ist auch zur Fixierung verwendbar. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Schneide/Klinge | Messer | Schneidwerkzeug als Prototyp; Klinge ist ggf. nur ein Teil des Messers. Eine vollständige Typgleichsetzung wäre zu weit. |
+
+### Nadel / Stift (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Nadel / Stift | Schlanker steifer Körper mit einem zum punktuellen Eindringen, Positionieren oder Markieren bestimmten Ende. | Nähnadel, Injektionsnadel, Pin, Steckstift. Nagel als Befestigungsstift; Schreibstift ggf. Stoffabgabe an Spitze. Nicht jeder Stab ist Nadel. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Nadel/Stift | Nähnadel | Dünnes spitzes Werkzeug → Nähnadel; medizinische Nadel und Stift andere Formen. |
+
+### Schraube (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Schraube | Länglicher oder rotationsfähiger Körper mit schraubenförmigem Profil, der Drehung in Vorschub, Befestigung oder Förderung umsetzt. | Metallschraube, Spindel, Archimedische Schraube. Ein bloßer Spiralstreifen ist keine Schraube; Gewinde als Profil. |
+
+### Rad (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Rad | Rundes, um eine Achse drehbares Glied, das Rollen, Kraftübertragung oder Umlenkung ermöglicht. | Fahrrad-/Wagenrad, Zahnrad, Riemenscheibe, wheel. Kreis ist Form, Rad ein Funktionskörper. |
+
+### Achse / Welle (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Achse / Welle | Längliches zentrales Glied oder Bezugslinie, um das/ die Drehbewegung stattfindet bzw. über das Drehmoment übertragen wird. | Radachse, Antriebswelle, rotation axis. Physische Achse von idealisierter Linie unterscheiden; Welle überträgt Drehmoment, feste Achse ggf. nur lagert. |
+
+### Lager (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Lager | Bauteil, das ein bewegliches Glied aufnimmt, führt und in relevanten Richtungen abstützt. | Kugellager, Gleitlager, bearing. Warenlager und Zeltlager sind Speicher/Aufenthaltsort, nicht dieselbe technische Lesart. |
+
+### Feder (Kandidat; Stand 07.12.2026)
+
+| Begriff | Synonyme, Referenzlesarten und Ergebnis | Status / weiterer Kern |
+|---|---|---|
+| Feder | Vogelfeder, Schreibfeder, mechanische Feder, Nut-Feder-Verbindung. | N (offene Zusammenführung): biegsames, rückstellfähiges Wirkglied bzw. Auswuchs; Gestalt/Elastizität/Funktion nicht bei allen Lesarten gleich. Vogelfeder als Faser-/Flächenstruktur, Nut-Feder als Zunge/Zapfen, Schreibfeder als Spitze. Mechanische Feder bestehend, keine ungeprüfte Fusion. |
+
+| Referenzwort | Zusätzlicher Befund | Konsequenz |
+|---|---|---|
+| Französisch ressort | Mechanische Feder, antreibender Grund, innerer Beweggrund. | Mechanische Feder im Feld Energie/Speicher/Impuls; übertragene Antriebslesart interessant. Keine hinreichende Verbindung zu Vogelfeder. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Feder | Elastisches Element, das bei Verformung Energie speichert und durch Rückstellkraft eine Ausgangsform oder Lage wieder anstrebt. | Schraubenfeder, Blattfeder, Feder eines Mechanismus. Vogelfeder ist flächiger leichter Hautfortsatz; Form und Elastizität über Blatt/Faser prüfen, keine Gleichsetzung. |
+
+### Schloss / Riegel (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Schloss / Riegel | Betätigbare Einrichtung, die einen Zugang oder eine Relativbewegung gegen unbeabsichtigtes oder unbefugtes Öffnen sichert. | Türschloss, Vorhängeschloss, Riegel, lock. Verschluss schließt eine Öffnung; Schloss sichert gegen Betätigung. Eigenständigkeit gegenüber Verschluss + Funktion prüfen. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Vorhängeschloss / Verriegelung (Erweiterung) | Bestehender Kern Schloss/Riegel: Element, das einen beweglichen Verschluss oder eine Verbindung gegen unbeabsichtigtes oder unbefugtes Lösen sichert. | Türschloss, Arretierung, Sicherheitsschloss, latch. Kein zusätzliches Primitiv; mechanische Bestimmung von der abstrakten Sperre unterscheiden. |
+
+### Schlüssel (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Schlüssel | Gegenstück oder spezifizierter Zugangsträger, dessen Übereinstimmung mit einer Sicherung deren Freigabe ermöglicht. | Türschlüssel, Schlüsselkarte, kryptographischer Schlüssel, key. Schraubenschlüssel ist Werkzeug zum Drehen, Lösungsschlüssel als Zuordnung/Information. |
+
+### Schalter (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Schalter | Betätigungselement, das eine Funktionsverbindung oder den Betriebszustand zwischen unterscheidbaren Alternativen umstellt. | Lichtschalter, Ventilschalter, Weiche, software switch. Zustandswechsel ohne bedienbares oder steuerbares Element reicht nicht. |
+
+### Ventil (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Ventil | Bauteil, das den Durchgang eines Mediums durch einen Kanal gezielt regelt, freigibt oder sperrt. | Wasser-/Gasventil, Herzklappe, Rückschlagventil. Filter selektiert nach Bestandteilen; Ventil regelt den Fluss. Ggf. Verschluss + Kanal + Regelung. |
+
+### Düse (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Düse | Geformter Endabschnitt eines Kanals, der einen austretenden Strom bündelt, richtet oder verteilt. | Sprühdüse, Strahldüse, nozzle, Ausguss. Mündung ist bloß endständige Öffnung; Düse prägt Flussform. |
+
+### Trichter (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Trichter | Sich von einer breiten Aufnahmeöffnung zu einem schmalen Auslass verengender Leitkörper. | Küchentrichter, Einfülltrichter, funnel. Kann in beiden Richtungen durchströmt werden; typbestimmende Form bleibt. |
+
+### Pinsel / Bürste (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Pinsel / Bürste | Bündel vieler flexibler kurzer Stränge an einem Ansatz, das durch Flächenkontakt Stoff verteilt, löst oder ordnet. | Malpinsel, Zahnbürste, Haarbürste, brush. Bürste/Pinsel unterscheiden primär Steifigkeit und Zweck; vorerst ein gemeinsamer Kern. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Bürste / Besen (Erweiterung) | Bestehender Pinsel/Bürste-Kern: Ansatz mit zahlreichen flexiblen kurzen oder längeren Strängen, die im Flächenkontakt Stoff verteilen, entfernen oder ordnen. | Besen, Kehrbürste, Bürstenwalze, brush. Keine zusätzliche Wurzel nur für Handgröße oder Kehrzweck. |
+
+### Schwamm (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Schwamm | Körper mit vielen kleinen zugänglichen Hohlräumen, der Flüssigkeit aufnehmen und wieder abgeben kann. | Naturschwamm, Putzschwamm, poröser Schaumkörper. Filter hat selektiven Durchgang, Schwamm Speicheraufnahme. |
+
+### Tuch (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Tuch | Flexibler flächiger Materialkörper zum Bedecken, Umhüllen, Tragen oder Wischen. | Stofftuch, Lappen, Schal, Segeltuch, cloth. Gewebe als Materialstruktur, Tuch als abgrenzbarer flexibler Flächenkörper. |
+
+### Kleidung (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Kleidung | Am Körper getragene, an dessen Form und Bewegung angepasste Hülle mit Schutz-, Bedeckungs- oder Gestaltungsfunktion. | Hemd, Hose, Handschuh, Schutzkleidung. Schuh als Fußhülle; Kleidung gegenüber Schale + Körper ggf. redundant. |
+
+| Referenz | Präzisierung der Alltagsinstanz | Grenze / möglicher Aufbau |
+|---|---|---|
+| Schuh / Stiefel | Am Fuß getragene, für Auflage, Schutz oder Bewegung ausgebildete Hülle. | Fuß + Kleidung/Schale; längerer Schaft für Stiefel. Keine zusätzliche Wurzel für jeden Bekleidungstyp. |
+
+### Leiter (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Leiter | Struktur mit wiederholten tragenden Zwischenstufen zur Überwindung eines Höhen- oder Zugangsverlaufs. | Anlegeleiter, Treppe als gestufte Struktur, climbing ladder. Elektrischer Leiter bezeichnet Material-/Durchgangsfunktion und ist andere Lesart. |
+
+### Gabel (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Gabel | Stiel- oder schaftförmiger Körper mit zwei oder mehreren aus einem gemeinsamen Ansatz hervorgehenden Zinken. | Essgabel, Heugabel, Gabel eines Fahrrads, fork. Ast ist jede Verzweigung; Gabel betont wenige nahe Zinken am gemeinsamen Ende. |
+
+### Löffel (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Löffel | Kleine aufnehmende Mulde an einem Betätigungs- oder Tragglied. | Esslöffel, Schöpfkelle, Baggerschaufel bei entsprechender Form. Gefäß plus Stiel als mögliche Zerlegung. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Schaufel (P) | Flächiges, häufig leicht gewölbtes Wirkglied zum Untergreifen, Aufnehmen oder Versetzen loser Stoffe. | Gartenschaufel, Schneeschaufel, Baggerschaufel, scoop. Löffel besitzt kleine aufnehmende Mulde, Schaufel betont Untergreifen; Löffel/Blatt als mögliche Zusammenführung. |
+
+| Referenz | Präzisierung der Alltagsinstanz | Grenze / möglicher Aufbau |
+|---|---|---|
+| Löffel / Messer / Gabel | Bereits Löffel, Schneide/Klinge und Gabel als Kerne vorhanden; Messer ist konkrete Kombination mit Griff/Stiel. | Nicht erneut aufnehmen. |
+
+### Kamm (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Kamm | Reihe mehrerer annähernd paralleler Zinken an einem gemeinsamen Rücken, die Material zwischen sich führen oder trennen. | Haarkamm, Rechen, Kammschiene, comb. Zahnreihe als mögliche Konstruktion. |
+
+### Schirm (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Schirm | Ausgespannte, räumlich angeordnete Abdeckungs- oder Abschirmfläche, die eine Einwirkung von einem Bezugsbereich fernhält. | Regenschirm, Sonnenschirm, Lampenschirm, Schutzschirm. Dach ist ortsfeste oder bauliche obere Abdeckung; Schirm kann seitlich angeordnet sein. Bildschirm ist andere Funktionslesart. |
+
+### Nut / Rille (Kandidat; Stand 07.12.2026)
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Rinne / Schlucht (E/P) | Längliche, seitlich begrenzte Vertiefung. Rille, Nut, Schlucht, Rinne, Kehle. | Frz. [gorge](https://www.cnrtl.fr/definition/gorge): Kehle, Schlucht, technische Rille. Bestehende Nut/Rille und Kanal vergleichen; geschlossene Kehle ist ein Kanal, nicht notwendig offene Rinne. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Nut / Rille | Schmale längliche Vertiefung entlang einer Oberfläche, oft zur Führung oder Aufnahme eines Gegenstücks. | Holzverbindungsnut, Schallplattenrille, Reifenrille, groove. Grube ist örtliche Vertiefung; Nut länglicher Verlauf. |
+
+### Polster (Kandidat; Stand 07.12.2026)
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Puffer / Polster (E/P) | Zwischengefügte Struktur, die Einwirkungen aufnimmt und abmildert oder vorübergehend aufnimmt. Polster, Stoßpuffer, Zwischenspeicher. | Frz. [tampon](https://www.larousse.fr/dictionnaires/francais-anglais/tampon/75653): Polster/Tupfer, Stopfen, Stempel, Pufferzone; [Collins](https://www.collinsdictionary.com/de/worterbuch/franzosisch-englisch/tampon): Speicherpuffer. Puffer als abmilderndes Zwischenglied; Stempel und Stopfen nur verwandte Register, keine Zwangsfusion. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Polster | Nachgiebige Schicht oder Körperauflage, die Druck verteilt oder Stöße abmildert. | Sitzpolster, Kissen, Verpackungspolster, cushion. Feder speichert Rückstellenergie; Polster betont flächige Auflage und Dämpfung. |
+
+### Dichtung (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Dichtung | Zwischen anliegenden Körperflächen angeordnete Struktur, die einen unerwünschten Durchgang an der Fuge vermindert. | Gummidichtung, Dichtungsring, gasket/seal. Verschluss schließt eine Öffnung; Dichtung füllt eine mögliche Passage an einer Kontaktzone. |
+
+### Hebel (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Hebel | Relativ steifes Betätigungsglied, das eine um einen Bezugspunkt wirkende Kraft oder Bewegung auf einen anderen Ansatz überträgt. | Brechstange, Wippe, Schalthebel, lever. Arm ist allgemeiner, Hammer betont Schlag; Hebel überträgt Kraft über wirksame Hebelarme. |
+
+### Kolben (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Kolben | In einem begrenzenden Führungsraum längs verschiebbares Element, das dabei Druck, Volumen oder Bewegung überträgt. | Spritzenkolben, Motor-/Pumpenkolben, piston. Stange allein ist kein Kolben; Kolben einer Pflanze ist homonym. |
+
+### Kappe / Haube (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Kappe / Haube | Geformte Abdeckung, die über einen End- oder Hauptabschnitt eines Körpers gesetzt werden kann. | Flaschenkappe, Ventilkappe, Motorhaube, Schutzhaube, cap/hood. Schale umfasst allgemein Hüllen; Kappe ist als aufsetzbare Überdeckung typbestimmt, Verschluss schließt ggf. zusätzlich eine Öffnung. |
+
+### Manschette / Muffe (Kandidat; Stand 07.12.2026)
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Manschette / Muffe / Ärmel (E) | Umfangende, röhrenartige Hülle um einen Abschnitt einer Struktur. Manschette, Rohrmuffe, Ärmel, Schutzhülse. | Frz. [manchon](https://www.cnrtl.fr/definition/manchon): Handwärmer, zylindrische Schutz-/Verbindungshülle, umgebende Gewebemasse. Bestehende Manschette/Hülse verbreitern. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Manschette / Muffe | Den Umfang eines länglichen Körpers abschnittsweise umschließendes Anschluss-, Halte- oder Schutzelement. | Hemdmanschette, Rohrmuffe, Kabelmanschette, sleeve/collar. Ring kann schmal und ohne Umhüllungsstrecke sein; Hülle ist allgemeiner. |
+
+### Hülse (Kandidat; Stand 07.12.2026)
+
+| Begriff | Synonyme, Referenzlesarten und Ergebnis | Status / weiterer Kern |
+|---|---|---|
+| Schote | Hülse, Scheide, Umhüllung; span. vaina Schote, Schwertscheide, Nervenscheide. | P: bestehende Hülse/Schale um pflanzliche und anatomische Register erweitern. |
+
+| Referenzwort | Sprachlicher Befund | Auswirkung auf Bestand (Vorschläge) |
+|---|---|---|
+| Spanisch vaina | Schote, Scheide, Hülse. | Hülle/Hülse/Kanal als Familie; ein Rohr ist kein Behälter für ein bestimmtes Gegenstück. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Hülse | Länglicher hohler Körper, der einen länglichen Gegenkörper oder Inhalt umschließen oder führen kann. | Stifthülse, Lagerhülse, Patronenhülse, sleeve. Kanal betont Durchleitung, Hülse den umschließenden baulichen Gegenstand; Übergang zu Manschette. |
+
+### Flansch (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Flansch | Seitlich ausladender Rand oder Ring eines Bauteils, an dem ein anderes Bauteil befestigt oder abgestützt werden kann. | Rohrflansch, Befestigungsflansch, flange. Lippe ist ein vorspringender Rand, Flansch betont Anschlussfläche. Ein glatter Rohrstutzen hat keinen Flansch. |
+
+### Öse (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Öse | Kleiner durch einen Rand begrenzter Durchlass, der zum Durchführen, Befestigen oder Einhängen eines Strangs bestimmt ist. | Schnüröse, Ringöse, Nadelöhr, eyelet. Ring ist die Form; Öffnung der Durchlass; Öse hat Befestigungs-/Führungsbestimmung. |
+
+### Klammer / Clip (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Klammer / Clip | Kleines umgreifendes oder anliegendes Element, das durch Form, Federkraft oder Verformung Teile zusammenhält. | Büroklammer, Halteclip, Wäscheklammer, bracket/clip. Kiefer bezeichnet gegenüberliegende Klemmglieder; Klammer das Halteelement als Ganzes. Schriftklammer ist Form-/Gruppierungsanalogie. |
+
+### Schließe / Schnalle (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Schließe / Schnalle | Lösbares Verbindungselement, das flexible Stränge oder Bänder in einer gewählten Lage zusammenfügt und hält. | Gürtelschnalle, Gurtschließe, clasp/buckle. Verschluss ist allgemeiner, Klammer hält auch starre Körper. Reißverschluss nutzt eine Reihe ineinandergreifender Elemente. |
+
+### Schablone (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Schablone | Geformtes oder markiertes Hilfsmittel, das beim Übertragen, Prüfen oder Wiederholen eine bestimmte Gestalt bzw. Anordnung vorgibt. | Zeichenschablone, Bohrschablone, Schnittmuster, template. Gussform wirkt durch Ausfüllen eines Formraums; Schablone kann eine Linie oder Lochanordnung vorgeben. |
+
+### Gussform / Formkörper (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Gussform / Formkörper | Aufnehmende oder formgebende Struktur, deren begrenzende Oberflächen einem verformbaren Stoff beim Einbringen eine bestimmte Gestalt geben. | Kuchenform, Gussform, Eiswürfelform, mould. Modell zeigt die Gestalt, Formkörper erzeugt sie. Allgemeine Konfiguration bleibt eigener abstrakter Kern. |
+
+### Stempel (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Stempel | Wirkfläche oder Körper mit vorgegebener Struktur, die beim Andrücken eine entsprechende Form oder Kennzeichnung auf einen anderen Körper überträgt. | Gummistempel, Prägestempel, Stanzstempel, stamp/die. Hammer überträgt Stoß, Stempel die vorgegebene Form; Postwertzeichen ist ein Zeichen-/Werttyp, keine Stempelmaschine. |
+
+### Bohrer (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Bohrer | Werkzeugkörper, dessen endständiger Wirkabschnitt durch Rotation oder wiederholte Bewegung einen länglichen Hohlraum in Material erzeugt. | Holzbohrer, Bohrkopf, drill bit. Nadel dringt punktuell ein, Bohrer entfernt oder verdrängt Material entlang des Bohrverlaufs. Schneide und Schraube als mögliche Bausteine. |
+
+### Raspel / Feile (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Raspel / Feile | Werkzeug mit zahlreichen kleinen harten Wirkstellen, die bei gleitendem Kontakt Material von einer Oberfläche abtragen. | Holzraspel, Nagelfeile, Schleiffläche, grater/file. Säge trennt entlang eines Schnittes; Raspel trägt Fläche ab. Abrasiver Stoff kann dieselbe Funktion erfüllen ohne Werkzeugform. |
+
+### Resonanzkörper (Kandidat; Stand 07.12.2026)
+
+| Kern / Status | Allgemeiner Kern und intuitive Speziallesarten | Grenzen |
+|---|---|---|
+| Klangkörper (P) | Resonanzkörper, Instrumentenkorpus (Rumpf), Orchester (musikalische Gemeinschaft). | Keine zusätzliche Wurzel allein für diese deutsche Wortform. Resonanzkörper bleibt bestehender Kandidat. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Resonanzkörper | Geformter Körper oder Hohlbereich, der Schwingungen aufnimmt und in charakteristischer Weise verstärkt, filtert oder abstrahlt. | Gitarrenkorpus, Glockenkörper, Resonanzkammer, sounding board. Lautsprecher kann Schwingungen aktiv erzeugen; Resonanzkörper betont passive Schwingantwort. |
 
 ## Natürliche räumliche Strukturen
 
@@ -1694,6 +3914,16 @@ Autorbeispiel: atmosphärischer Himmel und Betthimmel; etwas über einem Bezugso
 - B: kein belegtes Beispiel.
 - C: kein belegtes Beispiel.
 
+#### Stand 07.12.2026 – Konkreta
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Himmel | Über einem Bezugsbereich ausgedehnte Überdeckung oder erscheinende obere Begrenzung. | Himmel über der Erde; Betthimmel, canopy, Baldachin. Eine einzelne entfernte Wolke oder bloß höhere Lage genügt nicht. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Himmel | Sichtbarer Himmel über unserem Aufenthaltsbereich | Bereits im allgemeinen Kern prototypisch enthalten; kann als feste engere Lesart dienen. |
+
 ### Wolke (Altstand 30.11.2026)
 
 Ansammlung kleinster Schwebepartikel (Original S. 21); Wolke, Staubwolke, Rauchwolke. **Kandidat aus Original.**
@@ -1702,4 +3932,719 @@ Ansammlung kleinster Schwebepartikel (Original S. 21); Wolke, Staubwolke, Rauchw
 - B: kein belegtes Beispiel.
 - C: kein belegtes Beispiel.
 
+#### Stand 07.12.2026 – Konkreta
+
+| Begriff | Synonyme, Referenzlesarten und Ergebnis | Status / weiterer Kern |
+|---|---|---|
+| Nebel | Dunst, Schwaden, Sprühnebel, Gehirnnebel, engl. fog als physische Trübung und Verwirrung. | P: Wolke (Partikel in Medium); geringe Durchsichtigkeit und unklare Information ggf. ausdrücken. Kein zwingender neuer Kern. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Wolke | Räumlich verteilte Ansammlung kleiner schwebender Partikel. | Wassertröpfchen-/Eiskristallwolke; Staub-, Rauch-, Sprühwolke. Reines Gas ohne Partikel fällt nicht unter den bisherigen Kern; digitale Cloud ist andere Analogie. |
+
+| Referenzbegriff | Arbeitskern / Prüfansatz | Anwendungen / Grenze |
+|---|---|---|
+| Rauch | Bei Verbrennung oder starker Erhitzung entstehende Wolke fein verteilter Partikel und Gase. | Kaminrauch, Brandrauch. Wahrscheinlich über Wolke und Herkunft/Feuer ausdrückbar; Dampf aus gasförmigem Wasser nicht gleich Rauch. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Wolke | Wetterwolke | Wassertröpfchen-/Eiskristallwolke; Staub- oder Rauchwolke weiter. |
+
+### Erhebung / Höcker (Kandidat; Stand 07.12.2026)
+
+| Kern | Definition | Synonyme und Speziallesarten; Abgrenzung |
+|---|---|---|
+| Erhebung / Höcker | Örtlich über seine Umgebung hinausragender Bereich eines Körpers oder einer Fläche. | Beule, Buckel, Höcker, Hügel, Berg, Kuppe, Wölbung, Schwellung, Protuberanz; frz. mamelon Brustwarze/Hügel, russ. šiška Zapfen/Beule, jap. yama Berg/Haufen/Vorsprung/Höhepunkt. Größenunabhängig; Berg als vorhandener Landschaftskern und Grat als längliche Erhebung noch nicht streichen. Ein scharfer Dorn ist ein Grenzfall; Spitze/Horn getrennt prüfen. |
+
+| Referenzwort | Sprachlicher Befund | Auswirkung auf Bestand (Vorschläge) |
+|---|---|---|
+| Japanisch yama 山 | Berg/Hügel, Haufen, hervorstehender Teil, Höhepunkt. | Berg/Erhebung/Haufen auf gemeinsamen Kern prüfen; zeitlicher Höhepunkt als übertragene Spitzenlesart. |
+
+### Regen / Schauer (Kandidat; Stand 07.12.2026)
+
+| Kern | Definition | Synonyme und Speziallesarten; Abgrenzung |
+|---|---|---|
+| Regen / Schauer | Vorgang oder Erscheinung vieler kleiner Körper, die in einem Bereich verteilt herabfallen. | Niederschlag, Dusche, Schauer, Funkenregen, Pfeilregen, Geldregen; span. lluvia auch übertragene große Menge. Wasserregen als Alltagsspeziallesart; Wind oder horizontaler Strahl nicht notwendig Regen. Abstrakter Ideenregen ist eine zusätzliche Mengenanalogie, nicht zwingend räumliches Fallen. |
+
+### Wurzel (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Wurzel | In einen umgebenden Träger oder Untergrund hineinreichender Ansatz einer Struktur, der sie dort verankert. | Pflanzenwurzel; Zahnwurzel, Haarwurzel, root einer tragenden Struktur. Mathematische Wurzel ist eigener historischer Operationsname; Ursprung einer Idee als Analogie, nicht automatisch derselbe Kern. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Wurzel | Pflanzenwurzel | Intuitiver Prototyp der bestehenden Strukturdefinition. |
+
+### Stiel / Schaft (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Stiel / Schaft | Längliches tragendes Verbindungsglied, das einen Wirk- oder Endkörper mit seiner Basis verbindet. | Blumenstiel; Hammerstiel, Löffelstiel, Schaft einer Schraube, shaft. Anders als Bein keine notwendige Abstützung nach unten. |
+
+| Referenzbegriff | Arbeitskern / Prüfansatz | Anwendungen / Grenze |
+|---|---|---|
+| Gras / Halm | Schlanker, meist aufrechter, wenig verzweigter Pflanzen- oder Strukturschaft. | Grashalm, Getreidehalm, Strohhalm als Form. Gras als flächiger Pflanzenbestand ist davon zu unterscheiden; Stiel könnte genügen. |
+
+### Blatt (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Blatt | Dünner, flächig ausgedehnter, abgrenzbarer Körper, häufig an einer Kante oder einem Ansatz befestigt. | Pflanzenblatt; Papierblatt, Sägeblatt, Türblatt, blade/leaf/sheet. Stoffwechsel bzw. Schneidwirkung nicht Teil des allgemeinen Formkerns. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Kelle / Spatel (P) | Über ein Betätigungsglied geführte flache oder schwach gewölbte Wirkfläche zum Verteilen, Glätten oder Abheben formbarer Stoffe. | Maurerkelle, Teigschaber, Spatel, spatula. Schaufel dient stärker dem Aufnehmen und Versetzen; Blatt/Griff als mögliche Zerlegung. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Blatt | Pflanzenblatt | Flächenhaftes Glied → grünes Pflanzenblatt; Papierblatt ebenfalls sehr häufig. |
+
+### Ei (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Ei | Abgegrenztes, von einer Hülle umschlossenes Entwicklungsgebilde mit Keim und typischerweise Vorrat für seine anfängliche Entwicklung. | Vogelei; Fisch-/Insektenei, egg. Unbefruchtetes Ei behält Typ; keimfähiges Saatkorn strukturell verwandt, aber nicht pauschal Ei. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Ei | Hühnerei | Ei einer häufigen Haustierart; nicht alle Eier sind Hühnereier. Als Default stark kulturabhängig. |
+
+### Samen (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Samen | Abtrennbare Fortpflanzungseinheit mit Keim, die zur Entwicklung eines neuen Organismus bestimmt ist. | Pflanzensamen; Saatgut, Spore als funktional verwandter Typ. Keim bezeichnet die Ausgangsstruktur, Samen ihre verbreitbare Einheit. Kandidat möglicherweise Keim + Hülle. |
+
+### Strauch / Büschel (Kandidat; Stand 07.12.2026)
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Strauch | Pflanze mit mehreren bodennah verzweigten Haupttrieben. | Kandidat; Büschel als Formregister |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Strauch / Büschel | Gruppe vieler nahe beieinander entspringender oder gebündelter Fortsätze mit gemeinsamem Basisbereich. | Strauch, Haarbüschel, Grasbüschel, Borstenbüschel. Bündel kann parallel gebunden sein; Strauch betont Auffächerung. |
+
+### Nest (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Nest | Geschützter, lokal abgegrenzter Aufenthalts- oder Ablageplatz, der für Nachkommen oder die Unterbringung einer Einheit eingerichtet ist. | Vogelnest; Insektennest, Nest für ein Werkstück (fixture nest), verschachteltes Gefäß (nesting) als Anordnung. Ein beliebiger Aufenthaltsort genügt nicht. |
+
+### Insel (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Insel | Abgegrenzter Bereich, der ringsum von einem andersartigen Umgebungsbereich umgeben ist. | Landinsel im Wasser; Verkehrsinsel, Kücheninsel, Wärmeinsel. Rand/Kern-Kontrast muss vollständig umgeben sein; nicht jeder isolierte Gegenstand ist Insel. |
+
+### Berg (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Berg | Großräumige örtliche Erhebung über ihre unmittelbare Umgebung mit ansteigenden Seiten. | Berg, Hügel; aufgehäufter Berg Erde. Keine feste Höhe als begriffsnotwendig; Gipfel oberer Endpunkt. |
+
+### Tal (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Tal | Längliche Vertiefung zwischen seitlich höher liegenden Bereichen. | Flusstal, Gebirgstal; Tal zwischen Wellenbergen, trough. Schale/Grube sind anders geformte Vertiefungen. |
+
+### Grube / Mulde (Kandidat; Stand 07.12.2026)
+
+| Begriff | Synonyme, Referenzlesarten und Ergebnis | Status / weiterer Kern |
+|---|---|---|
+| Delle | Vertiefung, Druckstelle, Senke, Einbuchtung, engl. dent. | P: bestehende Grube/Mulde um lokale Oberflächenvertiefungen erweitern. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Grube / Mulde | Örtliche nach innen oder unten gerichtete Vertiefung in einer sonst zusammenhängenden Oberfläche. | Erdgrube, Mulde, Delle, Krater (bei entsprechender Form). Öffnung unterbricht Hülle; Mulde kann geschlossen am Boden sein. |
+
+### Höhle (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Höhle | Überdeckter oder in einem Materialkörper liegender größerer Hohlbereich mit Zugang. | Felshöhle, Tierbau, Höhlenraum; cavity. Ein leerer Hohlraum ohne Zugang ist allgemeiner (Inneres + Raumbereich); kein neues Innenraumprimitiv. |
+
+### Küste / Ufer (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Küste / Ufer | Länglicher Grenzbereich, an dem ein festes oder begehbares Gebiet auf eine Wasserfläche trifft. | Meeresküste, Flussufer; shore. Allgemeiner Rand ist separat; wasserbezogene Lage ist Definitionsmerkmal. |
+
+### Horizont (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Horizont | Scheinbare äußere Grenzlinie des sichtbaren Umgebungsbereichs. | Horizont zwischen Himmel und Boden/Meer; Sichtgrenze. Wissenshorizont ist abstrakte Analogie, kein physischer Rand. |
+
+### Schatten (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Schatten | Bereich, in dem von einer Lichtquelle kommendes Licht durch einen dazwischenliegenden Körper vermindert ist. | Baumschatten, Schlagschatten, shadow. Dunkler Stoff ohne Abschattung ist kein Schatten. |
+
+### Becken (Kandidat; Stand 07.12.2026)
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Becken / Pfanne (E) | Vertiefter Aufnahme- oder Sammelbereich, typischerweise von erhöhten Rändern begrenzt. Becken, Augenhöhle, Gelenkpfanne, Schüssel, Talkessel. | Span. [cuenca](https://dle.rae.es/cuenca): Flusseinzugsgebiet, Bergkessel, Augenhöhle, Holzschüssel. Auch trockenes Becken; Fassung betont Positionierung eines Gegenstücks. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Becken | Größerer, seitlich und unten begrenzter Aufnahmebereich mit offenem oder zugänglichem oberen Bereich. | Waschbecken, Schwimmbecken, Flussbecken, geologisches Becken, basin. Mulde bezeichnet Vertiefungsform, Gefäß Aufnahmebestimmung; Becken verbindet beides. Menschliches Becken als tragender Knochenring andere Form-/Funktionsanalogie. |
+
+### Teich / See (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Teich / See | Räumlich zusammenhängende, gegenüber dem umgebenden Land überwiegend abgegrenzte Ansammlung von Wasser mit vergleichsweise ruhiger Oberfläche. | Teich, Binnensee, Stausee, lake/pond. Meer hat eine andere geographische Einbindung; Becken bezeichnet die begrenzende Struktur. Wasseransammlung kann auch künstlich sein. |
+
+### Meer (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Meer | Großräumige zusammenhängende Wasserfläche des globalen oder regionalen Meereszusammenhangs. | Nordsee, Ozean, Randmeer; ein Meer aus Blumen ist Mengen-/Flächenmetapher. Salzgehalt allein genügt nicht; Salzsee bleibt See. |
+
+### Quelle (Bestand; Stand 07.12.2026)
+
+| Kern / Status | Allgemeiner Kern und intuitive Speziallesarten | Grenzen und Ausdrucksprüfung |
+|---|---|---|
+| Quelle (Bestand) | Örtlich oder funktional bestimmbarer Ursprung der Bereitstellung eines Mediums oder Inhalts; Wasserquelle, Energiequelle, Informationsquelle. | `Quelle_Thema:Energie` bezeichnet nur Themenbezug und ist kein hinreichender Ausdruck. `Batterie_Funktion:Batterie_Durchgang:Energie` experimentelle Funktionsbeschreibung der Energieabgabe; Quelle + Energie bei nötiger konventioneller Benennung. Energie wird bereitgestellt, nicht physikalisch aus dem Nichts erzeugt. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Quelle | Örtlich bestimmbarer Ursprung, an dem ein Medium oder Inhalt aus einem Träger in einen weiteren Verlauf austritt oder bereitgestellt wird. | Wasserquelle, Lichtquelle, Schallquelle, Informationsquelle, source. Kann inaktiv sein. Nicht jede Ursache ist eine konkrete Quelle; Herkunft/Ursache und Lichtquelle als mögliche Zerlegungen prüfen. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Quelle | Wasserquelle | Allgemeine Quelle → natürlicher Wasseraustritt. Informationsquelle bleibt allgemein verfügbar. |
+
+### Senke (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Senke | Bereich, in dem sich aus umgebenden Bereichen eintretendes Material oder Energie sammelt bzw. aus deren Verlauf aufgenommen wird. | Geländesenke, Sammelsenke, Wärmesenke, carbon sink. Mulde beschreibt nur die Form; Senke die Aufnahmefunktion oder entsprechende Lage. Abstrakte Informationssenke nur bei tatsächlichem Empfang. |
+
+### Feld (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Feld | Räumlich abgegrenzte zusammenhängende Zone, die durch gleichartige Belegung, einen gemeinsamen Nutzungszweck oder einen dort verteilten Einfluss bestimmt ist. | Ackerfeld, Spielfeld, Tabellenfeld, Magnetfeld. Die physikalische Feldlesart erfordert eine verteilte Größe; eine reine Begrenzung ist bereits Raumbereich. Eigenständigkeit und Breite besonders prüfen. |
+| Beet (P) | Abgegrenztes Bett aus einem tragenden oder aufnehmenden Medium, in dem gezielt gleichartige Elemente angeordnet sind oder wachsen. | Blumenbeet, Pflanzbeet, filter bed als Analogie. Nutzungsgebundener Spezialfall von Feld/Bett; nicht jeder Garten ist ein Beet. |
+
+### Wald (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Wald | Größerer räumlich zusammenhängender Bestand dicht oder zahlreich wachsender Bäume. | Wald, Gehölzbestand; ein Wald aus Antennen teilt die dichte aufrechte Anordnung, die Baum- bzw. Pflanzenlesart muss bei Bedarf spezifiziert werden. Gegen einzelne Baumgruppe und Hecke abgrenzen. |
+
+### Hecke (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Hecke | Länglicher, überwiegend zusammenhängender Verband aufrechter dichter Elemente, der einen seitlichen Grenz- oder Abschirmstreifen bildet. | Gartenhecke, Windschutzhecke, lebender Zaun. Ein einzelner Zaunpfahl genügt nicht. Pflanzenart ist für den allgemeinen Strukturkern optional. |
+
+### Zaun (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Zaun | Längliche überwiegend aufrechte Grenzstruktur, die einen Bereich seitlich abgrenzt und den Durchgang beschränken kann. | Gartenzaun, Gitterzaun, Weidezaun, Sicherheitszaun. Wand kann geschlossen und tragend sein; Hecke ist ein dichter Verband aufrechter Elemente. Gemeinsamer Grenzstrukturkern mit Wand prüfen. |
+
+### Damm / Deich (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Damm / Deich | Längliche erhöhte Barriere oder tragender Materialwall, der Bereiche trennt, Wasser zurückhält oder einen Verlauf auf erhöhtem Untergrund ermöglicht. | Flussdeich, Bahndamm, Staudamm, Wall. Wand ist flächig; Damm ein räumlich massiver aufgeschütteter oder natürlicher Körper. |
+
+### Riff (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Riff | Räumlich zusammenhängende, relativ flache oder linienförmige Erhebung eines festen Untergrunds, insbesondere unter oder nahe einer Wasseroberfläche. | Korallenriff, Felsriff, Untiefe mit fester Struktur. Nicht jede Untiefe ist ein Riff; Grat als allgemeine Form, Wasserlage als Spezifikation. |
+
+### Delta / Fächer (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Delta / Fächer | Sich von einem engeren Ausgang aus verzweigend oder flächig verbreiterndes Ende eines Verlaufs bzw. eine dort gebildete Anordnung. | Flussdelta, Schwemmfächer, fächerförmige Wurzel-/Leitungsverteilung, fan. Ein Flussdelta hat zusätzlich Ablagerung und Gewässerbezug. Ast/Verzweigung und Fläche könnten den allgemeinen Kern ersetzen. |
+
+### Bucht (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Bucht | Nach innen gebogener, zu einem größeren Bezugsbereich hin offener Teil einer seitlichen Begrenzung. | Meeresbucht, Straßenbucht, Ladebucht, bay. Öffnung allein ist kein einbuchtender Bereich. Mulde ist nach unten/innen gerichtete Vertiefung ohne zwingend seitlich offene Mündung. |
+
+### Lagerstätte (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Lagerstätte | Örtlich konzentrierte Ansammlung eines in einer Umgebung vorkommenden Materials, das dort gewonnen werden kann. | Erzader, Kohlelagerstätte, Salzlager, Ressourcenvorkommen. Speicher ist typischerweise zur Entnahme organisiert; Lagerstätte kann natürlich entstanden sein. Ader als längliche Variante über Kanal/Schicht prüfen. |
+
+### Ablagerung / Belag (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Ablagerung / Belag | Auf oder in einer Bezugsstruktur angesammeltes Material, das sich über eine Zeit an einer Stelle gebildet hat. | Kalkbelag, Sediment, Zahnbelag, deposit, Bodensatz. Schicht ist die Form, Ablagerung betont Herkunft aus Ansammlung; eine frisch aufgebrachte Beschichtung ist anders spezifizierbar. |
+
+### Kruste (Kandidat; Stand 07.12.2026)
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Kruste / Rinde (E/P) | Ausgebildete äußere Stoffschicht eines Körpers. Baumrinde, Brotkruste, Erdkruste, Organrinde. | Span. [corteza](https://dle.rae.es/corteza): Rinde, Brot-/Käserinde, Organcortex, Erdkruste, äußere Erscheinung. Festigkeit nicht in sämtlichen Registern nötig; Hülle/Schale/Schicht vergleichen. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Kruste | Relativ feste, zusammenhängende Außenschicht eines anders beschaffenen Hauptkörpers. | Brotkruste, Erdkruste, Wundkruste, Eis-/Salzkruste. Schale ist die begrenzende Hülle, Kruste betont materielle Verfestigung an der Oberfläche; mögliche Spezifikation von Schale. |
+
+### Stern (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Stern | Eigenständig durch stellare Prozesse leuchtender Himmelskörper, prototypisch die Sonne. | Sonne, andere Sterne. Sternförmige Markierungen besitzen nur die Strahlenform; keine Gleichsetzung. Die astronomische Artdefinition schließt auch dunkle Entwicklungsendzustände nicht automatisch ein; Referenztyp präzisieren. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Stern | Sonne | Sonne als lokaler Stern; der allgemeine Sternbegriff bleibt erhalten. |
+
+### Planet (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Planet | Himmelskörper planetarer Größe, der einen Stern oder ein Sternsystem umläuft; Grenzfälle wie freifliegende Planeten und Zwergplaneten benötigen genaueren Artbezug. | Erde, Mars, Exoplanet. Himmelskörper und Bahn sind allgemeiner; keine Zweckmetapher erzwingen. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Planet | Erde (unser Planet) | Deiktische Speziallesart; Planetenname alternativ Eigenname. Nicht mit Erdmaterial vermengen. |
+
+### Satellit (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Satellit | Körper oder eigenständige Einheit, die einem übergeordneten Körper in einer Umlauf- oder strukturell abhängigen Anordnung zugeordnet ist. | Mond, künstlicher Satellit; Satellitenstandort als Analogie. Umlaufbahn und bloße organisatorische Zugehörigkeit unterscheiden. Mond ist natürlicher Begleiter, nicht jeder Planet. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Satellit | Mond (unser natürlicher Satellit) | Natürlicher Satellit der Erde als prototypischer Bezug, technische Satelliten weiterhin erfasst. |
+
+## Formen, Strukturen und Anordnungen
+
+#### Gemeinsame Angaben – Konkreta, Stand 07.12.2026
+
+| Familie | Vorschlag für einen gemeinsamen Kern / verbleibende Trennung |
+|---|---|
+| Faser – Faden – Saite – Sehne – Band | Schlanker Strang, spezifiziert über Aufbau, Zugübertragung, Schwingung oder Flächenform. Saite und Sehne könnten als spezifische Funktionsregister von Faden/Strang ausreichen. |
+| Wurzel/Ast/Kanal – Quelle – Senke | Quelle und Senke sind mögliche Gegenpartner für Herkunft und Ziel eines Stoff-/Energieverlaufs; örtliche Funktionsstrukturen gegenüber abstrakter Ursache/Wirkung trennen. Kanal kann unbenutzt sein. |
+| Mulde/Grube – Tal – Bucht – Becken – Schlucht | Gemeinsame Vertiefung; Richtung, Längsausdehnung, offener Rand und Aufnahmefunktion entscheiden über die konkrete Unterform. Schlucht und Spalte wahrscheinlich Spezifikation, kein eigenständiger neuer Kandidat. |
+
+### Matte / flächige Stoffansammlung (Kandidat; Stand 07.12.2026)
+
+| Kern | Definition | Synonyme und Speziallesarten; Abgrenzung |
+|---|---|---|
+| Matte / flächige Stoffansammlung | Zusammenhängend oder dicht flächenhaft ausgebreitete Stoff- oder Elementanordnung. | Matte, Teppich, Fasermatte, Filz, Pflanzenteppich, Ölteppich, Grundwasserschicht, Tischdecke; engl. mat, frz. nappe. Verhältnis zu Schicht, Tuch, Gewebe, Netz und Platte prüfen. Eine Matte kann stofflich flexibel sein, die breitere Flächenansammlung muss dies nicht. |
+
+| Referenzwort | Sprachlicher Befund | Auswirkung auf Bestand (Vorschläge) |
+|---|---|---|
+| Französisch nappe | Tischdecke, ausgebreitete Flüssigkeit, Grundwasserlage. | Matte/Schicht/Tuch anhand flächiger Ausdehnung abgleichen. |
+
+### Welle (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Welle | Sich fortpflanzende räumliche oder zeitliche Auslenkung einer Größe um einen Hintergrundzustand. | Wasserwelle, Schallwelle, Lichtwelle, Erdbebenwelle; Wellenform einer Oberfläche als erstarrte Form. Nicht jede periodische Änderung pflanzt sich fort; rein statische Welle als Form spezifizieren. |
+
+### Strahl (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Strahl | Gerichtete, gegenüber ihrer Länge räumlich schmale Ausbreitung von Energie oder Materie. | Lichtstrahl, Wasserstrahl, Teilchenstrahl, beam/jet. Kanal ist räumliche Leitstruktur; Strahl tatsächlich ausgebreitetes Medium. |
+
+### Strömung / Strom (Kandidat; Stand 07.12.2026)
+
+| Begriff | Synonyme, Referenzlesarten und Ergebnis | Status / weiterer Kern |
+|---|---|---|
+| Wind | Luftzug, Luftstrom, Gebläseluft, Darmwind; Strömung von Luft. | P: Strömung als allgemeiner Kern, Wind als kontextuelle Speziallesart. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Strömung / Strom | Über einen Bereich gerichtete fortlaufende Bewegung von Materie, Ladung oder einer Folge transportierter Inhalte. | Wasserstrom, Luftstrom, elektrischer Strom, Datenstrom. Nicht schon jeder Durchgang ist fortlaufender Strom. Verhältnis zu Durchgang und Tätigkeit prüfen. |
+
+| Referenzbegriff | Arbeitskern / Prüfansatz | Anwendungen / Grenze |
+|---|---|---|
+| Fluss | Dauerhafter oder wiederkehrender, entlang einer Bahn bewegter zusammenhängender Stoffstrom im Gelände. | Bach, Fluss; Flusslauf. Fluss als abstrakter Datenfluss gehört eher Strömung; Fluss könnte Strömung + Wasser + räumlicher Kanal sein. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Strömung/Strom | Wasserströmung | Rivalisierende Prototypen elektrischer Strom und Luftströmung; keine einzige feste Speziallesart ohne Salienztest. |
+
+### Wirbel (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Wirbel | Bewegung eines Mediums oder von Teilchen um eine lokale Achse bzw. ein Zentrum. | Wasserwirbel, Luftwirbel, Strudel, vortex. Drehung eines festen Körpers kann über Konfiguration/Entwicklung genügen; Wirbel betont bewegtes Medium. |
+
+### Kern (Kandidat; Stand 07.12.2026)
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Kern / Mark / Docht (E) | Innerer, hervorgehobener Haupt- oder Funktionsbereich eines Körpers. Kern, Mark, Docht, Mine, Innenfüllung. | Jap. [shin 芯](https://tangorin.com/words?search=%E8%8A%AF): Docht, Mark, Bleistiftmine, Füllung, Zentrum. Erweiterung des Kerns, nicht beliebiges Inneres; Hohlkern/leer bleibende Mitte unterscheiden. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Kern | Innerer, von einer Umgebung umgebener und gegenüber ihr strukturell oder funktional hervorgehobener Hauptbereich. | Obstkern, Atomkern, Erdkern, Reaktorkern, core eines Systems. Keim betont Entwicklung; Kern innere Stellung und zentrale Rolle. |
+
+### Rand / Saum (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Rand / Saum | Äußerer schmaler Grenzabschnitt eines flächigen oder räumlichen Körpers oder Bereichs. | Blattrand, Tischkante, Stoffsaum, edge/rim. Randzone kann Breite haben; Kante als Übergangslinie zwischen Flächen separat. |
+
+### Kante (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Kante | Längliche Grenze oder abrupter Richtungswechsel zwischen zwei Flächen eines Körpers. | Tischkante, Würfelkante, Schneidkante. Glatter, allmählicher Übergang ist keine ausgeprägte Kante. |
+
+### Spitze (Kandidat; Stand 07.12.2026)
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Schnabel / Spitze (E/P) | Ausgeprägter, meist zugespitzter Endfortsatz. Schnabel, Ausguss, Bergspitze, Zacken, Pickelspitze. | Span. [pico](https://dle.rae.es/pico): Vogelschnabel, hervorstehende Ecke, Gefäßausguss, Berggipfel, Spitzhacke. Erweiterung von Spitze/Horn/Dorn; Schnabel als konventionelle Speziallesart prüfen. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Spitze | Endbereich eines Körpers, an dem sein Querschnitt gegenüber dem angrenzenden Bereich stark abnimmt oder der besonders weit vorragt. | Nadelspitze, Bergspitze, Messerspitze, tip. Eine führende Gruppe oder Höchstleistung ist übertragene Ranglesart. |
+
+### Schicht (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Schicht | Flächig ausgedehnter Material- oder Strukturbereich mit geringer Dicke relativ zur Ausdehnung. | Erdschicht, Farbschicht, Hautschicht, layer. Membran betont Trennung zweier Bereiche; Schicht kann nur Bestandteil eines Stapels sein. |
+
+### Platte / Fläche (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Platte / Fläche | Dünner, flächiger, gegenüber einem Blatt relativ formstabiler Körper. | Holzplatte, Metallplatte, Tischplatte, plate/panel. Geometrische Fläche ohne Dicke gehört zu Raumbereich; relative Steifigkeit als Prototypmerkmal. |
+
+| Referenz | Präzisierung der Alltagsinstanz | Grenze / möglicher Aufbau |
+|---|---|---|
+| Tisch / Arbeitsfläche | Erhöhte, für Auflegen und Bearbeiten von Gegenständen bestimmte tragende Fläche. | Platte + Bein bzw. andere Stütze + Funktion. Tisch kann auch Wandhalterung statt Beine besitzen. |
+
+### Stab / Stange (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Stab / Stange | Langer, relativ schmaler und überwiegend formstabiler Körper. | Holzstab, Metallstange, Stock, rod. Stiel ist funktional verbindender Stab; Stütze/Bein hat zusätzliche Aufgabe. |
+
+### Faden / Strang (Kandidat; Stand 07.12.2026)
+
+| Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
+|---|---|---|
+| Strang / Linie (E) | Länglicher, zusammenhängender Verlauf in einem Stoff oder einer geordneten Struktur. Faserstrang, Linie, Streifen, Erzählstrang. | Jap. [suji 筋](https://dictionary.cambridge.org/ja/dictionary/japanese-english/%E7%AD%8B): Muskel/Sehne, Streifen, Handlungsverlauf. Strang ohne zwingende textile Form prüfen; Muskel/Aktor bleibt Funktionskern. |
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Faden / Strang | Langes dünnes zusammenhängendes, typischerweise flexibles Gebilde, das über seine Länge als Einheit verläuft. | Nähfaden, Garn, Seilstrang, Drahtstrang, thread/strand. Faser ist meist Einzelelement; Sehne spezifischer Zugkraftträger. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Saite (P) | Gespannter, länglicher flexibler Strang, dessen Schwingungen gezielt zur Erzeugung oder Übertragung eines Tons dienen. | Gitarrensaite, Klaviersaite, schwingender Draht, string. Sehne überträgt Zugkraft, Saite betont Schwingung; Strang + Klang kann genügen. |
+
+### Ring / Schlaufe (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Ring / Schlaufe | Um eine Öffnung herum in sich geschlossener oder zurückgebogener Strang bzw. Körper. | Fingerring, Schlüsselring, Seilschlaufe, ring/loop. Geschlossenheit bei Ring nötig; offene Schlaufe als gekrümmte Form spezifizieren. Ring als mathematischer/organisatorischer Begriff separat. |
+
+### Kette (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Kette | Folge miteinander verbundener Glieder, die entlang eines Verlaufs ein zusammenhängendes Ganzes bilden. | Metallkette, Halskette, Transportkette, Kausalkette als Strukturmodell. Netz hat verzweigte Mehrwegverbindungen; Kette primär seriell. |
+
+### Bündel (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Bündel | Mehrere längliche oder ähnliche Einheiten, die über eine Strecke eng zusammengefasst sind. | Reisigbündel, Kabelbündel, Faserbündel, bundle. Bloße Sammlung verstreuter Teile genügt nicht. |
+
+### Haufen (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Haufen | Räumlich konzentrierte Ansammlung vieler weitgehend ungeordnet aufeinander oder nebeneinander liegender Einheiten. | Steinhaufen, Sandhaufen, Wäschehaufen, heap. Stapel hat geordnete Schichtung, Wolke schwebende Verteilung. |
+
+### Stapel (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Stapel | Mehrere ähnliche, überwiegend flache oder aufeinander passende Einheiten, die in einer Folge übereinander angeordnet sind. | Papierstapel, Tellerstapel, stack. Abstrakter Datenstack ist geordnete Analogie; reine Menge nicht ausreichend. |
+
+### Kugel (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Kugel | Körper mit annähernd gleichem Abstand seiner Oberfläche vom Mittelpunkt in allen Richtungen. | Ball, Globus, Kugellagerkugel, sphere. Formbegriff; eine Hohlkugel kann Schale sein. |
+
+### Scheibe (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Scheibe | Flacher, annähernd runder Körper mit deutlich geringerer Dicke als Durchmesser. | Holzscheibe, Bremsscheibe, Datenscheibe, disk. Platte ist nicht notwendig rund. |
+
+### Walze / Rolle (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Walze / Rolle | Länglicher rundlicher Körper mit annähernd konstantem Querschnitt, dessen Form das Rollen oder Aufwickeln ermöglicht. | Nudelholz, Druckwalze, Kabelrolle, roller. Rad ist vergleichsweise schmal und betont Rotation um eine Achse. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Rolle / Umlenkrad (Erweiterung) | Drehbarer Körper, über dessen Umfang ein bewegter Strang oder eine Fläche geführt wird. | Seilrolle, Förderrolle, Umlenkrolle, pulley. Rolle als Walze bereits vorhanden; hier nur fehlende Funktionslesart, keine zusätzliche eigenständige Kandidatur. |
+
+### Spirale (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Spirale | Gekrümmter Verlauf, der sich bei fortschreitender Drehung von einem Zentrum entfernt oder ihm nähert; räumlich auch fortschreitend um eine Achse. | Schneckenhaus, Spiralfeder, spiral. Planare Spirale und Schraubenlinie bei Bedarf spezifizieren. |
+
+### Fuge (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Fuge | Schmaler Grenzbereich zwischen aneinanderliegenden separaten Körperteilen. | Pflasterfuge, Fliesenfuge, Baufuge, joint/seam. Kann gefüllt sein; anders als Öffnung nicht zwingend durchlässig. |
+
+### Naht (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Naht | Längliche Verbindungszone, an der vorher unterscheidbare Materialteile zusammengefügt sind. | Kleidungsnaht, Schweißnaht, Wundnaht, seam. Fuge bezeichnet die Grenze, Naht die stoffliche oder mechanische Verbindung. |
+
+### Riss / Spalt (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Riss / Spalt | Schmale längliche Unterbrechung einer sonst zusammenhängenden Materialstruktur. | Mauerriss, Spalte im Fels,crack. Riss impliziert häufig Entstehung durch Trennung, Spalt kann konstruktiv vorhanden sein; zunächst Formkern. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Spalte / Schlucht (P) | Tiefe längliche Vertiefung zwischen relativ steilen seitlichen Flächen eines größeren Körpers oder Geländes. | Schlucht, Felsspalte, Gletscherspalte. Riss/Spalt plus Tiefe bzw. Tal plus Steilheit können diese Lesart ersetzen. Kein zweiter Riss-Kern. |
+
+### Falte (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Falte | Längliche Aufwölbung oder Vertiefung eines flächigen Körpers durch örtliche Änderung seiner Orientierung. | Hautfalte, Stofffalte, gefaltetes Papier, geologische Falte, fold. Knick ist der lineare Richtungswechsel, Falte betrifft flächiges Material. |
+
+## Bauliche Anordnungen und Aufenthaltsräume
+
+#### Gemeinsame Angaben – Konkreta, Stand 07.12.2026
+
+| Familie | Vorschlag für einen gemeinsamen Kern / verbleibende Trennung |
+|---|---|
+| Wand – Zaun – Hecke – Damm – Dach/Schirm | Konkrete Grenz- und Abschirmstrukturen, unterschiedlich in Lage, Form und Materialaufbau. Keine Gleichsetzung mit der abstrakten Verhinderung. |
+
+### Dach (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Dach | Oberhalb eines Innen- oder Aufenthaltsbereichs angeordnete Abdeckung, die diesen nach oben begrenzt oder abschirmt. | Hausdach, Fahrzeugdach, canopy, Regenschutzdach. Himmel als wahrgenommene/ausgedehnte Überdeckung breiter; Dach als konkrete Abschirmstruktur. |
+
+### Wand (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Wand | Flächige, typischerweise aufrechte Begrenzungs- oder Trennstruktur, die Räume voneinander oder von außen abgrenzt. | Hauswand, Trennwand, Gefäßwand, Zellwand. Kann tragend sein; Membran dünne Trennschicht, Wand nicht zwingend dünn oder vertikal im technischen Gebrauch. |
+
+### Boden / Sohle (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Boden / Sohle | Tragende oder nach unten begrenzende Fläche eines Körpers, Gefäßes oder Raumes. | Zimmerboden, Gefäßboden, Schuhsohle, floor/base. Erde/Boden als Stofftyp separat; Fuß ist konkreter Auflageabschnitt. |
+
+### Haus / Raumhülle (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Haus / Raumhülle | Größere gebaute Hülle, die einen betretbaren Bereich für Aufenthalt oder Tätigkeit umfasst. | Wohnhaus, Tierhaus, Gerätehaus; housing eines Geräts eher Schale. Historische Behälterkonstruktion; Gebäude nicht jede Hülle. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Haus/Raumhülle | Wohnhaus | Betretbare bauliche Hülle → Wohngebäude; Tierhaus/Gerätehaus weiter. |
+
+### Sitz / Unterlage (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Sitz / Unterlage | Für die Auflage eines Körpers ausgebildete tragende Kontaktfläche oder Struktur. | Stuhlfläche, Sattel, Sitz eines Bauteils, seat. Fuß/Bein tragen von unten als Glieder; Unterlage ist Gegenfläche. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Terrasse / Podest (P) | Erhöhte oder gegenüber dem Umfeld abgesetzte, relativ ebene tragende Aufenthalts- oder Arbeitsfläche. | Hausterrasse, Bühnenpodest, Aussichtsplattform, platform. Stufe ist der Niveauwechsel; Podest die nutzbare Fläche. |
+
+| Referenz | Präzisierung der Alltagsinstanz | Grenze / möglicher Aufbau |
+|---|---|---|
+| Stuhl | Für die sitzende Aufnahme einer Person bestimmtes Möbel bzw. Stützkörper. | Sitz/Unterlage + Bein/Funktion; Lehne optional. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Sitz/Unterlage | Sitzmöbel/Sitzfläche | Stuhl ist spezieller als beliebige Unterlage; keine Gleichsetzung ohne weitere Merkmale. |
+
+### Raum / Zimmer (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Raum / Zimmer | Abgegrenzter, betretbarer und für Aufenthalt oder eine Funktion nutzbarer Bereich innerhalb einer baulichen Struktur. | Wohnzimmer, Arbeitsraum, Maschinenraum, room. Raumbereich und Inneres sind allgemeiner; kein neues Primitiv für abstrakten Innenraum. Zelle beschreibt eine kleinere organisierte Einheit. |
+| Halle (P) | Großräumig überdeckter gemeinsamer Innenbereich, der mehrere Personen, Gegenstände oder Aktivitäten aufnehmen kann. | Bahnhofshalle, Sporthalle, Werkhalle, hall. Größe und gemeinsamer Innenraum unterscheiden vom typischen Zimmer; wahrscheinlich Raum + Größe/Funktion. |
+
+| Referenz | Präzisierung der Alltagsinstanz | Grenze / möglicher Aufbau |
+|---|---|---|
+| Küche / Schule / Werkstatt / Krankenhaus / Laden | Funktionsorte für charakteristische Tätigkeiten und institutionelle Zwecke. | Raum/Haus/Station + Tätigkeit/Funktion als erste Prüfstruktur. Zweck und aktuelles Geschehen unterscheiden; unbenutzte Schule bleibt Schule. Keine getrennten Wurzeln allein aufgrund der Alltagsnamen. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Raum/Zimmer | Wohn-/Aufenthaltszimmer | Kein automatisch bestimmtes Wohnzimmer, Schlafzimmer etc. |
+
+### Kammer (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Kammer | Umschlossener oder deutlich abgegrenzter Teilraum eines größeren Körpers oder Systems, in dem ein Inhalt gehalten oder verarbeitet wird. | Herzkammer, Brennkammer, Vorratskammer, chamber. Abgrenzung zu Zelle: kein elementarer Einheitencharakter erforderlich; Magen ist Verarbeitungskammer. Gefäß kann eigenständig stehen. |
+
+### Hof / Platz (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Hof / Platz | Zusammenhängender, für gemeinsames Aufhalten, Aufstellen oder Bewegen nutzbarer offener Flächenbereich innerhalb oder zwischen umgebenden Strukturen. | Innenhof, Marktplatz, Schulhof, yard/square. Nicht jeder freie Raumbereich ist ein Platz dieser Art. Abgrenzung Feld: Platz als Zugangs-/Aufenthaltszone. |
+
+### Fundament / Sockel (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Fundament / Sockel | Unterer ausgebildeter Trägerkörper, der Lasten einer darauf stehenden Struktur in die Unterlage verteilt. | Hausfundament, Maschinensockel, Statuensockel, plinth/base. Fuß ist der Auflageabschnitt, Fundament liegt darunter und nimmt Last auf. Fundament als abstrakte Grundlage nur Analogie. |
+
+### Kreuzung (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Kreuzung | Örtlicher Bereich, in dem mehrere längliche Verläufe einander schneiden oder aufeinander treffen. | Straßenkreuzung, Leitungskreuzung, Kreuzung zweier Linien. Überführung kann sich geometrisch kreuzen ohne gemeinsame Durchfahrt; Knoten setzt Verbindung voraus. |
+
+### Rampe (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Rampe | Schräg verlaufende tragende Fläche, die zwei Höhenniveaus durch einen kontinuierlichen Bewegungsverlauf verbindet. | Rollstuhlrampe, Laderampe, Auffahrrampe, ramp. Stufe und Leiter bilden diskrete Übergänge; Abhang ist nicht zwingend als Zugang ausgebildet. |
+
+### Bett / Lagerfläche (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Bett / Lagerfläche | Ausgebildete oder natürliche flächenhafte Aufnahmezone, auf oder in der ein Gegenstand, Organismus oder Medium in einer charakteristischen Lage ruht oder verläuft. | Bett für Menschen, Flussbett, Maschinenbett, Saatbett. Polster ist nachgiebige Schicht; Bett kann hart sein. Sitz/Unterlage teilweise gleicher Kern; Lagefixierung und längere Aufnahme als Prüfmaßstab. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Bett/Lagerfläche | Schlafbett | Aufnahme-/Lagerfläche → menschliches Bett. |
+
+### Siedlung (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Siedlung | Räumlich zusammenhängender oder organisatorisch zusammengehöriger Bestand dauerhaft oder wiederholt bewohnter Aufenthaltsstätten. | Dorf, Stadt, Wohnsiedlung, settlement. Einzelnes Haus genügt nicht; Stadtgröße und institutionelle Rolle zusätzliche Merkmale. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Siedlung | Dorf oder Stadt | Kein eindeutig dominanter spezifischer Typ; Größen-/Funktionsbezug erforderlich. |
+
+### Garten (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Garten | Abgegrenzter gestalteter Freiraum, in dem Pflanzen gezielt gepflegt oder angeordnet werden. | Hausgarten, Nutzgarten, botanischer Garten. Feld und Beet bezeichnen Teilflächen oder Anordnungen; Garten kann mehrere Nutzungszonen enthalten. |
+
+## Wahrnehmung, Darstellung und Messung
+
+#### Gemeinsame Angaben – Konkreta, Stand 07.12.2026
+
+| Familie | Vorschlag für einen gemeinsamen Kern / verbleibende Trennung |
+|---|---|
+| Sensor – Waage – Auge/Ohr – Skala/Zeiger | Erfassung einer Größe gegenüber deren Darstellung; Waage könnte Sensor/Funktion + Gewicht sein. Zeiger und Skala sind unterscheidbare konkrete Anzeigeelemente. |
+
+### Bildschirm / Anzeige (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Bildschirm / Anzeige | Sichtbare Fläche oder Anzeigeeinheit, die veränderliche oder abrufbare Information in optischer Form darstellt. | Monitor, Smartphonebildschirm, Display, Anzeigetafel. Fenster begrenzt einen Ausschnitt; Bildschirm ist Darstellungsfläche. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Anzeige / Tafel (Erweiterung) | Bildschirm/Anzeige um fest beschriftete oder wechselnd belegte Darstellungsflächen erweitern, falls deren allgemeiner Kern Information an einer wahrnehmbaren Oberfläche ist. | Anzeigetafel, Straßenschild, Schultafel, display/board. Platte bleibt Form; Etikett ist instanzbezogene Kennzeichnung. Keine zweite Anzeige-Wurzel. |
+
+### Linse (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Linse | Geformtes lichtdurchlässiges Element, das Lichtstrahlen gezielt bündelt, zerstreut oder abbildet. | Brillenlinse, Kameralinse, Augenlinse. Linse als Hülsenfrucht ist andere Typdefinition. |
+
+### Lichtquelle / Lampe (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Lichtquelle / Lampe | Funktionseinheit, die Licht zur Beleuchtung oder sichtbaren Signalisierung erzeugt. | Lampe, Kerze, Leuchte, LED, light source. Sonne als natürliche Lichtquelle; Feuer als Verbrennungstyp. Wahrscheinlich Folge:Licht mit Typbestimmung. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Lichtquelle/Lampe | Haushaltslampe | Künstliche Lichtquelle als typische Instanz; natürliche Lichtquellen bleiben allgemein. |
+
+### Sensor (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Sensor | Funktionsstruktur, die eine äußere oder innere physikalische Größe erfasst und als Signal zugänglich macht. | Temperaturfühler, Kamera, Mikrofon, Sinnesorgan, detector. Auge/Ohr sind Modalitätsspezialisierungen; Verallgemeinerung über Wahrnehmung/Funktion prüfen. |
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Waage (P) | Messstruktur, deren Bestimmung die Ermittlung des Gewichts bzw. der Masse eines aufgenommenen Körpers ist. | Küchenwaage, Balkenwaage, Personenwaage, scales. Hebel ist nur eine mögliche technische Realisierung; möglicherweise Sensor + Gewicht. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Sensor | Sinnesorgan / technischer Fühler | Mehrere Modalitäten und Prototypen; besser modalitätsspezifische Komposita prüfen. Auge/Ohr bleiben zunächst als Kandidaten. |
+
+### Antenne (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Antenne | Kopplungsstruktur, die Wellen aus einem umgebenden Medium empfängt oder in dieses aussendet. | Radioantenne, Sendeantenne, Empfangsantenne; Insektenfühler als Sensoranalogie. Mechanisch tastender Fühler muss keine Wellen koppeln. |
+
+### Bild / Abbildung (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Bild / Abbildung | Wahrnehmbare Anordnung, die Gestalt oder räumliche Merkmale eines Bezugsgegenstands optisch wiedergibt oder darstellt. | Foto, Gemälde, Spiegelbild, Röntgenbild, image. Zeichen kann auch rein konventionell sein; Schatten zeigt nur einen Teil optischer Merkmale. Bild als mentale Vorstellung separat über Gedanken prüfen. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Bild/Abbildung | Foto | Häufiger Prototyp; Gemälde ebenfalls verbreitet. Optisches Bild umfasst beide. |
+
+### Karte / Plan (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Karte / Plan | Abgegrenzte Darstellung, deren Anordnung relevante räumliche Beziehungen eines dargestellten Bereichs systematisch wiedergibt. | Landkarte, Stadtplan, Bauplan, map. Bild kann perspektivisch zeigen; Karte ordnet gezielt Orte/Verläufe. Spielkarte, Bankkarte und Speicherkarten sind andere konkrete Typen. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Karte/Plan | Landkarte | Räumliche Darstellung → geographische Karte. |
+
+### Zeiger (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Zeiger | Ausgerichtetes oder bewegliches Anzeigeelement, das durch seine Lage oder Richtung einen Wert, Ort oder Bezug auswählt. | Uhrzeiger, Messzeiger, Mauszeiger, pointer. Finger kann als Zeiger eingesetzt werden, bleibt seiner primären Typdefinition zugehörig. Spitze allein ist kein Zeiger. |
+
+### Skala (Kandidat; Stand 07.12.2026)
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Skala | Geordnetes System sicht- oder anders wahrnehmbarer Referenzmarken, durch das Werte vergleichbar oder ablesbar werden. | Linealskala, Thermometerskala, Messskala, scale. Abstrakter Zahlenbereich allein ist keine konkrete Skala; Raster bezeichnet die regelmäßige Anordnung. |
 

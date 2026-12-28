@@ -54,8 +54,6 @@ Diese Anweisung betrifft nur die frühere Einfügeposition im Hauptlexikon. Sie 
 
 - `## Volk / Kollektiv / Verband (N)`
 
-
-
 # Punkt 7 – Integrationshinweis, Vollständigkeitsprüfung und Namensabgleich
 
 ## Nicht zum Lexikon gehörender Integrationshinweis
@@ -109,7 +107,6 @@ Keim und Samen werden in Punkt 7 im Anwendungsregister Biologie/Landwirtschaft v
 - `## 6. Wirtschaftliche Präzision – Speziallesarten und Komposita (P)`
 
 - `## 7. Entscheidungen für die weitere Arbeit`
-
 
 # Punkt 8 – Integrationshinweis, Vollständigkeitsprüfung und Namensabgleich
 
@@ -403,8 +400,6 @@ Gezählt werden Eintragsüberschriften einschließlich Prüfregister und Erweite
 
 - `### Ruf / Appell (P, eigenständige Kandidatur noch nicht bestätigt)`
 
-
-
 # Punkt 10 – Vollständigkeitsprüfung und Namensabgleich
 
 ## Ausgelagerte Inhalte
@@ -592,7 +587,6 @@ Erfolg
 - `## Querverweise`
 
 - `## Korrektur zu Punkt 9 (ausdrückliche Autorentscheidung)`
-
 
 # Geschlechtsnachtrag – Vollständigkeitsprüfung und Namensabgleich
 
@@ -783,3 +777,7 @@ Punkt 7
 Bei Integration vor dem älteren Punkt 5 einfügen.
 Punkt 8
 Bei Integration vor den älteren Autorbewertungen einfügen.
+
+## Integration Konkreta – Dateistand 07.12.2026
+
+Quelle: `Sammlung/Lexikon_Konkreta_7_12.md` (Dateistand 07.12.2026; Arbeitsstände im Text 05./06.12.2026). Alle Originaltexte stehen im Lexikon; gemeinsame Quellenhinweise unter „Gemeinsamer Quellen- und Prüfstatus“. Die Gruppierung entscheidet keine Wurzelfusion.
