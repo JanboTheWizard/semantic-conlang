@@ -1,6 +1,6 @@
 ## Familie und Volk
 
-**Arbeitsstand 07.12.2026.** Autor hat die beiden breiten Definitionskandidaten positiv bewertet und ihre Aufnahme mit dem gesamten erarbeiteten Bedeutungsspektrum beauftragt. Status: positiv bewertete Kandidaten (N); keine abschließende Unzerlegbarkeitsprüfung, keine neue Grammatik. Ältere engere Register Familie/Haushalt und Schwarm/Herde bleiben als Vorgeschichte bzw. Prüfregister erhalten; keine automatische Streichung. Die folgenden Referenzsprachbefunde werden aus der vorangegangenen Untersuchung übernommen und wurden für diesen Nachtrag nicht einzeln erneut verifiziert.
+**Arbeitsstand 07.12.2026.** Autor hat die beiden breiten Definitionskandidaten positiv bewertet und ihre Aufnahme mit dem gesamten erarbeiteten Bedeutungsspektrum beauftragt. Status: positiv bewertete Kandidaten (N); keine abschließende Unzerlegbarkeitsprüfung, keine neue Grammatik. Bei Integration als Abschnitt „Autorbewertung – Familie und Volk (Punkt 6)“ vor Punkt 5 einfügen. Ältere engere Register Familie/Haushalt und Schwarm/Herde bleiben als Vorgeschichte bzw. Prüfregister erhalten; keine automatische Streichung. Die folgenden Referenzsprachbefunde werden aus der vorangegangenen Untersuchung übernommen und wurden für diesen Nachtrag nicht einzeln erneut verifiziert.
 
 ### Familie / Verwandtschaft / Geschlecht (N)
 
@@ -571,6 +571,94 @@ Quelle: `Sammlung/Lexikon_Konkreta.md`, Arbeitsstand 09.12.2026. Allgemeine Text
 Der Autor bewertet die vertiefte Untersuchung positiv und gibt sie zur Aufnahme frei.
 
 Die folgenden Sprachbelege stammen aus dem vorangegangenen explorativen Vergleich; sie wurden bei der Übernahme nicht erneut einzeln verifiziert. Übertragene Lesarten sind Arbeitsvorschläge, keine abschließend validierten Fusionen.
+
+#### Bearbeitet/Lexikon (1).md – Quellenstand 30.11.2026
+
+**Aktualisierung 30.11.2026 (Autor):** Ältere Definitionen und Beispiele bleiben erhalten; als XY-Ergänzung gekennzeichnete Alternativen sind noch keine endgültigen Definitionen. Neue Primitive zunächst als Kandidaten aufnehmen, sofern kein gravierender Widerspruch oder klare Dopplung vorliegt. Primitive so eng wie nötig, so breit wie möglich; Unterschiede nur bei kommunikativem Nutzen. Die ursprünglichen Viererfamilien sind historische Zuordnungen: Anzahl der Achsen, Anzahl der Positionen pro Achse und Lautrealisierung werden erst nach Katalogisierung entschieden. Partner sind nicht zwingend Gegenteile. Die operative Grammatik des ersten Work-Durchlaufs bleibt unverändert. Neue Prüfbeispiele sind nicht als Autorbestätigungen zu lesen. Quellen: sechs XY-RTF-Dateien (insbesondere Vokabeln XY.rtf; Zeilenangaben beziehen sich auf die bereitgestellte Textextraktion) und Autorpräzisierungen vom 30.11.2026.
+
+Ausgangsbestand aus dem bisherigen Lexikon, auf Grundlage des korrigierten Notizbuchtranskripts und der Autorpräzisierungen. `Bestand` = überlieferter Begriff; `Kandidat` = vorläufiger, nutzbarer Kern; `Offen` = nicht ausreichend geklärt. Die Namen in Klammern sind nur die ursprünglichen Bezeichnungen. Sie sind feste Etiketten, keine Operatoren. Verwende ausschließlich die ausgeschriebenen Arbeitsnamen.
+
+Die Beispiele des Startbestands sind auf die belegten Autoren- und Notizbuchmuster beschränkt. Die Quellenangabe unterscheidet Original, Autorbestätigung und ausdrücklich gekennzeichnete Übertragung eines Musters. Fehlende Beispiele bedeuten nur, dass für die jeweilige Position noch kein belegtes Beispiel vorliegt. Sie bedeuten nicht, dass die Position unzulässig ist. Spezielle Wörter in den Autorenbeispielen (z. B. Ring, Gitarre, John) sind keine neu definierten Primitive.
+
+`¬Temperatur` hat bisher keine Definition und ist nicht verwendbar. Die bestehenden Definitionen bleiben unverändert; Beispiele aus der früheren Fassung, die lediglich erfunden wurden, sind entfernt.
+
+**XY-Kandidaten – Aufnahme 30.11.2026**
+
+Alle folgenden Einträge sind vorläufige Arbeitskerne, keine neuen festen Wortfamilien. A/B/C-Beispiele sind eigene Prüfübertragungen in einfacher Notation, soweit nicht ausdrücklich Autorbeispiele; konkrete Spezifikationswörter sind Platzhalter. Fehlende oder schwache Positionsbelege bleiben sichtbar.
+
+**Ergänzungen aus dem neueren historischen Entwurf und Autorpräzisierungen (30.11.2026, 13:31)**
+
+Dieser Abschnitt ergänzt die bisherigen Einträge; keine frühere Definition oder Beispielzeile wird gelöscht oder ersetzt. Alternativen und Kandidaten sind für spätere Übersetzungstests vorgesehen. Quellen: Silbenwörter.rtf, Wortarten.rtf und Autorpräzisierungen vom 30.11.2026. Die nachfolgenden Prüfbeispiele sind keine endgültigen Definitionen. Zur Grammatik und Phonologie siehe Ergänzungsdokument §12.
+
+#### Bearbeitet/Lexikon_Konkreta_Nachtrag_Punkt_7.md
+
+**Nachtrag zum Lexikon der Konkreta – Punkt 7: Wirtschaft und Handel**
+
+Arbeitsstand 07.12.2026. Auf Autorauftrag erneut geprüft; zur Aufnahme als Arbeitsstand vorgesehen, keine pauschale Bestätigung der neuen Definitionen. Ergänzt `Lexikon_Konkreta.md` und den Nachtrag Punkt 6. Bei Integration vor dem älteren Punkt 5 einfügen. Ältere Vorschläge zu Gegenleistung, Ressource, Aufwand, Preis usw. bleiben historisch nachvollziehbar, aber die nachstehende Neubewertung hat als Arbeitsvorschlag Vorrang. Keine neue Syntax, keine Streichung bestätigter Primitive. Genauigkeit durch Satzkonstruktionen bzw. definierte Komposita; keine eigenständige Wurzel allein für ein fachsprachliches Wort.
+
+#### Bearbeitet/Lexikon_Konkreta_Nachtrag_Punkt_8.md
+
+**Nachtrag zum Lexikon der Konkreta – Punkt 8: Spiel und Sport**
+
+**Arbeitsstand 09.12.2026.** Autor hat die abschließende Untersuchung zur Aufnahme freigegeben. Neue Kerne bleiben Arbeitskandidaten (N); E = Erweiterung eines vorhandenen Kerns; P = Prüfregister. Ecke/Winkel ausdrücklich positiv bewertet. Ergänzt den Projektstand 07.12.2026 und Nachträge 6/7; keine Streichung älterer Einträge, keine neue verbindliche Grammatik. Bei Integration vor den älteren Autorbewertungen einfügen. Referenzsprachliche Hinweise aus der Chatuntersuchung, für diesen Nachtrag nicht einzeln erneut verifiziert; keine Behauptung über ihre Verbreitung.
+
+#### Bearbeitet/Lexikon_Konkreta_Nachtrag_Punkt_9.md
+
+**Nachtrag zum Lexikon der Konkreta – Punkt 9: Kommunikation und Medien**
+
+**Arbeitsstand 09.12.2026.** Autor hat die bisherigen Überlegungen positiv bewertet und die Aufnahme der neuen Erkenntnisse beauftragt. E = Erweiterung/Zusammenführungskandidat, N = neuer Arbeitskandidat, P = Prüfregister; keine neue verbindliche Grammatik. Ältere Definitionen bleiben erhalten, bis ihre Ersetzung nachgewiesen ist. Referenzsprachliche Lesarten sind Hinweise aus der Chatuntersuchung, nicht für diesen Nachtrag einzeln neu verifiziert.
+
+#### Bearbeitet/Lexikon_Konkreta_Nachtrag_Punkt_10.md
+
+**Nachtrag zum Lexikon der Konkreta – Punkt 10: Verkehr und Infrastruktur**
+
+**Arbeitsstand 09.12.2026.** Autor hat Punkt 10 nach der abschließenden Klärung positiv bewertet und die Aufnahme beauftragt. E = Erweiterung eines vorhandenen Kerns; P = Prüfregister. Keine Streichung älterer Definitionen oder neue Grammatik. Bei Überschneidungen haben die jüngeren Autorentscheidungen Vorrang. Referenzsprachliche Lesarten aus der Chatuntersuchung sind Recherchehinweise, nicht erneut einzeln verifiziert.
+
+#### Bearbeitet/Lexikon (1).md
+
+**Thema und Material**
+
+**Ergänzungen und Kandidaten zu vorhandenen Einträgen (Vergleich Abschnitt 4)**
+
+**Weitere ausdrücklich präzisierte Prüfregeln**
+
+#### Bearbeitet/Lexikon_Konkreta_Nachtrag_Geschlecht.md
+
+**Nachtrag – Geschlecht, Stecker und Fassung**
+
+#### Bearbeitet/Lexikon_Konkreta_Nachtrag_Punkt_10.md
+
+**Korrektur zu Punkt 9 (ausdrückliche Autorentscheidung)**
+
+#### Bearbeitet/Lexikon_Konkreta_Nachtrag_Punkt_6 (1).md
+
+**Nachtrag zum Lexikon der Konkreta – Punkt 6: Familie und Volk**
+
+**Autorbewertung und Erweiterung – Verwandtschaft und Verzweigung, 10.12.2026**
+
+**Autorpräzisierung 11.12.2026 – Keim und Reife**
+
+#### Bearbeitet/Lexikon_Konkreta_Nachtrag_Punkt_7.md
+
+**1. Rückwirkung / Rückgabe (N; Zusammenführungskandidat)**
+
+**2. Frucht / Folge / Ergebnis (E/P)**
+
+**3. Gegenseitigkeit, Austausch, Ersetzung (P)**
+
+**4. Aufwand, Preis, Kosten, Wert, Ressource (P; keine zusätzlichen Wurzeln vorläufig)**
+
+**5. Geld / Verrechnungsmedium (E)**
+
+**6. Wirtschaftliche Präzision – Speziallesarten und Komposita (P)**
+
+**7. Entscheidungen für die weitere Arbeit**
+
+#### Bearbeitet/Lexikon_Konkreta_Nachtrag_Punkt_9 (1).md
+
+**Stimme / Ausdruck / Präsenz / Einfluss**
+
+**Autorbewertung 11.12.2026 – Fokus und Alltagszurufe**
 
 ## Modell, Referenz und Zuordnung
 

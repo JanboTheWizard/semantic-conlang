@@ -97,3 +97,21 @@ Breite, intuitiv zusammenhängende Arbeitskerne und belegte Speziallesarten bevo
 Z. 7–16; 09.12.2026.
 
 - Nach der bisherigen Zählweise ergibt sich durch Stein −1 sowie Milch und Ei +2 ein fortgeschriebener Arbeitsstand von **309 Einträgen**. Uhr und Brot zählen dabei als Prüfregister. Die Zahl misst dokumentierte Einträge. Sie ist keine erneute Inventur und kein Nachweis ihrer Eigenständigkeit.
+
+## Historische Eintragsvorlage – 30.11.2026
+
+Quelle: `Bearbeitet/Lexikon (1).md`, Z. 897–909.
+
+**Neue Kandidaten**
+
+Neue Einträge sofort hier anhängen und für die folgenden Sätze verwenden.
+
+**Arbeitsname**
+
+Definition und deutsche Referenzlesarten. **Kandidat.**
+
+- A: Konstruktion — deutsche Bedeutung.
+- B: Konstruktion — deutsche Bedeutung (gegebenenfalls wertende und neutrale Verwendung).
+- C: Konstruktion — deutsche Bedeutung.
+
+Verwende in den Beispielen bereits definierte Primitive. Konkrete Referenten, Namen, Zahlen und Einheiten dürfen zur Spezifikation dienen; keine undefinierten allgemeinen Begriffe als heimliche Primitive einführen. Wenn eine Position nicht sinnvoll oder eindeutig belegt werden kann, vermerke die Lücke.

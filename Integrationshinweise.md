@@ -809,3 +809,12 @@ Quelle: `Sammlung/Lexikon_Konkreta.md`. Geprüft: Wortlaut der 666 unterschiedli
 | 797 | Überlegungen: Abdeckung; Lexikon: Status der Runde 2; Überlegungen: Abdeckung |
 
 Die sieben Tabellenzeilen aus Punkt 5 (Originalzeilen 48–54) stehen bei den jeweiligen Stoffeinträgen unter 07.12.2026, spätere Bestandsfassungen getrennt unter Quellenstand 09.12.2026. Die biologische Gruppenvorgabe (Zeile 266) steht im Lexikon-Quellenkontext zu Lebensgruppen, die Vorgabe zu Lebensmittelnamen (Zeile 13) bei Nahrung. Originalstatus und Widersprüche bleiben erhalten. Eigene „Offen: …“-Aufträge sind entfernt; Quellenkennzeichnungen sind gekürzt. Keine erneute fachliche Quellenprüfung.
+## Gesamtabgleich Bearbeitet – Texterhaltung
+
+Alle 14 Markdown-Dateien in `Bearbeitet` geprüft: 3.343 nichtleere Quellzeilen, davon 1.420 unterschiedliche. Jede Quellstelle ist in `Lexikon.md`, `Regeln.md` oder `Überlegungen.md` nachgewiesen; keine offenen Textfälle. Alle Originaldateien sind gegenüber der Ausgangsprüfung unverändert (SHA-256).
+
+Ergänzt wurden 13 historische Status-, Vorlagen- und Regelzeilen, vier Vorbemerkungen sowie fehlende Originalüberschriften. Eine frühere Einfügeanweisung wurde an ihre Originalstelle im Absatz zurückgeführt. Die allgemeine Eintragsvorlage steht in Überlegungen.md, die Anti-Regel in Regeln.md, der übrige ergänzte Inhalt im Lexikon. Bisherige Zielinhalte bleiben erhalten.
+
+Nachweistypen: 3.132 vollständige Originalzeilen; 173 umformatierte Überschriften; 16 Vorkommen bekannter Satzaufteilungen; 22 umgegliederte Tabellenzeilen. Alle 3.343 Quellstellen wurden aus den gespeicherten Zielfundstellen erneut zeichengetreu rekonstruiert. Leerzeilen und Zeilenenden sind ausgenommen. Die Kontextprüfung beschränkt sich auf die neuen Ergänzungen und bekannten Umgliederungen; keine umfassende semantische oder fachliche Validierung.
+
+Maschinenlesbarer Nachweis mit Quell-/Zielstellen und Prüfsummen: `Pruefung/Bearbeitet_nachher.json`; Ausgangsstand: `Pruefung/Bearbeitet_vorher.json`; wiederholbare Prüfung: `Pruefung/Pruefe-Bearbeitet.ps1`.

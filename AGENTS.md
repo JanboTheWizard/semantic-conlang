@@ -66,5 +66,5 @@
   Grammatikregeln in `Regeln.md`, allgemeine offene Überlegungen in
   `Überlegungen.md`; dort nach Klärung oder Übernahme entfernen.
 - Originale: `Sammlung/Lexikon_Konkreta.md` und alle Dateien in `Bearbeitet`.
-  Der Gesamtabgleich aller Dateien in `Bearbeitet` steht noch aus und
-  erfolgt als eigener Arbeitsschritt.
+  Texterhaltungsnachweis für die geprüften Stände aller Dateien in
+  `Bearbeitet`: `Pruefung/Bearbeitet_nachher.json` (mit Prüfsummen).

@@ -40,3 +40,9 @@ Allgemeine Bedeutung und konventionelle Speziallesart behalten dieselbe Lautform
 Z. 801–803; 05.12.2026. „unten“: Originaltabelle Z. 805–881.
 
 **Bestätigt:** Ein Primitiv kann einen allgemeinen typbestimmenden Kern und eine konventionelle, alltagsrelevante Speziallesart besitzen (Flüssigkeit → Wasser). Speziallesarten gehören zum Primitivlexikon; sie bilden keine vierte Klasse unabhängiger Grundwurzeln. „Spezialinstanz“ meint hier eine spezifische Art bzw. Lesart, keinen einzelnen Gegenstand. Die allgemeine Bedeutung bleibt nutzbar. **Autorpräzisierung:** Allgemeine und spezielle Lesart haben dieselbe Lautform; die Unterscheidung erfolgt ausschließlich aus dem Kontext. Keine lautliche Kennzeichnung oder eigene Ableitungsform vorsehen. Die ursprüngliche Statuskennzeichnung der Kerne bleibt erhalten. Die unten aufgeführten weiteren Beziehungen sind Kandidaten, keine bestätigten Zusammenlegungen.
+
+## Anti – Quellenstand 30.11.2026
+
+Quelle: `Bearbeitet/Lexikon (1).md`, Z. 1129.
+
+- **Anti:** kein zusätzliches Präfix/Suffix übernehmen. Alte historische Bezeichnungen bleiben lediglich als Quellenbestand erhalten, nicht als produktive Grammatik.
