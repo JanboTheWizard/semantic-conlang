@@ -319,3 +319,226 @@ Prüfhinweise (keine Zusatzregeln): Eine Faktaussage erhebt Geltungsanspruch; si
 | `Du_Farbe RefB/Grünheit` | Du hast eine Farbe; diese ist nicht grün. |
 
 Die zweite Aussage negiert die spezifizierte Farbrelation, ohne eine Farbe als vorhanden zu behaupten. Die dritte behauptet zusätzlich eine Farbe und negiert deren Grünheit. Kein logischer Widerspruch zwischen den drei Beispielen. Prüfvoraussetzung: RefB bezeichnet hier die konkret auf Du bezogene Farbe (nicht das allgemeine Konzept Farbe). Grünheit ist eine vorläufige Spezifikation. Bei mehreren Farben ist zu prüfen, ob eine konkrete Farbe oder alle relevanten Farben gemeint sind; kein Anlass, die einfache Negationsregel deshalb zu ändern. Keine neue Negationsform erforderlich. Die Beispiele mit RefB werden für die erweiterte Grammatik gesammelt, nicht für den eingeschränkten Work-Durchlauf freigegeben.
+
+## Sprache – ergänzende Ideensammlung und Prüfungen
+
+Quelle: `Sammlung/Sprache_Ideensammlung_und_Skalentests.md` (Quellenstand 30.11.2026), Z. 72–98, 100–116, 133–141, 155–163. Originalstatus und Originalverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Die Statusangaben gelten für diesen Quellenstand; abweichende bestehende Fassungen bleiben erhalten.
+
+### 2. Grammatische und semantische Konstruktionen
+
+#### 2.1 Eigenschaften von Tätigkeiten und Sachverhalten
+
+Quelle: `Zusammenfassung.txt` Z. 10–25; bisheriger Chat; aktuelle Autorvariante `Es_Arbeit Dies_Qualität`.
+
+Ein Begriff, der eine Tätigkeit bezeichnet, braucht nicht zusätzlich durch Tätigkeit klassifiziert zu werden. Arbeit ist im bestehenden Lexikon bereits eine Lesart von Tätigkeit; als engerer Begriff kann Arbeit vorläufig als Platzhalter dienen. Gegenüber `Es_Tätigkeit:Arbeit RefC_Qualität` ist `Es_Arbeit Dies_Qualität` kürzer. Die Spezifikation kann auf den Sachverhalt oder auf den in B/C eingeführten Tätigkeitsreferenten zielen. `Dies` bleibt der Bezug auf den gesamten vorherigen Sachverhalt, `RefB`/`RefC` der Rollenbezug. Keine automatische Gleichsetzung.
+
+| Prüfausdruck | Beabsichtigte Lesart |
+|---|---|
+| `Es_Arbeit` | Er arbeitet. |
+| `Es_Arbeit Dies_Qualität` | Er arbeitet gut / sein Arbeiten ist gut; Bewertung des gesamten Vorgangs bzw. Sachverhalts. |
+| `Es_Arbeit RefB_Qualität` | Seine Arbeit ist gut; Bewertung des konkreten Tätigkeitsreferenten. |
+| `Es_Arbeit <_Qualität` | Entsprechender B-Bezug in der einfachen Work-Grammatik. |
+| `Es_Arbeit Dies_Dauer:3 Stunden` | Er arbeitet drei Stunden lang. |
+| `Es_Arbeit Dies_Regelmäßigkeit` | Er arbeitet regelmäßig. |
+| `Es_Arbeit Dies_Ort:Schule` | Er arbeitet in der Schule. |
+| `Es_Arbeit Dies_Erfolg` | Sein Arbeiten gelingt (Gelingenslesart). |
+| `Es_Bewegung Dies_Geschwindigkeit` | Er bewegt sich; hohe Geschwindigkeit des Vorgangs, falls skalare Lesart entsprechend festgelegt. |
+| `Es_Schütteln Dies_Menge` | Er schüttelt intensiv; Reflexivität nur aus gesonderter Spezifikation/Kontext. |
+| `Es_Schütteln Dies_Mittel:Kraft` | Er schüttelt unter Einsatz von Kraft; nicht dasselbe wie jede starke Intensität. |
+| `Ich_Ring RefB_Qualität` | Der Ring ist gut. |
+| `Ich_Ring Dies_Qualität` | Es ist gut, dass ich einen Ring habe. |
+
+Gegenprobe: Es kann gut sein, dass jemand überhaupt arbeitet, obwohl seine Arbeit schlecht ausgeführt ist. Eine eindeutige Aussage über die Ausführungsqualität benötigt dann den passenden Referenten oder eine nähere Spezifikation. Keine neue Regel erforderlich, solange die bestehenden Bezüge ausreichend sind. Bei unmarkierter Tätigkeit bleibt die zeitliche/aspektuelle Lesart offen (aktuell, gewöhnlich usw.).
+
+Adverbiale Bedeutungen sind oft Eigenschaften eines Vorgangs oder Sachverhalts: Zeit, Dauer, Ort, Menge, Qualität, Regelmäßigkeit, Mittel usw. Mittel nur dann verwenden, wenn tatsächlich ein Mittel bezeichnet wird. Ein weiteres grammatisches Wortartensystem ist nicht erforderlich. Die historischen Formen „haben“, „mit“ und „folgendes“ sind Erklärungen der Relation, keine Wiedereinführung von Verben oder Artikeln.
+
+**2. Grammatische und semantische Konstruktionen**
+
+#### 2.2 Funktionsbezogene Kompositabildung (Komp1/Komp2)
+
+Historisch `Wortarten.rtf` Z. 15–21: `Komp1 = Etwas Dieses_Funktion : Jmd_Möglichkeit (zu produzieren)`; Fahrzeug als `Komp1_Ort (Dieser_Änderung)`, Musikinstrument als `Komp1_Klang`; `Komp2 = Etwas Dieses_Funktion : Klang_Zivilisiertheit = Musik`. Diese Notation ist ein historischer Entwurf, keine heute freigegebene Syntax.
+
+Kandidatenmuster: Gegenstände/Systeme durch die charakteristische Funktion bezeichnen, deren Realisierung sie ermöglichen oder für die sie bestimmt sind. Ein fester lexikalischer Ausdruck könnte als Einheit in A/B/C auftreten, ohne bei jedem Gebrauch die definierende Konstruktion zu wiederholen.
+
+| Beispiel | Funktionsspezifikation |
+|---|---|
+| Fahrzeug | Ortsveränderung/Transport ermöglichen |
+| Musikinstrument | Musikerzeugung ermöglichen |
+| Lautsprecher | Schall/Klang erzeugen bzw. wiedergeben |
+| Speicher | Information (oder anderes spezifiziertes Gut) erhalten |
+| Aufzug | Vertikale Ortsveränderung ermöglichen |
+| Behältnis | Inhalt aufnehmen/halten |
+| Werkzeug | Eine Tätigkeit ermöglichen oder unterstützen |
+
+Gegenbeispiele: Ein Presslufthammer erzeugt Klang, ist damit nicht automatisch Musikinstrument; ein kaputtes Fahrzeug bleibt Fahrzeug; ein improvisiertes Werkzeug muss nicht für seinen aktuellen Einsatz hergestellt worden sein. Funktion, tatsächliches Mittel und zufällige Folge unterscheiden. Historische Kategorien für Werkzeuge, Personen, Naturgegenstände und Komposita sind höchstens semantische bzw. morphologische Kategorien, keine grammatischen Wortarten. Allgemeines Kompositionsmuster und Frage nach einem oder mehreren Verbindungstypen erst nach Lexikonabschluss prüfen.
+
+### 3. Entwicklungsziele und spätere Untersuchungen
+
+#### 3.1 Sprachtypologisches Ausschlussverfahren
+
+`Zusammenfassung.txt` Z. 4–25: sprachspezifische Mittel zunächst von benötigten kommunikativen Funktionen unterscheiden. Keine obligatorischen semantischen Spezifikationen ohne Bedarf. Numerus durch Anzahl, Zeit durch Zeitpunkt/Dauer, andere Informationen durch vorhandene Primitive/Verknüpfungen, nicht durch obligatorische Flexion ausdrücken. Keine Konjugation, Deklination, obligatorischen Kasus-/Genus-/Numerusendungen oder Wortartableitungen voraussetzen. Abwesenheit einer Form in einer Referenzsprache beweist nur, dass gerade diese Form nicht zwingend ist, nicht, dass die kommunikative Funktion entbehrlich ist. Weniger Morphologie garantiert nicht geringere Gesamtkomplexität; später mit Satztests prüfen.
+
+#### 3.2 Einheitlicher semantischer Kern
+
+Unterschiedliche grammatische Realisierungen desselben semantischen Kerns benötigen keine eigenen lexikalischen Formen. Wunsch/wünschen, Existenz/existieren, Wahrheit/wahr, Lebendigkeit/lebendig sind Beispiele. Nicht jede deutsche Wortfamilie ist vollständig bedeutungsgleich (wünschenswert ist nicht automatisch gewünscht; Wissen ist nicht jede Information). Zusatzsemantik nur bei Bedarf ausdrücken. Die vom Autor bestätigte Regel gegen willkürliche positionsabhängige Bedeutungsverschiebungen bleibt maßgeblich. Eine semantische Partnerbeziehung verbindet unterschiedliche Kerne; sie ist keine Wortartvariation.
+
+**3. Entwicklungsziele und spätere Untersuchungen**
+
+#### 3.4 Trennung von Semantik, Grammatik und Phonologie (vom Autor bestätigt)
+
+| Ebene | Ziel |
+|---|---|
+| Semantik | Möglichst unabhängig von bestehenden menschlichen Einzelsprachen. |
+| Grammatik | Aus allgemeinen logischen Prinzipien ableitbar. |
+| Phonologie | An menschliche Lautproduktion und Wahrnehmung angepasst. |
+
+`Zusammenfassung.txt` Z. 35–39: möglichst gleiche Lernvoraussetzungen für Menschen unterschiedlicher Erstsprachen, semantisch/grammatisch ggf. auch für andersartige Lebensformen. Realistisches Prüfkriterium: muttersprachlich bedingte Lernvorteile minimieren, nicht exakt gleiche Lernzeiten behaupten. Semantik und Grammatik müssen unabhängig von ihrer konkreten lautlichen Realisierung beschreibbar sein. Menschliche Lautformen sind nicht notwendig für andere Lebensformen geeignet. NSM, Toki Pona, Loglan/Lojban bereits im Forschungsregister; keine neue Festlegung daraus ableiten.
+
+## Plansprache – Fakten und Ideen
+
+Quelle: `Sammlung/Projektstand_Fakten_und_Ideen.md` (undatiert), Z. 5–48, 52–70, 76–118, 120–123, 126–128, 139–150. Originalstatus und Originalverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Die Statusangaben gelten für diesen Quellenstand; abweichende bestehende Fassungen bleiben erhalten.
+
+**1. Fakten**
+
+#### 1.1 Sprachkonzept
+
+- Die Sprache besteht ausschließlich aus Primitiven und Verknüpfungen (`_`, `/`, `:`, gegebenenfalls weiteren).
+- Primitive sind Substantive im Sinne des Sprachkonzepts: semantische Kerne, die unabhängig von ihrer grammatischen Position ohne Beugung verwendet werden können.
+- Jedes Primitiv soll eine Silbe haben.
+- Jedes Primitiv muss in allen drei Positionen A, B und C funktionieren. Das ist immer zu testen. Wenn die Verwendung nicht funktioniert, ist die Definition entsprechend zu überarbeiten.
+- Auch Referenzausdrücke müssen diese Anforderung erfüllen. Ein `>` ist nur akzeptabel, wenn es ein Primitiv ist, nicht wenn es ausschließlich als alleinstehendes grammatisches Zeichen dient.
+- Die Verknüpfungen erhalten keine zusätzliche Silbe. Sie werden durch prosodische Markierungen wie `á`, `à` oder `ā` und eventuell eingeschobene Halbvokale realisiert.
+- Effizienz wird an der Silbenanzahl gemessen. Die Sprache soll kompakt und intuitiv verständlich sein.
+
+#### 1.2 Grammatische Grundstruktur
+
+A ist der Referent, B die Prädikation und C die Spezifikation. Die grammatische Funktion ergibt sich aus der Position.
+
+| Form | Bedeutung |
+|---|---|
+| `A_B` | A hat B (auch eine Eigenschaft, einen Zustand, eine Tätigkeit usw.). |
+| `A_B:C` | A hat folgendes B: C; C spezifiziert B. |
+| `A/B` | A hat B nicht bzw. bei entsprechender Bedeutung eine niedrige oder negative Ausprägung von B. |
+| `A/B:C` | A hat B mit der Spezifikation C nicht. |
+
+Mehrere Grundkonstruktionen dürfen nebeneinanderstehen.
+
+`A_B` und `A_B:C` sind zunächst Informationseinheiten. Sie müssen nicht automatisch als wahre Aussagen interpretiert werden. Für sich stehend können sie so verstanden werden; im Zusammenhang mit anderen Referenzen muss das nicht gelten. Eine Informationseinheit kann einen Referenten charakterisieren, ohne dessen Existenz oder die charakterisierende Prädikation als Tatsache zu behaupten.
+
+Dieselbe Informationseinheit kann abhängig von der übergeordneten Relation als Informationsinhalt oder Geschehen interpretiert werden. Dabei darf ein nicht behauptetes Geschehen nicht versehentlich als tatsächlich eingetreten dargestellt werden.
+
+Die Verarbeitung erfolgt von links nach rechts. Bei der rückwärtsgerichteten Spezifikation wird die gesamte bis dahin aufgebaute Informationseinheit weiterverarbeitet. Das vorgegebene Beispiel:
+
+`Ich_Wunsch:Regen:Du_Meinung` – Du glaubst, dass ich mir Regen wünsche.
+
+#### 1.3 Negation und skalare Lesarten
+
+Die Verwendung von `/` sowohl für das Nichtvorliegen als auch für die niedrige beziehungsweise negative Ausprägung eines Primitivs ist beabsichtigt.
+
+| Konstruktion | Bedeutung |
+|---|---|
+| `Ich/Ring` | Ich habe keinen Ring. |
+| `Ich/Eigentum:Ring` | Der Ring gehört mir nicht. |
+| `Es_Temperatur` | Es ist heiß. |
+| `Es/Temperatur` | Es ist kalt. |
+| `Es_Temperatur:3 Grad` | Es hat eine Temperatur von drei Grad. |
+
+Eine Spezifikation kann wertneutral sein. Nicht jedes Primitiv besitzt automatisch eine wertende Lesart.
+
+**1. Fakten**
+
+#### 1.4 Referenzierung
+
+| Ausdruck | Festlegung |
+|---|---|
+| `<` | Rückbezug auf den zuletzt eingeführten semantischen Referenten. |
+| `Dies` | Rückbezug auf einen vollständigen zuvor beschriebenen Sachverhalt bzw. die gesamte Informationseinheit. |
+| `Es` | Bezug auf einen bereits bestimmten, aus dem Kontext erschließbaren Referenten; gegebenenfalls auch einen Sachverhalt. Der Hörer kann Weltwissen und Gesprächskontext nutzen. Der Bezug muss dadurch nicht in jedem Fall eindeutig sein. |
+| `&` in A | Wiederaufnahme von A aus der vorausgehenden Informationseinheit: `Ich_Ring &_Gitarre`. |
+
+Ursprüngliche Muster für `<`:
+
+- `A_B <_C` entspricht `A_B B_C`.
+- `A_B:C <_D` entspricht `A_B:C C_D`.
+
+`<` ist nicht anstelle von `Dies` zu verwenden, wenn der Bezug die ganze vorangegangene Aussage betrifft und nicht nur den einzelnen Referenten.
+
+Die Referenzausdrücke `<` und `&` sind für alle Positionen A, B und C zu untersuchen und zu definieren. Die Verwendung von `&` in B und C ist zuletzt ausdrücklich infrage gestellt worden und bleibt Gegenstand der offenen Ideen.
+
+Eigentum ist nichts, das eigens referenziert werden muss. Referenzierung soll nur so kompliziert wie nötig sein. Vorwärtsbezüge sollen nur bei tatsächlichem Bedarf eingeführt werden; sie sind Bezügen wie „Vorletztes“ vorzuziehen.
+
+**1. Fakten**
+
+#### 1.6 Subjektorientierung und Verständlichkeit
+
+- Sätze möglichst anhand des Subjekts bzw. Agens formulieren. Bei einer Wissensaussage ist zu fragen, wer etwas weiß oder nicht weiß, statt lediglich dem Gegenstand Unbekanntheit zuzuschreiben.
+- Der Referent darf allgemein sein; er muss keine konkret benannte Person sein.
+- Die Übersetzung darf sich an der Referenzsprache orientieren, wenn das dem Verständnis dient.
+- Semantische Zusammenhänge sollen in der Abfolge verständlich bleiben. Konstruktionen sollen so einfach wie möglich und nur so kompliziert wie nötig sein.
+
+Korrekturbeispiel: `Ursache/Bekanntheit` statt `Ursache_Unbekanntheit`; auch die erste Fassung ist noch passiv orientiert, weshalb der Wissensträger als Referent vorzuziehen ist.
+
+#### 1.7 Vorgegebene Übersetzungsmuster
+
+##### Ursprüngliche Muster
+
+| Deutsch | Konstruktion |
+|---|---|
+| Ich heiße John. | `Ich_Name:John` |
+| Ich habe einen Ring. | `Ich_Ring` |
+| Der Ring gehört mir. | `Ich_Eigentum:Ring` |
+| Mein Ring ist schwer. | `Ich_Eigentum:Ring <_Gewicht` |
+| Ich habe einen Ring und eine Gitarre. | `Ich_Ring &_Gitarre` |
+| Ich benutze eine Gitarre. | `Ich_Mittel:Gitarre` |
+| Ich wünsche mir Regen. | `Ich_Wunsch:Regen` |
+| Ich musiziere. | `Ich_Tätigkeit:Musik` |
+| Ich verursache Regen. | `Ich_Folge:Regen` |
+| Ich verursache Regen. | `Regen_Ursache:Ich` |
+| Ich bin dort, wo es regnet. | `Ich_Ort:Regen` |
+| Ich gehe zur Schule. | `Ich_Zielrichtung:Schule` |
+| Das Fahrrad ist defekt. | `Fahrrad_Zustand:Unzulänglichkeit` |
+
+`Ich_Ring` bezeichnet faktisches Haben, `Ich_Eigentum:Ring` rechtliches Eigentum. `Ich_Wunsch:Regen` behauptet nicht, dass es regnet.
+
+##### Im Chat vorgegebene bzw. korrigierte Muster
+
+| Deutsch | Konstruktion |
+|---|---|
+| Ich freue mich über die Musik. | `Ich_Freude <_Ursache:Musik` |
+| Ich schlafe, während du arbeitest. | `Ich_Schlaf Du_Tätigkeit Schlaf_Zeitpunkt:Tätigkeit` |
+| Im Frühling blühen die Tulpen. | `Tulpen_Blühen Dies_Zeitpunkt:Frühling` |
+| Der Kunde lehnt das Angebot ab, weil der Verkäufer den Preis erhöht hat. | `Kunde_Ablehnung:Angebot Dies_Ursache: Verkäufer_Folge:Preis_Zunahme` |
+| Ich freue mich über das Geschenk. | `Geschenk_Folge:Ich_Gefühl <_Qualität` |
+| Du glaubst, dass ich mir Regen wünsche. | `Ich_Wunsch:Regen:Du_Meinung` |
+
+Beim Kundenbeispiel fehlt noch „nachträglich“. Beim Schlafbeispiel können zusätzliche Referenzbezüge untersucht werden. Blühen ist als Primitiv beanstandet worden; die Verwendung von Tulpen und Frühling bedeutet nicht, dass sie Primitive sind. Die Geschenk-Konstruktion ersetzt die Fassung `Ich_Gefühl <_Qualität &_Ursache:Geschenk`.
+
+**1. Fakten**
+
+#### 1.8 Lexikon und Partnerprimitive
+
+- Möglichst allgemeine, eindeutige Primitive entwickeln. Neue Primitive nur ergänzen, wenn sie tatsächlich benötigt werden. Bestehende Primitive und ihre Kombinationen ausschöpfen.
+- Es geht nicht darum, möglichst viele neue Primitive zu definieren, sondern den Bestand dort zu vervollständigen, wo es notwendig ist.
+
+- Es gibt Partnerprimitive, nicht ein System von Gegenteilen. Ort und Zeitpunkt sind keine Gegenteile, sondern Partner. Auch unterschiedliche Arten semantischer Beziehungen, etwa der Wechsel zwischen Raum und Zeit und die Umkehrung einer Kausalrelation, können Partnerschaften begründen.
+- Ziel ist eine kleine Anzahl fester Dimensionen, die grundsätzlich auf jedes Primitiv anwendbar sind. Eine Dimension kann allgemein verfügbar sein, ohne dass jede ihrer Ausprägungen in jedem Kontext sinnvoll ist.
+- Dimensionen sollen die Bedeutung erweitern und gegebenenfalls die Zusammenfassung verschiedener Primitive ermöglichen, aber nicht auf Biegen und Brechen.
+
+**1. Fakten**
+
+#### 1.10 Arbeitsweise und Entwicklungsdurchläufe
+
+- Eigenständig denken, den Autor bei sachlichem Anlass korrigieren, eigene Ideen mitteilen und Fragen stellen, wenn sie die Entwicklung wirklich weiterbringen. Keine reflexhafte Zustimmung und kein künstlicher Widerspruch. Keine Manipulation.
+- Auf Übereinstimmungen mit Lojban und anderen Sprachen bzw. bestehenden Ansätzen aufmerksam machen. Es geht nicht um Originalität um ihrer selbst willen, sondern um die Umsetzung des Sprachkonzepts und eine möglichst weitgehende Nutzung vorhandener Forschung und Lösungen.
+- Referenzsysteme mit natürlichen Sprachen und Plansprache(n) vergleichen. Gedächtnisleistung und Sprachgefühl bei langen und komplexen Sätzen berücksichtigen, mit existierenden Sprachen vergleichen und quantifizieren.
+- Vergleichsübersetzungen insbesondere in Deutsch, Lojban, Esperanto, Englisch und der eigenen Sprache erstellen. Die Konstruktionen anhand intuitiver vorläufiger Silben als gesprochene Sprache untersuchen und die Silbenzahl vergleichen.
+- Beispielsätze aus einem möglichst breiten Spektrum von Themen, Relationen und Aussagefunktionen wählen, nicht so eng oder passend zum vorhandenen Lexikon, dass künstlich weniger neue Primitive benötigt werden. Nicht bloß Varianten desselben Musters verwenden.
+- Bei komplexeren Tests Nebensätze mit eigenständigen semantischen Zusammenhängen wählen, nicht lediglich einfache Nominalgruppen als Nebensätze umformulieren. Die ursprünglichen Autorenbeispiele als Maßstab nutzen.
+- Entbehrliche Zusatzinformationen dürfen bei Entwicklungsübersetzungen entfallen, die beabsichtigte Aussage muss erhalten bleiben. Spezifische Begriffe, Namen, Zahlen und Einheiten dürfen als Arbeitswörter übernommen werden.
+- Neue Kandidaten anhand konkreter Übersetzungen entwickeln, tatsächliche Wortverwendungen vergleichen, möglichst allgemeine Definitionen und passende Referenzlesarten/Synonyme angeben. Für A, B und C unterschiedliche sinnvolle Anwendungen testen, bei skalaren Bedeutungen auch wertende und neutrale Verwendungen. Keine fehlende Lesart erfinden.
+- Bei Entwicklungsdurchläufen neue Kandidaten fortlaufend ergänzen und in folgenden Übersetzungen verwenden. Ungelöste Fälle kennzeichnen. Bestehende bestätigte Definitionen und Regeln nicht eigenmächtig ändern.
+- Nur tatsächlich vereinbarte Festlegungen dokumentieren; offene Autorenideen getrennt festhalten. Keine unnötigen Wiederholungen und keine ungefragten spekulativen Erweiterungen.

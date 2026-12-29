@@ -905,6 +905,54 @@ Quellen: Grammatik.rtf, Grammatikwörter.rtf, Phonologie.rtf, Silbenwörter.rtf,
 
 Die unter Abschnitt 4 des vorherigen Vergleichs benannten semantischen Alternativen sind im Lexikon als Kandidaten bzw. Erweiterungen vorhandener Einträge aufgenommen (Falschheit, Identität, Unbelebtheit, Möglichkeit, Ende, Sorte/Eigenschaft, Musik, Information, Natur/Wildheit/Zivilisiertheit). Anti wird nicht produktiv übernommen. Andere Vorschläge aus dem Vergleich (z. B. eigenständige mathematische Operatorprimitive, Komp1 und zusätzliche Partnerbeziehungen) wurden mangels ausdrücklicher Auswahl in diesem Auftrag nicht als neue Einträge aufgenommen. Die fünf historischen RTF-Dateien bleiben unverändert. Keine endgültige Phonologie oder neue operative Work-Grammatik beschlossen.
 
+#### Sprache – ergänzende Ideensammlung und Prüfungen
+
+Quelle: `Sammlung/Sprache_Ideensammlung_und_Skalentests.md` (Quellenstand 30.11.2026), Z. 1–7, 17–31, 65, 69–70.
+
+Die Statusangaben gelten für diesen Quellenstand; abweichende bestehende Fassungen bleiben erhalten.
+
+**Stand:** 30.11.2026. **Status:** additive Ideensammlung; keine neue operative Grammatik und keine Änderung bestehender Definitionen. Erstellt auf ausdrücklichen Auftrag des Autors. Bestehende Dateien bleiben unverändert. Nicht ausdrücklich abgelehnte, bislang nicht oder nicht vollständig übernommene Vorschläge aus dem Chat werden gesammelt; bereits bestätigte Vorgaben werden als solche kenntlich gemacht. Die Sammlung dient späteren Übersetzungs- und Konsistenztests, nicht der vorzeitigen Auswahl eines Systems.
+
+**Grundlagen:** `Lexikon.md` (Bibliotheksversion 7), `Sprache_Ergaenzungsdokument.md` (Version 4, besonders §§ 9–12), `Grammatik.md` (Version 3); historische RTF-Dateien `Deutsch-XY`, `Grammatik XY`, `Hauptwörter`, `Satzbaubeispiele XY`, `Vokabeln XY`, `XY-Deutsch`, ferner `Grammatik`, `Grammatikwörter`, `Phonologie`, `Silbenwörter`, `Wortarten`; `Zusammenfassung.txt` (54 Zeilen); Autorenpräzisierungen und Vorschläge im Chat. Zeilenangaben zu RTF-Dateien beziehen sich auf deren bereitgestellte Textextraktionen. Die folgenden Analysen und Beispiele sind keine empirischen Befunde. Konkrete deutsche Begriffe und neue Zeichen dienen als Arbeitsbezeichnungen.
+
+**1. Ergänzende lexikalische Ideen**
+
+**1.2 Alternative Partnerbeziehungen**
+
+Historische Paarungen und ergänzende Kandidaten aus `Silbenwörter.rtf` Z. 117–128, 149–172, 194–208, 295–298, 352–356 und den Chatvergleichen. Partner müssen keine Gegenteile oder exakt komplementäre Dimensionen sein; intuitive semantische Ergänzung ist hinreichend als Kandidatenkriterium. Eine Relation ist noch keine feste Lautachse.
+
+| Kandidatenpaar | Semantischer Zusammenhang / Prüffall |
+|---|---|
+| Wunsch – Absicht | Gewünschter Sachverhalt vs. angestrebte eigene Realisierung; Wunsch nach Regen ohne Absicht, Regen herbeizuführen. |
+| Mittel – Funktion | Tatsächliche Verwendung vs. charakteristische/zugeordnete Funktion; Hammer als Briefbeschwerer, defektes Fahrzeug mit weiterhin bestehendem Verwendungszweck. |
+| Existenz – Funktion | Bestehen vs. Funktionsfähigkeit; defektes Gerät existiert. Keine Gleichsetzung mit Lebendigkeit. |
+| Inneres – Gefäß | Inhalt vs. aufnehmende Struktur; Wasser und Tank. Leeres Gefäß bleibt Gefäß. |
+| Öffnung – Hülle | Lücke einer umschließenden Struktur vs. umschließende Struktur; Verschluss als weitere mögliche Nachbarschaft. Hülle als Kandidatenlesart, keine Löschung von Schale/Verschluss. |
+| Information – Vermutung | Information bzw. Informationszustand vs. ungeklärte Annahme. Vermutung kann auch Information sein; Partnerschaft setzt keine Exklusivität voraus. |
+| Zivilisiertheit – Natur | Kulturell Geprägtes vs. natürlich Entstandenes; Wildheit und tierisch als alternative Teilregister, nicht automatisch gleichbedeutend. |
+| Intelligenz – Gedächtnis | Verarbeitung vs. Speicherung von Information. |
+| Thema – Material | Inhaltlicher Bezug vs. stoffliche Zusammensetzung. Bereits aufgenommen, hier nur Querverweis. |
+
+**1. Ergänzende lexikalische Ideen**
+
+**1.5 Weitere Ergänzungen und Prüfregister**
+
+- Hülle, Gefäß, Sorte/Eigenschaft, Natur/Wildheit und Musik als historische Kandidaten bzw. Register erhalten. Musik: gestalteter Klang, nicht jeder zivilisiert erzeugte Klang. Sorte als Klassifikationskern; Farbe, Geschlecht, Alternative als mögliche Spezifikationen, nicht notwendig synonym. Falschheit nicht mit Täuschungsabsicht, Identität nicht mit Ähnlichkeit, Unbelebtheit nicht mit anorganischer Zusammensetzung gleichsetzen. Ende und Perfektivität nicht zwingend gleich; Möglichkeit als allgemeines Realisierungspotential prüfen, nicht automatisch Geld/Energie. Diese Alternativen stehen bereits größtenteils im Lexikon; keine zusätzliche Änderung dort vorgenommen.
+- Alternative, Fähigkeit, Wahrnehmung, Vorgänger/Nachfolger, Regelmäßigkeit, Gefäß, Absicht, Mehrheit, Situation, Geschlecht und räumliche Lagebezeichnungen sind bereits Kandidaten. Gewohnheit, Wiederholung, Häufigkeit, allgemeine Geltung, Dauer, einzelnes Ereignis und Vollendung getrennt testbar halten. Keine vorzeitigen Streichungen.
+
+#### Plansprache – Fakten und Ideen
+
+Quelle: `Sammlung/Projektstand_Fakten_und_Ideen.md` (undatiert), Z. 1–3, 124–125.
+
+Die Statusangaben gelten für diesen Quellenstand; abweichende bestehende Fassungen bleiben erhalten.
+
+**1. Fakten**
+
+**1.8 Lexikon und Partnerprimitive**
+
+- Suche ist nach der Autorenkorrektur kein eigenständiges Primitiv. Sie beschreibt den Prozess, zu wissen, wo etwas ist, oder etwas zu haben.
+- Blühen und Spaziergang sind als Primitive beanstandet; dafür sind bessere, allgemeinere Ausdrücke zu entwickeln.
+
 ## Modell, Referenz und Zuordnung
 
 #### Gemeinsame Angaben – Konkreta, Stand 07.12.2026
@@ -1392,6 +1440,16 @@ Falschheit, Nichtzutreffen. **Bestand.**
 
 Nein, falsch
 
+#### Plansprache – Fakten und Ideen
+
+Quelle: `Sammlung/Projektstand_Fakten_und_Ideen.md` (undatiert), Z. 50. Originalstatus und Originalverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**1. Fakten**
+
+**1.3 Negation und skalare Lesarten**
+
+Es gibt kein eigenständiges Primitiv Falschheit. Wahrheit wird durch `A_Wahrheit` bzw. `A/Wahrheit` ausgedrückt.
+
 ### Wunsch (Ergänzung: Kurzäußerung)
 
 #### Altstand 30.11.2026 – Wunsch
@@ -1843,6 +1901,20 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 601. Originalstatus un
 
 ## Sinneserscheinungen, Licht und Farbe
 
+#### Sprache – ergänzende Ideensammlung und Prüfungen
+
+Quelle: `Sammlung/Sprache_Ideensammlung_und_Skalentests.md` (Quellenstand 30.11.2026), Z. 9–15. Originalstatus und Originalverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**1. Ergänzende lexikalische Ideen**
+
+**1.1 Sinnesprimitive als gemeinsame semantische Gruppe**
+
+Historisch P03 (`Silbenwörter.rtf`, Z. 22–26): Optik, Klang, Geruch, Geschmack, Sensorik. Gemeinsamer Kandidatenkern: sinnlich erfassbare Erscheinung bzw. Information eines Gegenstands oder Vorgangs. Eine aktive Aussendung ist nicht notwendig (reflektiertes Licht, Oberflächenbeschaffenheit). Nicht die Erscheinung, das Wahrnehmen und den resultierenden Informationszustand gleichsetzen. Ein bekanntes Objekt kann erneut wahrgenommen werden, ohne dass neues Wissen entsteht.
+
+- Optik: visuelle Erscheinung; Klang: akustische Erscheinung; Geruch: olfaktorische Erscheinung; Geschmack: gustatorische Erscheinung; Sensorik: körperlich/haptisch erfassbare Erscheinung. Vorhandene Definitionen erhalten.
+- Wahrnehmung eines Sinnesbereichs kann Sehen/Hören/Riechen/Schmecken/Spüren ausdrücken. Lesen: Aufnahme von Information eines Trägers, Wahrnehmungsmedium nur bei Bedarf spezifizieren; Verstehen: erfolgreiche inhaltliche Verarbeitung; Erinnern: Abruf gespeicherter Information; Interpretation: Erfassen von Bedeutung bzw. Absicht. Wissen, Wahrheit, Informationsaufnahme und Verständnis bleiben unterscheidbar.
+- Später gemeinsame Gruppe mit mehr als zwei Ausprägungen prüfen. Nicht zwingend auf fünf menschliche Sinne beschränken (z. B. Gleichgewicht oder Propriozeption); keine eigenen neuen Kerne ohne nachgewiesenen Bedarf. Keine Anzahl morphologischer Achsen oder konkrete Lautformen festlegen.
+
 ### Optik (Altstand 30.11.2026)
 
 Ansehen, optische Erscheinung. **Bestand.**
@@ -1992,6 +2064,29 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 314. Originalstatus un
 **5. Weitere offene semantische Fragen**
 
 - Gewicht/Masse sowie Helligkeit/Weißheit sind physikalisch unterschiedliche Größen. Ob ihre gemeinsame lexikalische Behandlung praktisch tragfähig ist, muss getestet werden.
+
+### Kraft (Kandidat; Quelle 30.11.2026)
+
+#### Sprache – ergänzende Ideensammlung und Prüfungen
+
+Quelle: `Sammlung/Sprache_Ideensammlung_und_Skalentests.md` (Quellenstand 30.11.2026), Z. 50–63. Originalstatus und Originalverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**1. Ergänzende lexikalische Ideen**
+
+**1.4 Kraft, Stärke und weitere skalare Lesarten**
+
+`Zusammenfassung.txt` Z. 10–16 verwendet Stärke als semantischen Kern für stark/Stärke und als Spezifikation einer Tätigkeit. **Kraft** als Kandidat (physikalisch: Wechselwirkung mit der Dimension Masse × Beschleunigung, Einheit Newton; nicht mit Energie oder Leistung gleichsetzen). **Stärke** als alternatives allgemeines Bedeutungsregister prüfen, nicht vorschnell eigenständige lexikalische Form festlegen.
+
+| Beispiel | Möglicher Kern |
+|---|---|
+| Starker Klang | Menge/Intensität bzw. Lautstärke |
+| Starker Mensch | Fähigkeit zur Kraftausübung, ggf. andere spezifizierte Fähigkeiten |
+| Starker Motor | Drehmoment, Leistung oder Kraft, abhängig von der Aussage |
+| Starkes Argument | Qualität bzw. Überzeugungswirkung |
+| Starke Veränderung | Menge der Veränderung |
+| Starkes Schütteln | Kraftausübung, Intensität, Amplitude oder Frequenz, nur soweit relevant |
+
+Gemeinsamen Kern nicht durch die Mehrdeutigkeit des deutschen Wortes erzwingen. Kraft, Masse/Gewicht, Energie/Potential, Geschwindigkeit und Leistung sind physikalisch verschiedene Größen. Ob ein Primitiv oder feste Komposition die jeweilige Größe repräsentiert, erst später entscheiden; ein zusammenhängender lexikalischer Ausdruck ist erforderlich. Vorhandene Begriffe behalten.
 
 ### Material (Altstand 30.11.2026)
 
@@ -2780,6 +2875,21 @@ Name, Bezeichnung, Titel. **Bestand.**
 
 ## Gedanken, Gefühle und inhaltliche Bezüge
 
+#### Plansprache – Fakten und Ideen
+
+Quelle: `Sammlung/Projektstand_Fakten_und_Ideen.md` (undatiert), Z. 130–137. Originalstatus und Originalverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**1. Fakten**
+
+**1.9 Meinung und Gefühl**
+
+Meinung und Gefühl sind zwei Versionen eines Primitivkerns für die subjektive Interpretation der Umwelt:
+
+- Meinung: Interpretation auf der sachlichen, faktenbezogenen Ebene; das, was im eigenen Kopf als wahr gilt.
+- Gefühl: Interpretation auf der emotionalen, nicht notwendig faktenbasierten Ebene; die emotionale Reaktion auf etwas.
+
+Was tatsächlich wahr ist, ist davon zu unterscheiden. Die sachliche Interpretation und die emotionale Reaktion können voneinander abweichen. Beispielsweise kann man sachlich davon ausgehen, nicht abzustürzen, und dennoch Angst vor dem Absturz empfinden.
+
 ### Thema (Altstand 30.11.2026)
 
 Gegenstand einer Aussage, komplexe Information, Inhalt, Bezug; konkret: Konstituent, Inhaltsstoff, Stoff, aus dem etwas besteht. **Bestand.**
@@ -2797,6 +2907,16 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 309. Originalstatus un
 **5. Weitere offene semantische Fragen**
 
 - `Thema` hat eine abstrakte Lesart (Gegenstand einer Aussage) und eine konkrete (Konstituent/Inhaltsstoff, S. 6). Prüfen, ob ein gemeinsamer Kern die stoffliche und informationelle Beziehung eindeutig erfasst; `A_B:C` als thematische Spezifikation (S. 3) berücksichtigen.
+
+#### Sprache – ergänzende Ideensammlung und Prüfungen
+
+Quelle: `Sammlung/Sprache_Ideensammlung_und_Skalentests.md` (Quellenstand 30.11.2026), Z. 67. Originalstatus und Originalverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**1. Ergänzende lexikalische Ideen**
+
+**1.5 Weitere Ergänzungen und Prüfregister**
+
+- Thema: historisches Beispiel `Ich_Thema:Du` (Silbenwörter Z. 59–63) bedeutet mindestens inhaltlicher Bezug; Sprechen ist nicht notwendig. Material ist inzwischen als Kandidat getrennt erfasst. Buch über Holz ≠ Buch aus Holz.
 
 ### Vermutung (Original: `¬~Wahrheit`) (Altstand 30.11.2026)
 
@@ -2846,6 +2966,17 @@ Gefühl, psychisch; vager Bewertungszustand. **Bestand.**
 
 **XY-Ergänzung (30.11.2026):** XY: Emotion bzw. bewertender psychischer Zustand; gute/schlechte Laune, Glück/Trauer, Ruhe/Stress als Prüfbeispiele, nicht notwendige Partnerpaare. Sensorik für Tasten getrennt. (Vokabeln, Z. 196–202, 336–338)
 
+#### Plansprache – Fakten und Ideen
+
+Quelle: `Sammlung/Projektstand_Fakten_und_Ideen.md` (undatiert), Z. 190–191. Originalstatus und Originalverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**2. Ideen des Autors, noch nicht verworfen**
+
+**2.5 Semantische Zerlegung**
+
+- Furcht als Erwartung eines schlechten Geschehens auf der emotionalen Ebene untersuchen.
+- Gefühl könnte eine neutrale Version von Hoffnung und Furcht sein. Das ist noch zu klären.
+
 ### Gedanke (Altstand 30.11.2026)
 
 Gedanke, abstraktes Bild im Kopf, Avatar, Vorstellung. **Bestand; unbenannte Originalzeile.**
@@ -2877,6 +3008,16 @@ Ursache, Grund, Verursacher eines Zustands. **Bestand; `Regen_¬Folge:Ich`.**
 - C: kein belegtes Beispiel.
 
 **XY-Ergänzung (30.11.2026):** XY: Grund einer Folge, Konverse zur Verursachung. Nicht mit unerwarteter Folge/konzessivem Widerspruch gleichsetzen. (Vokabeln, Z. 145–148; XY-Deutsch, Z. 100–105)
+
+#### Plansprache – Fakten und Ideen
+
+Quelle: `Sammlung/Projektstand_Fakten_und_Ideen.md` (undatiert), Z. 72–74. Originalstatus und Originalverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**1. Fakten**
+
+**1.5 Allgemeine Relation Ursache**
+
+Ursache bleibt ein einziges allgemeines Primitiv. Es werden keine getrennten obligatorischen Primitive für physische Ursache, Motivation, logische Folgerung und Rechtfertigung eingeführt.
 
 ### Entwicklung (Original: `~Folge`) (Altstand 30.11.2026)
 
@@ -2982,6 +3123,16 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 100. Originalstatus un
 
 - Tätigkeit: bestimmtes dynamisches Tun, Zustand als statische Gegenperspektive; `~Tätigkeit` als Mittel, durch das eine Tätigkeit realisiert wird. `Ich_Mittel:Gitarre` bedeutet tatsächliches Benutzen/Spielen, nicht nur Besitz. Handlung/Prozess als alternative Paarung wurde wegen zu großer Überlappung verworfen. Forschungsfrage: Wie lässt sich die Beziehung zwischen Handlung und Mittel mit derselben allgemeinen Regel wie Punkt/Bereich erfassen? Eine Tätigkeit hat eine Realisierung; ein separat benennbares Instrument ist nicht zwingend erforderlich.
 
+#### Plansprache – Fakten und Ideen
+
+Quelle: `Sammlung/Projektstand_Fakten_und_Ideen.md` (undatiert), Z. 189. Originalstatus und Originalverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**2. Ideen des Autors, noch nicht verworfen**
+
+**2.5 Semantische Zerlegung**
+
+- Verzicht als absichtliches Nichtnutzen verstehen.
+
 ### Funktion (Altstand 30.11.2026)
 
 Zweck, vorgesehene oder zugeordnete Rolle eines Gegenstands, Organismus oder Systems; alternative breitere Lesart: Fähigkeit, die Rolle zu erfüllen, Funktionsfähigkeit. Zweck und tatsächliche Verwendung sind verschieden. Autorbeispiele: `Auto_Funktion` – Das Auto ist intakt; `Auto_Funktion:Transport` – Das Auto dient dem Transport; `Mensch_Funktion` – Der Mensch lebt (letzte Lesart zu prüfen, z. B. intaktes Auto ausgeschaltet / lebender schwer kranker Mensch). Funktion allein als Funktionsfähigkeit, spezifiziert als Zweck ist eine plausible Unterspezifikation, noch kein endgültiger Kern. **Kandidat.**
@@ -3001,6 +3152,16 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 575–577. Originalsta
 **9.5 Funktion, Lebendigkeit und Informationsaufnahme**
 
 **Autorbeispiele für Kandidat Funktion:** `Auto_Funktion` = intakt; `Auto_Funktion:Transport` = Zweck Transport; `Mensch_Funktion` = lebt (breite Verwendung als Prüfidee). Gemeinsamer Kandidatenkern: Eignung eines Systems zur Realisierung einer ihm zugeordneten oder für es charakteristischen Leistung. Spezifikation benennt die Leistung. Alternative: Rolle/Zweck als Kern, Funktionsfähigkeit als unspezifizierte skalare Lesart. Gegenbeispiele: Ein kaputtes Auto hat weiterhin den vorgesehenen Zweck Transport; ein ausgeschaltetes intaktes Auto erfüllt aktuell keine Transportfunktion; ein lebender kranker Mensch kann bestimmte Funktionen verloren haben. Daher eignet sich „Mensch_Funktion“ für allgemeine Funktionsfähigkeit, impliziert aber noch nicht eindeutig biologisches Leben. Lebendigkeit als organisierte, fortdauernde bzw. sich selbst erhaltende Aktivität ist eine alternative breite Lesart; Funktion (Disposition), Tätigkeit (aktuelle Realisierung), Lebendigkeit und Erfolg (eingetretenes Gelingen) nicht voreilig gleichsetzen. Im Lexikon sind beide Definitionen als Alternativen bewahrt. Tod = Verlust zuvor vorhandener Lebendigkeit, nicht gleich nie belebt.
+
+#### Sprache – ergänzende Ideensammlung und Prüfungen
+
+Quelle: `Sammlung/Sprache_Ideensammlung_und_Skalentests.md` (Quellenstand 30.11.2026), Z. 33. Originalstatus und Originalverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**1. Ergänzende lexikalische Ideen**
+
+**1.2 Alternative Partnerbeziehungen**
+
+Weitere Nachbarschaften von Funktion: Mittel, Möglichkeit, Erfolg, Existenz, Lebendigkeit und Absicht. Funktion als Zweck/Rolle oder Eignung zur Realisierung einer charakteristischen Leistung prüfen. Zweck, Intaktheit und aktuelle Leistung sind nicht identisch; die Autorbeispiele `Auto_Funktion`, `Auto_Funktion:Transport`, `Mensch_Funktion` bleiben als Prüfideen erhalten. Kein vorschnelles Auflösen der Redundanz.
 
 ### Fähigkeit (Altstand 30.11.2026)
 
@@ -3065,6 +3226,16 @@ Die kausale Glosse „etwas verursacht P“ ist nur dann gleichbedeutend mit Mü
 
 Beispiele: Klavier ohne Unterricht – die Handlung „Tasten drücken“ ist möglich, das Spielen eines bestimmten Stücks in bestimmter Qualität eventuell nicht. Ohne Instrument im erreichbaren Umfeld – Spielen unter diesen Bedingungen unmöglich, Fähigkeit kann dennoch bestehen. Mit Instrument und Fähigkeit, aber ohne Wunsch – möglich, nicht gewünscht. Verpflichtung zum Üben – normativ erforderlich, physisch möglicherweise unterlassbar. „Wenn kein Wasser, dann Tod“ ist eine notwendige Bedingung für dauerhaftes Leben, behauptet aber nicht, dass Wasser allein hinreicht. Aus Nicht-Müssen folgt nicht Nicht-Können; Können und Müssen können zugleich zutreffen. Bei unbestimmtem Wissen ist Vermutung zu verwenden, nicht objektive Unmöglichkeit behaupten.
 
+#### Sprache – ergänzende Ideensammlung und Prüfungen
+
+Quelle: `Sammlung/Sprache_Ideensammlung_und_Skalentests.md` (Quellenstand 30.11.2026), Z. 131. Originalstatus und Originalverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**2. Grammatische und semantische Konstruktionen**
+
+**2.4 Weitere grammatische Prüfideen**
+
+- Modalität: Möglichkeiten unter Berücksichtigung aller relevanten Hindernisse; Können(P) = möglich(P), Nichtkönnen(P) = nicht möglich(P), Müssen(P) = nicht möglich(nicht P), Nichtmüssen(P) = möglich(nicht P). Voraussetzungen und Bezugsrahmen (physisch, rechtlich usw.) ggf. spezifizieren. Keine Umdeutung von Nichtwollen zu Nichtkönnen. Bereits dokumentiert; Querverweis für Negationstests.
+
 ### Intelligenz (Altstand 30.11.2026)
 
 Fähigkeit zur (schnellen) Verarbeitung von Information. **Bestand; unbenannte Originalzeile.**
@@ -3090,6 +3261,16 @@ Fähigkeit zur Speicherung von Information. **Bestand; unbenannte Originalzeile.
 | Bestehender Kern | Konkretum bzw. bisherige Beispiele | Status / Abgrenzung |
 |---|---|---|
 | Gedächtnis / Information | Gedächtnis, Buch, Festplatte als Informationsspeicher | Historische Konstruktionsidee; Speicher unten als konkreter funktionaler Kandidat. |
+
+#### Plansprache – Fakten und Ideen
+
+Quelle: `Sammlung/Projektstand_Fakten_und_Ideen.md` (undatiert), Z. 186–188. Originalstatus und Originalverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**2. Ideen des Autors, noch nicht verworfen**
+
+**2.5 Semantische Zerlegung**
+
+- Erinnerung als eigenständiges Wiedererhalten einer Information verstehen.
 
 ### Unzulänglichkeit (Original: `¬Qualität`) (Altstand 30.11.2026)
 
@@ -3168,6 +3349,18 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 193, 648. Originalstat
 **12.1 Entwicklungsregeln (Autor)**
 
 - Raumachsen für Position/Ausdehnung (Silbenwörter Z. 188–192): bevorzugt durch Zahlen oder feste Komposita untersuchen. Nicht durch zusätzliche morphologische Lautvariationen kodieren, um Freiheitsgrade für die spätere Wortfamilienbildung zu erhalten.
+
+#### Sprache – ergänzende Ideensammlung und Prüfungen
+
+Quelle: `Sammlung/Sprache_Ideensammlung_und_Skalentests.md` (Quellenstand 30.11.2026), Z. 118–122. Originalstatus und Originalverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**2. Grammatische und semantische Konstruktionen**
+
+**2.3 Raumkoordinaten und Ausdehnung**
+
+Historisch `Silbenwörter.rtf` Z. 174–192: Zeitpunkt/Dauer, Ort/Länge, drei diskrete Achsenpositionen und drei kontinuierliche Achsenausdehnungen. Ort und Raumbereich als bestehende allgemeine Kerne verwenden; Koordinate bezeichnet Lage relativ zum Bezugssystem, Ausdehnung den Umfang entlang einer Achse. Beispiel: Unterkante eines Körpers 3 m über dem Ursprung; Körperhöhe 5 m; Oberkante 8 m. Kein Bedarf an sechs neuen Primitiven nachgewiesen.
+
+Autorpräzisierung: Achsen vorzugsweise über Zahlen oder feste Komposita spezifizieren; keine zusätzlichen Lautvariation-Achsen dafür reservieren. Die drei Raumachsen und Referenzsysteme müssen bei Bedarf eindeutig spezifiziert werden. Position und Ausdehnung nicht mit Punktmenge oder mathematischer Diskretheit gleichsetzen. Die Paarung ist dennoch intuitiv nützlich.
 
 ### Zeitpunkt (Original: `¬Ort`) (Altstand 30.11.2026)
 
@@ -3433,6 +3626,102 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 189–191. Originalsta
 
 - S. 11, rechts: mathematische Wortfamilie: Plus/und (auch Komparativ), Minus/ohne (auch Komparativ), Mal, geteilt durch. Im Original ist Minus mit `¬`, Mal mit `~`, geteilt durch mit `¬~` markiert. Daneben Hoch/Potenz, Wurzel, Klammer auf/zu (Zeichen unsicher), Punkt/Komma, Ziffern. Eine vollständig definierte Zahlengrammatik ist noch nicht vorhanden.
 
+#### Sprache – ergänzende Ideensammlung und Prüfungen
+
+Quelle: `Sammlung/Sprache_Ideensammlung_und_Skalentests.md` (Quellenstand 30.11.2026), Z. 35–40, 48. Originalstatus und Originalverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**1. Ergänzende lexikalische Ideen**
+
+**1.3 Mathematische Kerne als Kandidaten**
+
+Historisch `Silbenwörter.rtf` Z. 273–291; allgemeine mathematische Grammatik bereits im Ergänzungsdokument. Hier die fehlenden expliziten Kandidaten, nicht als neue feste Definitionen oder produktive Zeichen.
+
+Plus/Minus als Paar, Multiplikation/Division als Paar, Potenz/Wurzel als Paar prüfen. Die historischen Erweiterungen Plus = und / Komparativ, Minus = ohne nicht automatisch mit arithmetischen Operationen gleichsetzen. „5 minus 2“ unterscheidet sich logisch von „5 und 2“. Minus ist kein allgemeiner Negationsoperator. Klammerung und Dezimal-/Trennzeichen zunächst als mögliche Verknüpfungen der mathematischen bzw. Zahlengrammatik behandeln, nicht als zwingend zusätzliche Primitive. Operatorrangfolge, Gruppierung, Maßeinheiten und Zahlendarstellung später testen. Vorläufige Redundanz erwünscht.
+
+### Plus (mathematischer Kandidat; Quelle 30.11.2026)
+
+#### Sprache – ergänzende Ideensammlung und Prüfungen
+
+Quelle: `Sammlung/Sprache_Ideensammlung_und_Skalentests.md` (Quellenstand 30.11.2026), Z. 41. Originalstatus und Originalverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**1. Ergänzende lexikalische Ideen**
+
+**1.3 Mathematische Kerne als Kandidaten**
+
+| Arbeitsname | Kandidatenkern / Prüfbereich |
+|---|---|
+| Plus | Addition; Zunahme, Hinzufügung und Vergleich als mögliche verwandte Lesarten. |
+
+### Minus (mathematischer Kandidat; Quelle 30.11.2026)
+
+#### Sprache – ergänzende Ideensammlung und Prüfungen
+
+Quelle: `Sammlung/Sprache_Ideensammlung_und_Skalentests.md` (Quellenstand 30.11.2026), Z. 42. Originalstatus und Originalverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**1. Ergänzende lexikalische Ideen**
+
+**1.3 Mathematische Kerne als Kandidaten**
+
+| Arbeitsname | Kandidatenkern / Prüfbereich |
+|---|---|
+| Minus | Subtraktion; Abnahme, Entfernung und Vergleich als mögliche verwandte Lesarten. |
+
+### Multiplikation (mathematischer Kandidat; Quelle 30.11.2026)
+
+#### Sprache – ergänzende Ideensammlung und Prüfungen
+
+Quelle: `Sammlung/Sprache_Ideensammlung_und_Skalentests.md` (Quellenstand 30.11.2026), Z. 43. Originalstatus und Originalverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**1. Ergänzende lexikalische Ideen**
+
+**1.3 Mathematische Kerne als Kandidaten**
+
+| Arbeitsname | Kandidatenkern / Prüfbereich |
+|---|---|
+| Multiplikation | Produktbildung; wiederholte Addition nur für passende diskrete Faktoren, nicht allgemeine Definition. |
+
+### Division (mathematischer Kandidat; Quelle 30.11.2026)
+
+#### Sprache – ergänzende Ideensammlung und Prüfungen
+
+Quelle: `Sammlung/Sprache_Ideensammlung_und_Skalentests.md` (Quellenstand 30.11.2026), Z. 44. Originalstatus und Originalverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**1. Ergänzende lexikalische Ideen**
+
+**1.3 Mathematische Kerne als Kandidaten**
+
+| Arbeitsname | Kandidatenkern / Prüfbereich |
+|---|---|
+| Division | Quotientenbildung; Verhältnis zweier Größen; Division durch null im üblichen Zahlensystem undefiniert. |
+
+### Potenz (mathematischer Kandidat; Quelle 30.11.2026)
+
+#### Sprache – ergänzende Ideensammlung und Prüfungen
+
+Quelle: `Sammlung/Sprache_Ideensammlung_und_Skalentests.md` (Quellenstand 30.11.2026), Z. 45. Originalstatus und Originalverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**1. Ergänzende lexikalische Ideen**
+
+**1.3 Mathematische Kerne als Kandidaten**
+
+| Arbeitsname | Kandidatenkern / Prüfbereich |
+|---|---|
+| Potenz | Potenzierung. |
+
+### Wurzel (mathematischer Kandidat; Quelle 30.11.2026)
+
+#### Sprache – ergänzende Ideensammlung und Prüfungen
+
+Quelle: `Sammlung/Sprache_Ideensammlung_und_Skalentests.md` (Quellenstand 30.11.2026), Z. 46. Originalstatus und Originalverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**1. Ergänzende lexikalische Ideen**
+
+**1.3 Mathematische Kerne als Kandidaten**
+
+| Arbeitsname | Kandidatenkern / Prüfbereich |
+|---|---|
+| Wurzel | Umkehrbeziehung zur Potenzierung in passendem Definitionsbereich; etwa nicht eindeutige Lösungen ohne Bereichs-/Zweigwahl. |
+
 ### Anzahl (Altstand 30.11.2026)
 
 Anzahl, Zahl, zählbare Menge. **Bestand.**
@@ -3607,6 +3896,16 @@ Belebtheit, Lebendigkeit. **Bestand.**
 #### Ergänzungen aus demselben Altstand
 
 - **Lebendigkeit:** Die historische A-Lesart Lebewesen (Silbenwörter Z. 337–345) ist als automatische Ableitung nicht zulässig. Lebendigkeit_Ort:Wald behauptet nicht allein die Existenz eines einzelnen Lebewesens. Etwas_Lebendigkeit &_Ort:Wald als Prüfbeispiel für etwas Lebendiges im Wald. Der semantische Kern bleibt positionsunabhängig; keine willkürlichen, gesondert zu erlernenden A-/B-/C-Lesarten.
+
+#### Sprache – ergänzende Ideensammlung und Prüfungen
+
+Quelle: `Sammlung/Sprache_Ideensammlung_und_Skalentests.md` (Quellenstand 30.11.2026), Z. 68. Originalstatus und Originalverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**1. Ergänzende lexikalische Ideen**
+
+**1.5 Weitere Ergänzungen und Prüfregister**
+
+- Die historisch vorgeschlagenen A-/B-Lesarten von Lebendigkeit und Unbelebtheit (Lebewesen/Gegenstand gegenüber Eigenschaft) als Prüfmaterial erhalten, **nicht** als automatische Trägerlesart übernehmen; Autor hat diese willkürliche Ableitung ausdrücklich abgelehnt. `Etwas_Lebendigkeit &_Ort:Wald` ist die explizite Alternative. Kein neues Wortartensystem.
 
 ### Unbelebtheit (Original: `¬Lebendigkeit`) (Altstand 30.11.2026)
 

@@ -436,3 +436,183 @@ Literatur: [Ishibashi et al. (2020), Reflection-based Word Attribute Transfer](h
 ### 6. Aktuelle Abgrenzung
 
 Der Autor bestätigt: Neue Primitive im explorativen Durchlauf sofort als Kandidaten im Arbeitslexikon nutzbar machen, keine Einzelgenehmigung. Work soll zunächst nur einfache möglichst vielfältige deutsche Beispielsätze übersetzen und neue notwendige Kandidaten mit Definition, Referenzlesarten und Beispielen erfassen. Diese Ideenliste ist getrennt von den später zu erstellenden minimalen Work-Eingabedateien. Keine Bearbeitung der Work-Dateien in diesem Schritt.
+
+## Sprache – ergänzende Ideensammlung und Prüfungen
+
+Quelle: `Sammlung/Sprache_Ideensammlung_und_Skalentests.md` (Quellenstand 30.11.2026), Z. 124–130, 143–153, 165–264. Originalstatus und Originalverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Die Statusangaben gelten für diesen Quellenstand; abweichende bestehende Fassungen bleiben erhalten.
+
+**2. Grammatische und semantische Konstruktionen**
+
+#### 2.4 Weitere grammatische Prüfideen
+
+- `A?B`: nicht als wahr behauptete bzw. im Zutreffen offengelassene Relation. Autorbeispiele stehen bereits in § 12.2; keine zusätzlichen Marker für ob/dass, Polarfrage und Vermutung voraussetzen, bis Beispielsätze zeigen, ob Kontext und Einbettung genügen. `Dies` muss auch auf nicht behauptete Sachverhalte verweisen können. W-Fragen mit Spezifikation prüfen. Kein Wahrheitsgarant durch `_`.
+- Konverse von Relationen über Partner (Folge/Ursache); historischen Umkehroperator als Prüfidee erhalten, kein eigener Operator allein für bloße Umstellung. Unterschied zwischen `Ich_Folge:Regen` und `Regen_Ursache:Ich` nur dann aufgehoben, wenn die kausalen Rollen entsprechend definiert sind.
+- Regelmäßigkeit als Primitiv oder historische habituitive Verknüpfung (`A..B` als ältere Arbeitsnotation); keine Festlegung. Unmarkierte zeitliche Lesart und elliptische Rückbezüge mit Satzmaterial prüfen.
+- Rollenrückbezüge statt reiner Abstandsbezüge: RefA, RefB, RefC, Dies (bestätigte Arbeitsnamen); vorherige abgeschlossene Konstruktion als Bezugseinheit. Abkürzungen erst aus tatsächlich wiederkehrenden grammatischen Konstruktionen entwickeln. Bei komplexen oder verschachtelten Aussagen Bezugsrahmen testen.
+- Einzelprimitiv A ist als Äußerung bestätigt: Anrede, Benennung, Warnruf, Antwort usw.; keine automatische Existenz- oder Wunschbehauptung. Ellipsen nur übernehmen, wenn Referenz und ausgelassener Inhalt eindeutig rekonstruierbar bleiben.
+
+**3. Entwicklungsziele und spätere Untersuchungen**
+
+#### 3.3 Lautzuordnung und Lautsymbolik (Autor: für später aufnehmen)
+
+| Kriterium | Ziel |
+|---|---|
+| Artikulation | Leichte Aussprache für Menschen mit unterschiedlichen Erstsprachen. |
+| Akustik | Zuverlässige Unterscheidbarkeit, auch in zusammenhängender Rede. |
+| Semantische Assoziation | Intuitive Zuordnung von Laut und Bedeutung, soweit nachweisbar. |
+
+Quelle `Zusammenfassung.txt` Z. 27–33: z. B. f mit Luft assoziieren. Hypothesen: Plosive eventuell abrupt/hart/punktuell, kontinuierliche Laute eventuell fließend/fortdauernd. Keine feste Lautbedeutung und keine universelle Assoziation behaupten. Später z. B. vergleichbare Lern- und Verwechslungstests mit verschiedenen Erstsprachen, Kontrollbedingungen ohne Lautsymbolik, Artikulations-/Hörtests. Erst nach Lexikonkatalogisierung; Lautsymbolik soll morphologische Freiheitsgrade nicht vorzeitig einschränken und kann bei sonst gleichwertigen Lösungen als zusätzliches Kriterium dienen.
+
+Historische Phonologieideen werden bereits im Ergänzungsdokument § 12.4 gesammelt: systematische Lautmatrix, verschiedene Verbindungskonsonanten, homorganische Nasalanpassung (sonst historisch m), mögliche Silbenformen und Vokalqualitäten. Vokallänge, Tonhöhe und Stimmhaftigkeit sind für Grammatik vorgesehen und nicht zur Unterscheidung von Primitiven. Keine konkreten Lautformen festlegen; kein zusätzlicher Anti-Präfix/Suffix. Nasal-Komposita (lo, va, lomva) bleiben Arbeitshypothese. Eine Verbindung muss die beabsichtigte semantische Relation tragen; Ortsänderung allein ist nicht Geschwindigkeit pro Zeit.
+
+### 4. Skalare Negation – systematischer Konzepttest
+
+#### 4.1 Ausgangslage und logisches Problem
+
+`Grammatik.md` und `Lexikon.md` enthalten die bestätigten historischen Arbeitsbeispiele `Es_Temperatur` = heiß, `Es/Temperatur` = kalt, `Es_Temperatur:3 Grad` = neutraler Messwert. Gleichzeitig ist `/` die Negation der Relation. Das Beispiel bleibt unverändert erhalten. Kälte als Anti-Temperatur wurde ausdrücklich nicht übernommen. Es ist zu prüfen, ob eine zusätzliche Verknüpfung, ein semantischer Partner oder eine Spezifikation ausreicht. Keiner der Wege wird hier verbindlich beschlossen.
+
+Für einen festgelegten Vergleichsrahmen r lassen sich die Bereiche hoch H, mittel M, niedrig L unterscheiden. Bei vorhandenem definiertem Messwert: nicht H = M ∪ L, nicht L = H ∪ M. Fehlt eine definierte Eigenschaft (z. B. kein sinnvoller Messwert für eine abstrakte Zahl), ist dies zusätzlich vom niedrigen Wert zu unterscheiden. Die genaue Semantik von Nichtexistenz einer Relation bleibt die allgemeine Negationsregel. Die physikalische Temperatur existierender thermodynamischer Systeme ist von ihrer Einstufung als heiß zu unterscheiden.
+
+| Wert auf hypothetischer normierter Skala 0–9 | Hoch (7–9) | Nicht hoch | Niedrig (0–2) |
+|---|---|---|---|
+| 1 | nein | ja | ja |
+| 5 | nein | ja | nein |
+| 8 | ja | nein | nein |
+
+Die Skala ist rein illustrativ; keine Celsiuswerte, Schwellen, feste Ziffernbedeutungen oder universellen Normen. Gegenprobe: Wenn H und L per Definition eine disjunkte vollständige Zweiteilung sind, ist nicht H = L; dann gibt es aber keine dritte neutrale Kategorie. Bei tatsächlichen binären Relationen kann `/` genau die komplementäre Klasse ausdrücken (z. B. Bewegung vorhanden vs. keine Bewegung im gleichen Referenzrahmen).
+
+#### 4.2 Weg A – neue Verknüpfung für den unteren Skalenbereich
+
+Arbeitszeichen `↓` (nur Testnotation, keine Lautform). `A↓B` = A besitzt eine Ausprägung von B im niedrigen Bereich relativ zu einem passenden Vergleichsmaßstab. `A_B` behält bei den betreffenden Primitiven die bisherige hohe Lesart, `A/B` bleibt deren logische Negation. Ein neutraler Wert bleibt explizit spezifizierbar. Der neue Operator wäre nicht für unskalare Relationen (Eigentum, Namen usw.) definiert. Alternative symmetrische Variante: `_` neutral, `↑` hoch und `↓` niedrig; dadurch entfallen aber die bisherigen impliziten Hoch-Lesarten oder müssten als Ausnahme bestehen bleiben.
+
+| Primitiv | Hoch / bestehende skalare Lesart | Negation | Neuer Tieffeldoperator |
+|---|---|---|---|
+| Temperatur | `Es_Temperatur` heiß | `Es/Temperatur` nicht heiß | `Es↓Temperatur` kalt |
+| Gewicht | `Ring_Gewicht` schwer | `Ring/Gewicht` nicht schwer | `Ring↓Gewicht` leicht |
+| Licht | `Raum_Licht` hell (falls so definiert) | `Raum/Licht` nicht hell | `Raum↓Licht` dunkel |
+| Qualität | `Arbeit_Qualität` gut | `Arbeit/Qualität` nicht gut | `Arbeit↓Qualität` schlecht (bei geordneter Güteskala) |
+| Menge | `Es_Menge` viel (Prüflesart) | `Es/Menge` nicht viel | `Es↓Menge` wenig |
+| Geschwindigkeit | `Auto_Geschwindigkeit` schnell (nur falls hohe Lesart neu gewählt wird) | `Auto/Geschwindigkeit` nicht schnell | `Auto↓Geschwindigkeit` langsam |
+
+Beim heutigen Geschwindigkeitsbeispiel ist `_` gerade Bewegung/laufen, `/` stehen; das ist nicht dieselbe Skala wie schnell/langsam. Nicht stillschweigend ändern. Bei Geschwindigkeit = Bewegungsrate > 0 drückt Negation Stillstand im jeweiligen Rahmen aus; bei Geschwindigkeit als bloß vorhandenem Messwert ist selbst 0 ein Wert. Tieffeldoperator nur bei tatsächlich geordneter Dimension. Bei Qualität kann Unzulänglichkeit zusätzlich eine separate inhaltliche Bewertung (z. B. nicht ausreichend) bezeichnen.
+
+Vorteil: wiederverwendbare kurze Markierung vieler geordneter Skalen, ohne für jede ein Gegenprimitiv zu definieren. Nachteile: zusätzliche grammatische Funktion und lautliche Realisierung; Referenzmaßstab und Skalendimension weiterhin nötig; Gefahr von willkürlichen Sonderlesarten. Neutralität und fehlende Eigenschaft dürfen nicht unbemerkt verschwimmen. Kein Bedarf endgültig nachgewiesen.
+
+#### 4.3 Weg B – eigene semantische Partner (keine logische Negation)
+
+| Hoch | Niedrig / Partner als Testarbeitsname | Nicht hoch |
+|---|---|---|
+| `Es_Temperatur` heiß | `Es_Kälte` kalt | `Es/Temperatur` nicht heiß |
+| `Ring_Gewicht` schwer | `Ring_Leichtigkeit` leicht | `Ring/Gewicht` nicht schwer |
+| `Raum_Licht` hell | `Raum_Dunkelheit` dunkel | `Raum/Licht` nicht hell |
+| `Arbeit_Qualität` gut | `Arbeit_Unzulänglichkeit` schlecht/unzulänglich | `Arbeit/Qualität` nicht gut |
+
+Alle neuen Arbeitsnamen sind reine Testbezeichnungen, keine Aufnahme von Kälte als Anti-Temperatur oder Festlegung neuer Partner. Unzulänglichkeit existiert bereits im Lexikon und darf als eigenständige Bewertungsdimension erhalten bleiben. Vorteil: präzise, kurze und ggf. semantisch breitere Partner; Nachteil: viele zusätzliche Kerne, erheblicher Lernbedarf, mögliche Doppelungen. Ein Partner ist nicht automatisch ein logisches Gegenteil. Für physikalische Skalengrößen zunächst generische Lösung bevorzugt prüfen; separate Kerne nur bei nachweisbarem eigenständigem semantischem Nutzen. Der Autor bevorzugt keine obligatorischen Gegenteile.
+
+#### 4.4 Weg C – vorhandene Verknüpfungen mit Spezifikation
+
+Skalare Werte können direkt durch C spezifiziert werden; die gesamte Konstruktion wird als eine Behauptung gelesen. Arbeitsbezeichnungen Niedrig/Mittel/Hoch sind keine bereits beschlossenen Primitive; alternative numerische Codes 0–9 sind nur bei explizit definierter Skala interpretierbar. Relative Vergleichswerte (unterhalb/oberhalb einer Referenz) können später über Zahl, Unterschied, Plus/Minus und Bezugssysteme oder feste Komposition geprüft werden. Keine bestehende lexikalische oder grammatische Regel daraus ableiten.
+
+| Beabsichtigter Sachverhalt | Möglicher Prüfausdruck |
+|---|---|
+| kalt / niedrige Temperatur | `Es_Temperatur:Niedrig` oder `Es_Temperatur:1` (normierte Skala) |
+| mittlere Temperatur | `Es_Temperatur:Mittelwertbereich` oder `Es_Temperatur:5` |
+| heiß | `Es_Temperatur:Hoch` oder `Es_Temperatur:8` |
+| nicht heiß | `Es/Temperatur:Hoch` (explizite Negation der hohen Spezifikation) |
+| nicht kalt | `Es/Temperatur:Niedrig` |
+| leicht | `Ring_Gewicht:Niedrig` |
+| mittelschwer | `Ring_Gewicht:Mittelwertbereich` |
+| dunkel | `Raum_Licht:Niedrig` |
+| kein Licht | `Raum/Licht` nur bei neutraler Existenzlesart; andernfalls explizite Null bzw. fehlende Beleuchtung spezifizieren |
+| langsam | `Auto_Geschwindigkeit:Niedrig` (niedriger, aber nicht nuller Betrag; falls erforderlich positiv spezifizieren) |
+| steht still | `Auto_Geschwindigkeit:0` (im Bezugsrahmen) |
+| schlecht | `Arbeit_Qualität:Niedrig` |
+| mittelmäßig | `Arbeit_Qualität:Mittelwertbereich` |
+| wenig | `Es_Menge:Niedrig` |
+| nicht viel | `Es/Menge:Hoch` |
+| exakt 3 °C | `Es_Temperatur:3 Grad Celsius` |
+| nicht exakt 3 °C | `Es/Temperatur:3 Grad Celsius` |
+
+Bei Temperatur sind Celsius-Null und Skalenminimum nicht identisch; bei Gewicht sind Masse und Gewichtskraft je nach Definition zu unterscheiden. Bei Qualität existiert kein allgemeingültiger objektiver Messwert; Bezug auf Bewertungsmaßstab/Person kann nötig sein. Bei Licht ist niedrig nicht zwingend null; bei Geschwindigkeit niedrige positive Bewegung nicht Stillstand. Mittlere Ausprägung und unbekannter Wert sind ebenfalls verschiedene Sachverhalte. Die Kandidaten Niedrig/Mittelwertbereich/Hoch sind nicht auf bestimmte Zahlen festgelegt; Mittelwertbereich bedeutet hier mittlere Kategorie, nicht zwingend arithmetisches Mittel.
+
+**Nachgestellte Spezifikation:**
+
+1. `Es_Temperatur RefB_Menge:Niedrig` wäre bei neutralem ersten Satz als Aussage über die konkret zugeordnete Temperatur prüfbar, vorausgesetzt Menge/Intensität ist für die fragliche Größe passend. Bei der bestehenden Lesart „Es ist heiß“ behauptet der erste Satz jedoch bereits hoch; eine nachfolgende Behauptung niedrig widerspricht ihm. Um das zu vermeiden, entweder die Grundrelation neutral definieren oder die Spezifikation als Teil derselben noch nicht abgeschlossenen Konstruktion verstehen (z. B. `Es_Temperatur:Niedrig`). Letzteres ist mit `A_B:C` bereits möglich. Bei Temperatur ist eine direkte Gradangabe oder relativer Vergleich eindeutiger als eine allgemeine Intensität.
+2. `Es/Temperatur Es_Temperatur:Niedrig` ist bei Lesart „nicht heiß“ konsistent, aber der erste Satz ist redundant, wenn niedrig bereits nicht hoch impliziert.
+3. `Es/Temperatur Dies_…` spezifiziert den negierten Sachverhalt; ohne zusätzliche positive Angabe folgt daraus nicht, dass ein niedriger Wert besteht. Ein RefB aus einer negierten Relation garantiert keinen existierenden konkreten Wert. Nicht durch bloße Rückreferenz eine zuvor nicht behauptete Existenz einführen.
+4. Möglich wäre `A_B:C` mit einer gemeinsamen skalaren Spezifikation und anschließendem Rückbezug auf den Wert, z. B. `Es_Temperatur:3 Grad Celsius Dies_Zeitpunkt:Gestern`; die Zeitangabe qualifiziert dann die gemessene Temperatur, nicht eine zusätzliche Hochbehauptung.
+
+Vorteil: kein neuer grammatischer Operator und keine eigenen Gegenprimitive pro Skala; präzise Werte, relative Bereiche und Mittelfälle behandelbar. Nachteil: Hoch/Niedrig/Mittel benötigen eine gemeinsame nachvollziehbare Darstellung (z. B. Zahlen, Vergleichsbegriffe oder feste Kombinationen); längere Aussage als unmarkierte Lesart. Falls später ein wiederkehrendes grammatisches Muster für niedrige Ausprägung empirisch im Satzmaterial häufig gebraucht wird, ist Weg A als Abkürzung prüfbar. Die lexikalische Bedeutung einer physikalischen Größe ist nicht allein nach Häufigkeit zu ändern.
+
+#### 4.5 Quervergleich mit nichtskalaren und binären Fällen
+
+| Fall | Sachverhalt | Ergebnis der Negationsprüfung |
+|---|---|---|
+| Eigentum | `Ich/Eigentum:Ring` | Negiert Eigentumsrelation; nicht automatisch Eigentum einer anderen Person. Kein Tieffeldoperator. |
+| Farbe | `Du/Farbe:Grünheit` | Nicht grün, keine bestimmte andere Farbe behauptet. `Du_Farbe RefB/Grünheit` setzt eine Farbe voraus. Farbton ist zyklisch, nicht global hoch/niedrig. |
+| Licht vorhanden | Beleuchtung > 0 vs. = 0 | Wenn die Relation ausdrücklich Vorhandensein bezeichnet, kann die Negation Null/Fehlen ausdrücken. Dunkelheit als geringe Beleuchtung ist breiter. |
+| Ortsbewegung | Betrag der Geschwindigkeit > 0 vs. = 0 | Bei festem Bezugssystem binärer Kontrast; negierte Bewegung = Stillstand, nicht lediglich langsam. |
+| Qualität | gut vs. ausreichend vs. schlecht | Nicht gut umfasst mehr als schlecht; die Bewertungsnorm und die eigenständige Unzulänglichkeitslesart beachten. |
+| Möglichkeit | `Ich/Möglichkeit:Handlung` | Bei einem fest definierten möglichen Sachverhalt und Bezugsrahmen ist nicht möglich = unmöglich. Keine graduelle Wahrscheinlichkeit daraus ableiten. |
+| Geschlecht / Aggregatzustand | Mehrere gleichrangige Kategorien | Negation einer Kategorie bestimmt keine andere. Keine universelle Anti- oder Tieffeldregel. |
+
+#### 4.6 Empfehlung und Status
+
+Zuerst Weg C (Spezifikation) systematisch erproben, da er an vorhandene Grammatik anschließt. Eine allgemeine kompositionale Ausdrucksweise für geringe, mittlere und hohe Ausprägung ist nützlich; nicht jede physikalische Größe braucht ein eigenes Gegensatzwort. Weg A parallel als mögliche spätere grammatische Vereinfachung aufbewahren. Weg B bei eigenständigen semantischen Kernen zulassen, nicht als notwendiges Gegenteil einführen. Bei allen Wegen `/` als logische Negation der jeweiligen behaupteten Relation erhalten. Das historische Beispiel `Es/Temperatur = kalt` bleibt vorläufig als widerspruchsanfällige bestehende Arbeitsglosse markiert; keine stillschweigende Umdefinition. Die Entscheidung, ob unmarkierte skalare Relationen hoch, vorhanden, nicht-null oder neutral bedeuten, ist weiterhin offen und muss für verschiedene Skalen konsistent geprüft werden.
+
+Die Prüfung ist eine konstruierte logische Fallanalyse, kein Hör-, Lern-, Korpus- oder tatsächlicher Plansprachen-Verständlichkeitstest. Alle neuen Zeichen, Arbeitsbegriffe und Übersetzungen sind Vorschläge. Der erste Work-Durchlauf gemäß Grammatik.md bleibt unverändert.
+
+### 5. Nächster Prüfrahmen
+
+Mit vielen Beispielsätzen die noch nicht entschiedenen Alternativen kontrastieren: Rollenwechsel, Einzelprimitive, Adverbialmodifikation, Negationsgeltungsbereich, mittlere/fehlende Ausprägung, numerische und qualitative Spezifikation, relative Bezugssysteme, Fragen, Modalität, zeitliche Einbettung, Funktionsbegriffe und Komposita. Bewertung nach Ausdrucksabdeckung, logischer Konsistenz, systematischer Ableitbarkeit, praktischer Erlernbarkeit und wiederkehrenden grammatischen Mustern. Vorläufige Redundanz zulassen; Streichungen erst nach belegtem fehlendem Nutzen und mit ausdrücklicher Zustimmung. Keine vorzeitige Phonologie oder Achsenkodierung. Die untersuchten historischen Originale und bestehenden Markdown-Dateien bleiben unverändert; diese Datei ergänzt sie als separates Arbeitsregister.
+
+## Plansprache – Fakten und Ideen
+
+Quelle: `Sammlung/Projektstand_Fakten_und_Ideen.md` (undatiert), Z. 152–184, 193–198. Originalstatus und Originalverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Die Statusangaben gelten für diesen Quellenstand; abweichende bestehende Fassungen bleiben erhalten.
+
+### 2. Ideen des Autors, noch nicht verworfen
+
+#### 2.1 Spezifikationsrichtung
+
+- Die Reihenfolge umkehren können: `C:A_B` als Alternative zu `A_B:C`, ohne die Bedeutung zu verändern, um den Satz einfacher aufzubauen.
+- Für `:` möglicherweise zwei Versionen verwenden, eine vorwärtsgerichtete und eine rückwärtsgerichtete. Beispielsweise kann dadurch `Ich_Wunsch:Du_Meinung` in seinen unterschiedlichen möglichen Leserichtungen unterschieden werden. Ob beide Versionen wirklich benötigt werden, soll später getestet werden.
+- An der deutschen Satzstellung untersuchen, ob sich eine `A_B`-Informationseinheit einschieben beziehungsweise als Nebensatz gewichten lässt.
+- Prüfen, ob das Ende einer komplexen Spezifikation eigens definiert werden muss; Vergleich mit „weil“ im Deutschen.
+
+#### 2.2 Weitere Referenzbezüge
+
+- Typgleichheit und Referenzidentität unterscheiden. Möglicherweise genügt es, Referenzausdrücke nur für Referenzidentität zu verwenden und bei Typgleichheit das Wort zu wiederholen. Dann könnte auch `&` Referenzidentität ausdrücken. Gegebenenfalls ein drittes Zeichen prüfen.
+- `&` in B oder C: Der Autor sieht zuletzt keinen Sinn in diesen Verwendungen und verlangt gegebenenfalls einen Gegenbeweis. Das ursprüngliche B-Muster `Ich_Gitarre Du_&` („Ich habe eine Gitarre; du hast eine Gitarre“) steht damit erneut zur Prüfung. Keine abschließende Festlegung für B oder C.
+- `>` als Primitiv für einen Bezug auf das nächste folgende Primitiv untersuchen. Nicht speziell auf die Spezifizierung C beschränken.
+- Ein zweites, vorwärtsgerichtetes `Dies` testen. Der Autor hat folgende Voranstellung ausdrücklich als gelungenes Beispiel bezeichnet: `Folgendes_Zeitpunkt:Morgen Ich_Meinung:Du_Wunsch:Paul_Zielrichtung:Schule`. Damit wird Morgen auf die Meinung bezogen. Beim nachgestellten Bezug auf den Schulweg kann mit `Dies` gearbeitet werden. Die Verwendung von `Folgendes` als B in `Bericht_Folgendes Du_Zielrichtung:Schule` ähnelt nach der Autorenkritik unnötig `Bericht_Thema:`; in C sieht der Autor bisher keine eigene Aussage.
+- Bei Bedarf `Dies` und `Jenes` jeweils nach vorne und hinten verwenden. Mögliche Arbeitsnamen: Nächstes, Übernächstes, Letztes und Vorletztes. Ob ein Rückbezug wie Jenes zwei Aussagen zurückgehen kann und intuitiv verständlich ist, bleibt zu prüfen. Vorwärtsbezüge sind gegenüber Vorletztes-Bezügen bevorzugt, sollen aber nur bei Bedarf verwendet werden.
+- Bei weiteren Rückbezügen auch `Es` nutzen.
+- Einen Bezug über X offenhalten und anschließend vervollständigen: `Ich_Wunsch:X Dies_Zeitpunkt:Morgen X:Du_Zielrichtung:Schule` – Morgen wünsche ich mir, dass du zur Schule gehst. Prüfen, ob diese Konstruktion intuitiv verständlich ist.
+
+#### 2.3 Aussagegeltung und allgemeine Referenten
+
+Für „Niemand kennt die Ursache“ wurden vorgeschlagen:
+
+- `Niemand_Information:Ursache`
+- `Jemand_Information:Ursache &/Existenz`
+
+In der zweiten Konstruktion soll die erste Informationseinheit den Referenten charakterisieren, ohne das Wissen oder die Existenz als Tatsache zu behaupten. Möglicherweise ist Jemand mit Es gleichzusetzen.
+
+#### 2.4 Anschlüsse nach dem Muster natürlicher Konjunktionen
+
+- „weil“: `Dies_Ursache:`
+- „während“: `Dies_Zeitpunkt:`
+- „obwohl“: möglicherweise `Dies_Widerspruch:` als eine Art Gegenstück zu „weil“.
+
+**2. Ideen des Autors, noch nicht verworfen**
+
+#### 2.6 Dimensionen und Partnerbildung
+
+- Das bestehende Lexikon nach verschiedenen Dimensionen ordnen. Die Ordnung muss noch nicht perfekt sein.
+- Prüfen, ob ein sinnvoller Partner eines Primitivs eindeutig definiert werden kann oder ob mehrere logische Partner möglich sind.
+- Die Dimensionen so allgemein fassen, dass sie grundsätzlich auf jedes Primitiv angewandt werden können; ihre Anwendung muss nicht in jeder einzelnen Ausprägung sinnvoll sein.
+- Die Dimensionen zur Bedeutungserweiterung und zur Zusammenfassung bestehender Primitive nutzen, wo dies sinnvoll ist.
