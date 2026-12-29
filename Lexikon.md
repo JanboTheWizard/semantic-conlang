@@ -30,6 +30,10 @@ Prototyp: menschliche Familie; Sippe, Abstammungslinie, Dynastie, Geschlecht. Da
 |---|---|---|
 | Familie / Haushalt | Zusammengehörige soziale Einheiten, je nach Bezug über Abstammung, Bindung oder gemeinsam organisierte Lebensführung. | Kein einzelner räumlicher Gegenstand; nicht einfach Schwarm oder Siedlung. Abstrakte soziale Relationen separat entwickeln. |
 
+#### Quellenstand 09.12.2026 – Lexikon_Konkreta.md
+
+**Familie** braucht eine Lesart, die auch sozial begründete Familienbindung erfasst.
+
 ### Volk / Kollektiv / Verband (N)
 
 **Allgemeiner Kern:** Gesamtheit eigenständiger Elemente, die durch ihre Beziehungen zueinander eine übergeordnete zusammengehörige Einheit bilden.
@@ -388,7 +392,7 @@ Semantische Bausteine, keine freigegebene Kompositumsyntax. Insbesondere juristi
 
 #### Konkreta – gemeinsamer Quellenkontext, Dateistand 07.12.2026
 
-Quelle: `Sammlung/Lexikon_Konkreta_7_12.md`. Die folgenden Überschriften und Hinweise sind Originalkontext; Verweise wie „oben“, „unten“ und „die folgenden“ beziehen sich auf die Originaldatei. Die datierten Fassungen bleiben getrennt; die Ablage entscheidet keine Wurzelfusion.
+Quelle: `Bearbeitet/Lexikon_Konkreta_7_12.md`. Originalverweise beziehen sich auf die Quelldatei.
 
 **Lexikon der Konkreta**
 
@@ -406,22 +410,6 @@ Autor hat die Ergebnisse von Punkt 2 positiv bewertet und ihre Aufnahme nach ern
 
 Die Ergebnisse des Einzelvergleichs sind vom Autor positiv bewertet und werden in den Arbeitsbestand übernommen. Bereits vorhandene abstrakte Wurzeln bleiben Querverweise zum allgemeinen Lexikon; keine zweite Wurzel für denselben Kern. Stimme und Resonanz bleiben die im Vergleich vorgeschlagenen Kandidaten. Keine neue Grammatik.
 
-**Sprachvergleich: Kontrolle europäischer und neuzeitlicher Verzerrungen**
-
-Autoranforderung: Europäische und neuzeitliche Verzerrungen vermeiden. Bisherige Sprachbelege waren gezielt ausgewählt, keine ausgewogene Stichprobe; ihre Verbreitung ist nicht aus einzelnen Belegen ableitbar.
-
-Arbeitsverfahren (methodischer Vorschlag): Zunächst Satzkonstruktion/Bestandsabgleich; bei Bedarf Primitivprüfung mit prototypischer Speziallesart und intuitivem allgemeinem Kern, sonst Kompositum. Sprachbelege künftig genealogisch, geographisch, typologisch und zeitlich streuen. Deutsch/Englisch als Ausgangsglossen, nicht als unabhängige Bestätigung verwandter europäischer Lesarten. Bevorzugt mindestens fünf möglichst unterschiedliche natürliche Sprachen je vertiefter Prüfung, darunter mehrere außereuropäische Familien; historische Belege gezielt ergänzen. Esperanto/Lojban bei Bedarf als Konstruktionsvergleich, nicht als unabhängige natürliche Evidenz. Auswahl je nach Datenlage variieren (z. B. Türkisch, Japanisch/Koreanisch, Swahili, Māori, Quechua, Inuktitut, Navajo). Historisch z. B. Sumerisch, Akkadisch, Altägyptisch, klassisches Chinesisch, Sanskrit; historische Textsorten und moderne Übersetzungsglossen kritisch berücksichtigen. Keine fehlenden Belege als Beweis des Fehlens einer Bedeutung behandeln.
-
-- [CLICS⁴](https://clics.clld.org/): sprachübergreifende Kolexifikationen; Zahl der Familien und Areale stärker gewichten als bloße Zahl der Sprachen; Polysemie und Homophonie anhand Wörterbüchern/Korpus trennen.
-
-- [IDS](https://ids.clld.org/): vergleichbare begrifflich organisierte Wortlisten.
-
-- [WOLD](https://wold.clld.org/): Lehnwortgeschichte und mögliche Abhängigkeit von Belegen.
-
-- Historische Quellen: [DCCLT/ORACC](https://oracc.museum.upenn.edu/dcclt/intro/lexical_intro.html), [Thesaurus Linguae Aegyptiae](https://thesaurus-linguae-aegyptiae.de/).
-
-Ungewöhnliche, regionale, fachsprachliche, historische oder nur vereinzelt belegte Lesarten ausdrücklich markieren. Einzelbelege dienen als Anregung; gemeinsame Entlehnung, Verwandtschaft und Sprachkontakt begrenzen die Unabhängigkeit. Auch Gegenbeispiele und nicht gefundene Belege erfassen. Historische und außereuropäische Lesarten wurden für diesen Nachtrag noch nicht systematisch nacherhoben.
-
 **Autorbestätigung und Mehrfachbedeutungsprüfung – weitere Runde, 05.12.2026**
 
 **Autorbestätigung:** Die Kerne und Zusammenführungsansätze des unmittelbar vorhergehenden Durchgangs sind positiv bewertet und werden als Arbeitsstand übernommen: Erhebung (Hügel, Berg, Höcker, Beule, Buckel, Kuppe), Knopf (Knospe, Knubbel, Pickel), Klumpen (Knolle, Ballen, Gerinnsel), breiter Brei-/Pastenkern, Schleim/Gel, Wachs/Harz, Hülle einschließlich umgebender Stoffmasse sowie Feder als möglicher Energiespeicher/Antrieb. Auch die zuvor aufgeführten konkreten Kandidaten Regen, Ausschwitzung, Schmutz, Ecke und Matte bleiben im Arbeitsinventar; Rückstand und Nabel sind bereits S. Wo mehrere Zusammenführungen konkurrieren, ist noch keine einzelne Wurzelfusion oder Streichung beschlossen. Physikalisch-abstrakte Kerne (Impuls, Energie, Druck, Spannung, Widerstand, Dichte, Schwung, Trägheit, Reibung, Elastizität, Zähigkeit, Kapazität, Ladung) wurden ebenfalls positiv bewertet; Definitionen siehe `Sprache_Lexikon.md`, nicht doppelt als Konkreta führen. Temperatur-/Gewichtsregister bleiben gültig.
@@ -433,12 +421,6 @@ Die folgenden 29 Prüfungen ergänzen vorhandene Definitionen oder ergeben Kandi
 **Priorität:** Ader, Glied/Gliederungsstelle, Stumpf und Lappen sind besonders interessante zusätzliche Prüfkandidaten; Hals/Engpass, Becken/Pfanne, Kern/Mark, Stamm/Abstammung und Grat/Kamm sind besonders produktive Erweiterungen. Keine neuen formalen Verknüpfungen eingeführt. Wörterbuchbelege aus Deutsch, Englisch, Französisch, Spanisch, Türkisch, Japanisch, Koreanisch, Finnisch, Russisch, Māori, Hawaiianisch und der vergleichenden austronesischen Forschung. Kein vollständiger Sprachen- oder Frequenzvergleich; die Kandidaten sind noch nicht durch Übersetzungsreihen validiert.
 
 **Autorentscheidungen und Mehrfachbedeutungsprüfung vom 05.12.2026 (späterer Stand)**
-
-**Verbindliches Entwicklungsverfahren: Referenzsprachen und produktive Mehrfachbedeutungen**
-
-Bei jedem Konkretum die prototypische Alltagsinstanz, Synonyme, benachbarte Begriffe, konventionelle Mehrfachbedeutungen und produktive Zusammensetzungen ermitteln. Zunächst Deutsch und Englisch, anschließend Spanisch und bei Bedarf weitere, auch genealogisch und typologisch entfernte Referenzsprachen (z. B. Französisch, Russisch, Niederländisch, Portugiesisch, Türkisch, Arabisch, Japanisch). Die Suche endet bei einem brauchbaren, intuitiven gemeinsamen Kern, nicht bei einer vorgeschriebenen Sprachanzahl. Wenn keine überzeugende Erweiterung gefunden wird, die Suche als vorläufig ergebnislos kennzeichnen. Etymologisch verwandte Lesarten, etablierte Metaphern, Fachanwendungen und Homonyme unterscheiden; die gemeinsame Wortform allein beweist weder einen gemeinsamen Kern noch die Notwendigkeit einer eigenen Wurzel. Besonders wertvoll sind wiederkehrende strukturelle oder funktionale Beziehungen über unterschiedliche Sachbereiche hinweg, wie französisch bouton (Knospe, Knopf, Pickel). Synonyme und konkrete Anwendungen explizit mitführen.
-
-Die Konkreta später nochmals auf möglichst breite, intuitive Kerne und Redundanzen prüfen. Allgemeine Bedeutung und übliche Speziallesart haben dieselbe Lautform; der Kontext entscheidet. Wenn erforderlich, präzisieren lexikalisierte Komposita den Typ. Keine neue Wurzel ausschließlich für die Bildung eines Kompositums. Ein eigenständiges häufiges Konkretum ist auch dann möglich, wenn kein produktiver zweiter Bedeutungsbereich gefunden wurde (z. B. biologische Lebensform); die Mehrfachbedeutungsprüfung ist ein Entwicklungsverfahren, keine universelle notwendige Zulassungsbedingung. Die folgenden Definitionsvorschläge begrenzen ihre jeweilige Reichweite durch Gegenproben; keine automatische Fusion bestehender Einträge.
 
 **Neu bestätigte Primitive (S)**
 
@@ -469,10 +451,6 @@ Gewicht, Temperatur und Impuls sowie weitere physikalisch-abstrakte Kerne: siehe
 Die Autorformulierung „etc.“ ist nicht einzeln aufgelöst. Die folgenden naheliegenden weiteren Lebensgruppen/-formen sind deshalb als prioritärer Arbeitsbestand, noch ohne ausdrückliche Einzelbestätigung, geführt. Der Status dieser Tabelle und der ausdrücklich bestätigten Einträge hat Vorrang vor älteren Prüfregisterangaben.
 
 Diese Kerne sind intuitive Identifikationshilfen; typische Merkmale sind keine ausnahmslos notwendigen biologischen Kriterien. Die exakten Grenzen und mögliche allgemeinere Strukturlesarten bleiben Gegenstand späterer Untersuchungen.
-
-**Verbindliche Strategie für einen späteren Verallgemeinerungsdurchgang**
-
-Der Autor möchte die Konkreta noch allgemeiner fassen, da lexikalisierte Komposita bei unklarem Kontext die konkrete Spezialbedeutung festlegen können. Allgemeine Bedeutung und konventionelle Speziallesart behalten dieselbe Lautform; der Kontext entscheidet. Zunächst den möglichst breiten, intuitiv zusammenhängenden Kern suchen, dann die häufigste Alltagslesart bestimmen. Wenn für eine konkrete Aussage der Kontext nicht genügt, ein eindeutig festgelegtes Kompositum verwenden. Keine neuen Primitive nur als Motivationsgeber eines Kompositums. Eine Kompositabildung darf eine spezifische Bedeutung konventionell festlegen, auch wenn ihre Teile keine wissenschaftlich vollständige Definition ergeben. Keine pauschale Streichung oder ungeprüfte Überdehnung vorhandener Kerne; den späteren Durchgang anhand konkreter Übersetzungen durchführen.
 
 **Stoffkerne: Blut/Nährmedium und Harz/Klebstoff**
 
@@ -528,7 +506,7 @@ Alltagssprachliche Orientierung: deutsche und englische Komposita/Mehrfachbedeut
 
 **Autorentscheidung:** Der Autor befürwortet die Konkreta-Entwicklung der ersten Runde und die vorgeschlagenen Zusammenführungen. Insbesondere die Familien Schale/Hülle–Haut/Rinde, Herz/Pumpe, Muskel/Aktor, Gehirn/Steuerzentrum, Haar/Faser, Kiefer/Klemmbacke und Skelett/Rahmen bilden die Arbeitsgrundlage für die weitere Erschließung. Die Zustimmung gilt dem Ansatz und den Zusammenführungsrichtungen; die exakte Definition, vollständige Ersetzbarkeit in allen Rollen und endgültige lexikalische Festlegung bleiben Gegenstand weiterer Prüfung. Die Status S, B, N, P bleiben erhalten.
 
-**Entwicklungsziel:** Eine im Alltag und in fachlichen Situationen vollständig verwendbare Sprache. Typen sind so zu definieren, dass die intuitive Referenz erhalten bleibt und sinnvolle struktur- oder funktionsgleiche Instanzen eingeschlossen sind. Ein beschädigter Gegenstand bleibt seinem Typ zugehörig. Zufällige Nutzung einer Instanz, bloße Homonymie und beliebige metaphorische Assoziation rechtfertigen keine Ausweitung. Konkreta dürfen auch stoffliche oder biologische Arten bezeichnen, deren typbestimmende Merkmale nicht allein über Form und Zweck erfasst werden können. Für solche Arten keine künstliche Generalisierung erzwingen. Die folgenden Vorschläge sind N, soweit nicht ausdrücklich P (Prüfregister) oder Erweiterung eines vorhandenen Kerns.
+Die folgenden Vorschläge sind N, soweit nicht ausdrücklich P (Prüfregister) oder Erweiterung eines vorhandenen Kerns.
 
 **Umfang der Runde 2:** 85 neue Arbeitskandidaten (N), 39 Prüfregistereinträge (P, einschließlich häufiger Referenzen und möglicher Spezialisierungen) und 4 ausdrücklich gekennzeichnete Erweiterungen vorhandener Kerne. Die Prüfregistereinträge zählen nicht als unabhängige Primitive.
 
@@ -560,25 +538,39 @@ Biologische Artbegriffe sind für eine funktionierende Sprache unerlässlich, ab
 
 - **Hund und Katze unterscheiden, Gemüse und Obst kaufen:** Die Unterscheidung ist alltagssprachlich häufig und darf nicht durch beliebig breite Gestaltdefinitionen verloren gehen. Natürliche Arten sowie produkt-/zweckgebundene Lebensmittelkategorien brauchen einen eigenen, möglichst wirtschaftlichen Klassifikationsansatz. Die biologische Systematik ist keine Voraussetzung für jede Alltagsäußerung; sie liefert jedoch Gegenproben zu intuitiven Definitionen.
 
-- **Abdeckung statt Wortzahl:** Die neuen Kerne bilden ein Arbeitsinventar. Es ist keine vollständige Sprache und kein Beweis der Eigenständigkeit aller Einträge. Keine Änderungen am bestätigten Sprachsystem; keine neuen abstrakten Work-Primitive übernommen. Die nächsten Qualitätsprüfungen müssen konkrete Übersetzungslücken aufdecken, nicht willkürlich weitere Benennungen vermehren.
+Keine Änderungen am bestätigten Sprachsystem; keine neuen abstrakten Work-Primitive übernommen.
 
 **Sprachliche Grundlage der Runde 2:** Deutscher/englischer Alltagsgebrauch, gezielte Analogien und Abgrenzungen am vorhandenen Lexikon. Wörterbuchstichproben: [bed](https://dictionary.cambridge.org/dictionary/english/bed), [socket](https://dictionary.cambridge.org/dictionary/english/socket), [patch](https://dictionary.cambridge.org/dictionary/english/patch), [mould](https://dictionary.cambridge.org/dictionary/english/mould), [field](https://dictionary.cambridge.org/dictionary/english/field), [cell](https://dictionary.cambridge.org/dictionary/english/cell). Die Wörterbücher stützen exemplarisch die gebräuchlichen Lesarten, nicht die hier vorgeschlagenen gemeinsamen Definitionen. Keine umfassende empirische Nennungsstudie und keine vollständige individuelle A/B/C-Übersetzungsvalidierung durchgeführt. Bei als Erweiterung oder P gekennzeichneten Zeilen keine zusätzliche Kandidatenwurzel zählen; bei ausdrücklich genannten Zusammenführungsrisiken den Kern als Arbeitskandidat erhalten, ohne Dopplung verbindlich festzuschreiben.
 
 **16. Allgemein–Spezial-Beziehungen (Autorpräzisierung 05.12.2026)**
 
-**Bestätigt:** Ein Primitiv kann einen allgemeinen typbestimmenden Kern und eine konventionelle, alltagsrelevante Speziallesart besitzen (Flüssigkeit → Wasser). Speziallesarten gehören zum Primitivlexikon; sie bilden keine vierte Klasse unabhängiger Grundwurzeln. „Spezialinstanz“ meint hier eine spezifische Art bzw. Lesart, keinen einzelnen Gegenstand. Die allgemeine Bedeutung bleibt nutzbar. **Autorpräzisierung:** Allgemeine und spezielle Lesart haben dieselbe Lautform; die Unterscheidung erfolgt ausschließlich aus dem Kontext. Keine lautliche Kennzeichnung oder eigene Ableitungsform vorsehen. Die ursprüngliche Statuskennzeichnung der Kerne bleibt erhalten. Die unten aufgeführten weiteren Beziehungen sind Kandidaten, keine bestätigten Zusammenlegungen.
-
 **Abgleich des gesamten Konkreta-Lexikons (Runden 1 und 2)**
-
-Bevorzugt werden sehr häufige, intuitive Prototypen, für die keine zusätzliche unabhängige Wurzel nötig erscheint. Ein englisches oder deutsches Polysem allein ist kein ausreichender Grund; die Speziallesart muss vom allgemeinen Kern tatsächlich erfasst sein. Wo mehrere gleich plausible Speziallesarten konkurrieren, keine willkürliche automatische Zuordnung erzwingen.
 
 **Prüfresultat:** Die wichtigsten zusätzlichen Allgemein–Spezial-Beziehungen liegen bei Stoffen, Himmelskörpern und den bereits breit definierten Körper-/Funktionsstrukturen. Die Liste enthält bewusst auch Konflikte und Abgrenzungen, um unkontrollierte Mehrdeutigkeit zu vermeiden. Viele Prototypen sind bereits in den Definitionen enthalten; hier geht es um deren mögliche konventionelle Benennung mit derselben Wurzel, keine neuen Primitive. Für übrige Einträge wurde keine zusätzliche eindeutige alltagsdominante Speziallesart festgelegt. Weitere Beispiele wie Eis (Wasser + Festigkeit), Batterie (Speicher + Energie), Schule (Ort + Lernen) und Fisch werden im neuen `Lexikon_Komposita.md` geprüft. Kodierung von Zahlen, Farbe und Chemie ist ein eigener Entwicklungsbereich; alltagssprachliche Spezialnamen können parallel dazu existieren.
 
 #### Konkreta – zusätzlicher Quellenstand aus Lexikon_Konkreta (1).md
 
-Quelle: `Sammlung/Lexikon_Konkreta (1).md`, Arbeitsstand 07.12.2026. Übernommen werden die gegenüber `Bearbeitet/Lexikon_Konkreta_7_12.md` und dem vorhandenen Lexikon fehlenden Texte. Die gemeinsame Statuslegende steht im vorhergehenden Quellenkontext. Die dort wiedergegebenen gemeinsamen Originalüberschriften und Hinweise gelten auch für diesen Quellenstand. Verweise wie „oben“, „unten“, „siehe Punkt 4“ und „siehe Autorentscheidung Ernährung“ beziehen sich auf die Originaldatei bzw. die gleichnamigen übernommenen Abschnitte. Ältere Konkreta-Tabellen bleiben als früherer Quellenstand erhalten; abweichende Definitionen werden nicht vermischt. Die Autorpräzisierung 11.12.2026 zu Keim/Kind bleibt gesondert erhalten.
+Quelle: `Bearbeitet/Lexikon_Konkreta (1).md`, Arbeitsstand 07.12.2026.
 
 **Arbeitsstand 07.12.2026.** Eigenständiges Arbeitslexikon. Ein Eintrag beschreibt einen intuitiv identifizierbaren Gegenstandstyp, Stoff oder eine konkrete Struktur. Die Alltagsinstanz dient als Ausgangspunkt; die Definition erfasst den gemeinsamen typbestimmenden Kern. Beispiele sind deutsche und englische Gebrauchsweisen oder gekennzeichnete analoge Anwendungen, keine zusätzlichen Primitive. Ein Gegenstand behält seinen Typ bei Defekt oder sachfremder Verwendung. Eine bloße zufällige Eigenschaft einer Instanz definiert keinen Typ.
+
+#### Konkreta – Quellenstand 09.12.2026
+
+Quelle: `Sammlung/Lexikon_Konkreta.md`, Arbeitsstand 09.12.2026. Allgemeine Texte dieser Quelle: Regeln.md und Überlegungen.md. Originalverweise beziehen sich auf die Quelldatei.
+
+**Arbeitsstand 09.12.2026.** Eigenständiges Arbeitslexikon. Ein Eintrag beschreibt einen intuitiv identifizierbaren Gegenstandstyp, Stoff oder eine konkrete Struktur. Die Alltagsinstanz dient als Ausgangspunkt; die Definition erfasst den gemeinsamen typbestimmenden Kern. Beispiele sind deutsche und englische Gebrauchsweisen oder gekennzeichnete analoge Anwendungen, keine zusätzlichen Primitive. Ein Gegenstand behält seinen Typ bei Defekt oder sachfremder Verwendung. Eine bloße zufällige Eigenschaft einer Instanz definiert keinen Typ.
+
+**Aktualisierung vom 09.12.2026**
+
+**Autorentscheidungen und Arbeitsstand**
+
+[Ausführlicher Nachtrag mit Prüfproben und Sprachbelegen](https://chatgpt.com/library?file_id=libfile_c1207f8b3c208191b00d400bf7b0d53c&account_id=personal)
+
+**Autorbewertung – Stoffliche Beschaffenheit (Punkt 5, 07.12.2026)**
+
+Der Autor bewertet die vertiefte Untersuchung positiv und gibt sie zur Aufnahme frei.
+
+Die folgenden Sprachbelege stammen aus dem vorangegangenen explorativen Vergleich; sie wurden bei der Übernahme nicht erneut einzeln verifiziert. Übertragene Lesarten sind Arbeitsvorschläge, keine abschließend validierten Fusionen.
 
 ## Modell, Referenz und Zuordnung
 
@@ -681,6 +673,10 @@ Alle neuen Rollenlesarten sind Testmaterial, nicht verbindliche Grammatik. Die g
 | Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
 |---|---|---|
 | Spur | Erkennbare verbleibende Veränderung, die auf eine vorausgegangene Einwirkung, Anwesenheit oder Tätigkeit verweist. | Fußspur, Reifenspur, Kratzspur, Abdruck, verheilte Narbe, historisches Überbleibsel, digitale Spur. Eine Narbe muss keine aktuelle Schädigung sein; Spur als Fahrbahn ist Weg/Schiene. Siehe Punkt 4. |
+
+#### Quellenstand 09.12.2026 – Lexikon_Konkreta.md
+
+**Spur** ist im erweiterten Zeichenkern als hinterlassener Hinweis erfassbar, sofern die Einwirkung bei Bedarf spezifizierbar bleibt.
 
 ### Dokument / Aufzeichnung / Inschrift (E)
 
@@ -1229,6 +1225,10 @@ Länglicher, begrenzter Raum zur Weiterleitung; Kanal, Leitung, Rinne. **Kandida
 |---|---|---|
 | Kanal | Wasserkanal | Prototypische Leitung für Wasser; Rohr, Graben und Gehörgang bleiben mögliche Spezialisierungen. |
 
+#### Quellenstand 09.12.2026 – Lexikon_Konkreta.md
+
+Kanal bezeichnet eine abgegrenzte Durchleitung, die baulich oder funktional realisiert sein kann.
+
 ### Fahrzeug / Träger (Querverweis)
 
 - Fahrzeug/Träger: beweglicher Körper zur Beförderung anderer Einheiten. Auto, Schiff, Transportplattform. Fahrspur über Weg/Führung bzw. Strang/Streifen und Fahrzeugbezug; konkrete Form und Funktion trennen. Strecke als Maß über Raumbereich, als Verlauf über Weg.
@@ -1300,6 +1300,10 @@ Quelle: Vokabeln Z. 88–90, 439–441; Autor 30.11..
 - A: Geschlecht_Eigenschaft – Geschlecht ist spezifizierbare Eigenschaft (Prüfbeispiel).
 - B: Mensch_Geschlecht:männlich – Der Mensch ist männlich (männlich als vorläufiger Spezifikationswert, keine Lautform).
 - C: Mensch_Eigenschaft:Geschlecht – Geschlecht als Eigenschaft (Prüfung: spezifiziert keinen Wert).
+
+#### Quellenstand 09.12.2026 – Lexikon_Konkreta.md
+
+**Geschlecht** ist eine gemeinsame deutsche Glosse für Geschlechtsklassifikation und Abstammung.
 
 ### Gemeinsame Informationen
 
@@ -1520,6 +1524,12 @@ Fester Zustand, Stein, Metall. **Bestand.**
 |---|---|---|
 | Festigkeit | Stein, Metall als historische Prototypen | Bestand; fester Zustand ist keine Stoffart. Stein und Metall in Abschnitt 4 als getrennte Stoff-/Strukturkandidaten prüfen. |
 
+#### Quellenstand 09.12.2026 – Lexikon_Konkreta.md
+
+| Bestehender Kern | Konkretum bzw. bisherige Beispiele | Status / Abgrenzung |
+|---|---|---|
+| Festigkeit | Stein, Metall als historische Prototypen | Bestand. Stein wird als mögliche Speziallesart eines breiteren Kerns geprüft, etwa Härte. Der mineralische Werkstoff erhält ein Kompositum. Metall bleibt als Stoffkandidat separat geführt. |
+
 ### Temperatur (Altstand 30.11.2026)
 
 Temperaturwert; `Es_Temperatur` heiß; `Es/Temperatur` kalt; `Es_Temperatur:3 Grad` Wert. **Bestand; `¬Temperatur` undefiniert.**
@@ -1568,6 +1578,20 @@ Autor: Temperaturintervall. Die Bedeutung der unspezifizierten Konstruktion mit 
 | Abfall | Müll, Reststoff, Ausschuss, Abraum, Abfallstoff, engl. waste. | P: Rückstand als Rest; Nutzlosigkeit/Entsorgung optional. Noch nutzbarer Rückstand ist kein Abfall; unbenutztes weggeworfenes Produkt kann Abfall sein ohne Verarbeitung. |
 | Kot | Exkrement, Mist, Ausscheidung, ältere Lesart Straßenschmutz. | P: Rückstand bzw. ausgeschiedener Stoff; Abgrenzung von Ausschwitzung (Flüssigkeit an Oberfläche). |
 
+#### Punkt 5 – 07.12.2026 (Lexikon_Konkreta.md)
+
+| Kern | Allgemeine und spezielle Lesarten | Belege und Grenzen |
+|---|---|---|
+| Rückstand / Rest (S, Erweiterung) | Anteil eines Ausgangsganzen, der nach Veränderung, Nutzung, Entnahme oder Operation verbleibt. Schlacke, Asche, Bodensatz, Restschuld, unerledigte Aufgaben, unverarbeitete Information, mathematischer Divisionsrest. | Māori toenga (Rest, Überschuss), para (Abfall/Sediment), chinesisch zhā (Verarbeitungsrückstand), klassisch-arabisch zabad (Schaum/Schlacke mit bildlicher Wertlosigkeit). Verbleibender Anteil kann wertvoll sein; keine pauschale Gleichsetzung mit Schmutz. |
+
+#### Quellenstand 09.12.2026 – Lexikon_Konkreta.md
+
+| Primitiv | Knapper allgemeiner Arbeitskern | Synonyme, Speziallesarten und Beispiele |
+|---|---|---|
+| Rückstand / Rest | Anteil eines Ausgangsganzen, der nach einer Veränderung, Nutzung, Entnahme oder Operation verbleibt. Materielle und abstrakte Reste. | Rest, Überbleibsel, Rückstände, Asche, Bodensatz, Rückstände eines chemischen Vorgangs, Produktionsrest, sterbliche Überreste; spanisch residuo (verbleibender Anteil und Produkt der Zersetzung). Ein nutzbarer Rest ist ebenfalls Rückstand; Schmutz/Abfall sind nur kontextuell Reststoffe. Rückstand im Wettbewerb als übertragene Distanzlesart nicht automatisch eingeschlossen. |
+
+Rückstand bezeichnet den nach einer Operation verbleibenden Teil, etwa einen Stoffrest oder einen Divisionsrest.
+
 ### Klumpen / Knolle (Kandidat; Stand 07.12.2026)
 
 | Kern | Definition | Synonyme und Speziallesarten; Abgrenzung |
@@ -1590,6 +1614,16 @@ Autor: Temperaturintervall. Die Bedeutung der unspezifizierten Konstruktion mit 
 |---|---|---|
 | Schmutz / Verunreinigung | Stoff oder Beimengung, die in einem betrachteten Zustand an einer Stelle unerwünscht ist oder die angestrebte Reinheit beeinträchtigt. | Dreck, Unrat, Staub auf einer Oberfläche, Störstoff, Kontamination; engl. dirt auch Erde; Erde ist nur im passenden Kontext Schmutz. Ein ungenutzter sauberer Rückstand ist nicht notwendig Schmutz. Nichtmateriale Störungen zunächst Analogie. |
 
+#### Punkt 5 – 07.12.2026 (Lexikon_Konkreta.md)
+
+| Kern | Allgemeine und spezielle Lesarten | Belege und Grenzen |
+|---|---|---|
+| Schmutz / Verunreinigung (E/P) | Unerwünschter Bestandteil, der die angestrebte Reinheit oder Beschaffenheit eines Systems beeinträchtigt; Dreck, Kontamination, Störstoff, Datenverunreinigung, Makel. | Tamil masi (Ruß, Schmutz, Tinte), klassisches Nahuatl teuhtli (Staub, Schmutz), tlazolli (Abfall, moralische Verfehlung), Pali rajas (Staub, geistige Unreinheit). Wertung relativ zu einem Bezugszustand. Ruß als gewolltes Pigment ist kein Schmutz; Zuordnung zu Pulver, Rückstand, Pigment oder Speziallesart offen. Kein festes Kompositum Ruß beschlossen. |
+
+| Kern | Definition | Synonyme und Speziallesarten; Abgrenzung |
+|---|---|---|
+| Schmutz / Verunreinigung | Unerwünschter Bestandteil, der die angestrebte Reinheit oder Beschaffenheit eines Systems beeinträchtigt; materielle und abstrakte Register. | Dreck, Unrat, Staub auf einer Oberfläche, Störstoff, Kontamination; engl. dirt auch Erde; Erde ist nur im passenden Kontext Schmutz. Ein ungenutzter sauberer Rückstand ist nicht notwendig Schmutz. Nichtmateriale Störungen, Datenverunreinigung und Makel als positiv bewertete Prüfregister; siehe Punkt 5. |
+
 ### Schleim (Kandidat; Stand 07.12.2026)
 
 | Begriff | Synonyme, Referenzlesarten und Ergebnis | Status / weiterer Kern |
@@ -1610,6 +1644,18 @@ Autor: Temperaturintervall. Die Bedeutung der unspezifizierten Konstruktion mit 
 | Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
 |---|---|---|
 | Stein | Natürlicher Stein | Bereits prototypisch; keine pauschale Gleichsetzung mit Festigkeit oder jedem festen Stoff. |
+
+#### Quellenstand 09.12.2026 – Lexikon_Konkreta.md
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Stein (Speziallesart in Prüfung) | Natürlicher Stein als mögliche Alltagslesart eines breiteren Kerns, etwa Härte. | Kiesel und Felsbrocken als Prototypen. Konkretes Steinmaterial wird über ein Kompositum bezeichnet. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Breiterer Kern offen, etwa Härte | Natürlicher Stein | Speziallesart in Prüfung. Konkreter Werkstoff über ein Kompositum. |
+
+- **Stein** wird als Speziallesart eines breiteren Kerns geprüft, etwa Härte. Der konkrete Werkstoff wird über ein Kompositum bezeichnet. Das Materialkompositum braucht eine Spezifikation der mineralischen Beschaffenheit.
 
 ### Metall (Kandidat; Stand 07.12.2026)
 
@@ -1647,6 +1693,18 @@ Autor: Temperaturintervall. Die Bedeutung der unspezifizierten Konstruktion mit 
 |---|---|---|
 | Sand / Korn | Kleine, einzeln abgrenzbare Einheiten eines Stoffes oder einer Ansammlung; kontextuell auch die entsprechende lose Stoffmenge. | Getreidekorn, Sandkorn, Salzkorn, Granulat, Perle. Sand als typische mineralische Mengenlesart. Sehr feine lose Feststoffmenge: Mehl/Pulver/Staub. Entwicklungsrolle gehört zu Keim/Samen. Nicht jede abstrakte Einheit ohne kontextuellen Bezug ist ein Korn. |
 
+#### Punkt 5 – 07.12.2026 (Lexikon_Konkreta.md)
+
+| Kern | Allgemeine und spezielle Lesarten | Belege und Grenzen |
+|---|---|---|
+| Korn / Sand (E) | Kleine, einzeln abgrenzbare Einheit innerhalb einer Menge oder Struktur; Getreidekorn, Sandkorn, Kies, Schotter, Granulat, Perle. Übertragen: Kleinstteil, kleinste Informationsmenge, Körnchen Wahrheit. | Sanskrit śarkarā (Kies, körniger Zucker), chinesisch lì, englisch grain, klassisch-arabisch ḏarra (winziges Teilchen, moderne Atomlesart). Keine beliebige Einheit ohne Bezug auf Kleinteiligkeit; loses Kornmaterial von Pulver unterscheiden. |
+
+#### Quellenstand 09.12.2026 – Lexikon_Konkreta.md
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Sand / Korn | Kleine, einzeln abgrenzbare Einheiten eines Stoffes oder einer Ansammlung; kontextuell auch die entsprechende lose Stoffmenge. | Getreidekorn, Sandkorn, Salzkorn, Granulat, Perle, Kies, Schotter; Kleinstteil und geringe Menge als übertragene Register. Sand als typische mineralische Mengenlesart. Sehr feine lose Feststoffmenge: Mehl/Pulver/Staub. Entwicklungsrolle gehört zu Keim/Samen. Nicht jede abstrakte Einheit ohne kontextuellen Bezug ist ein Korn. |
+
 ### Tropfen (Kandidat; Stand 07.12.2026)
 
 | Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
@@ -1658,6 +1716,18 @@ Autor: Temperaturintervall. Die Bedeutung der unspezifizierten Konstruktion mit 
 | Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
 |---|---|---|
 | Blase | Abgegrenzter, meist rundlicher Raum mit Gas oder Flüssigkeit, umgeben von einer dünnen flexiblen Grenze oder einem anderen Medium. | Luftblase im Wasser, Seifenblase, Hautblase, Harnblase als Gefäß mit elastischer Hülle. Preisblase ist abstrakte Analogie; nicht pauschal. |
+
+#### Punkt 5 – 07.12.2026 (Lexikon_Konkreta.md)
+
+| Kern | Allgemeine und spezielle Lesarten | Belege und Grenzen |
+|---|---|---|
+| Blase / Schaum (E/P) | Abgegrenzter, häufig aufgeblähter Bereich mit dünner Grenze; Luftblase, Hautblase, Seifenblase. Übertragen: abgeschotteter Informations-/Sozialraum, aufgeblähter Wert, vergängliche oder substanzlose Erscheinung. Schaum als Verband von Blasen prüfen. | Japanisch awa, koreanisch geopum, Hawaiianisch huʻa (Blase/Schaum), chinesisch pào (Blase, illusionäre Erscheinung in Wendungen); Māori huka (Schaum, Schnee, Reif) ungewöhnlicher Beleg. Kein notwendiges Gas in allen Registern; Schaum-Fusion noch offen. |
+
+#### Quellenstand 09.12.2026 – Lexikon_Konkreta.md
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Blase | Abgegrenzter, meist rundlicher Raum mit Gas oder Flüssigkeit, umgeben von einer dünnen flexiblen Grenze oder einem anderen Medium. | Luftblase im Wasser, Seifenblase, Hautblase, Harnblase als Gefäß mit elastischer Hülle. Preisblase, Filterblase und abgeschotteter Bereich als positiv bewertete Prüfregister; Schaum-Fusion offen (Punkt 5). |
 
 ### Schaum (Kandidat; Stand 07.12.2026)
 
@@ -1711,6 +1781,18 @@ Autor: Temperaturintervall. Die Bedeutung der unspezifizierten Konstruktion mit 
 |---|---|---|
 | Mehl / Pulver / Staub | Lose Stoffmenge aus sehr feinen Feststoffteilchen, unabhängig von ihrer Entstehungsart. | Getreidemehl als intuitive Speziallesart, Holz-/Knochen-/Gesteinsmehl, Hausstaub, Mineralpulver. Wolke bezeichnet die schwebende Anordnung; Korn die abgrenzbare Einzeleinheit. Vollständige Zerteilung als mögliche übertragene Lesart, keine pauschale Gleichsetzung mit Niederlage. Siehe Autorentscheidung Ernährung. |
 
+#### Punkt 5 – 07.12.2026 (Lexikon_Konkreta.md)
+
+| Kern | Allgemeine und spezielle Lesarten | Belege und Grenzen |
+|---|---|---|
+| Mehl / Pulver / Staub (E) | Lose Menge sehr feiner Feststoffteilchen, Speziallesart Getreidemehl. Übertragen: feine Zerteilung, Auflösung eines größeren Zusammenhangs, Fragmentierung. | Japanisch kona, chinesisch fěn; Swahili vumbi (Staub/Pulver), Akkadisch eperu (Erde/Staub). Pulverisierung bezeichnet primär Zerteilung; abstrakte Niederlage oder Datenfragmentierung nur bei entsprechendem Kontext. |
+
+#### Quellenstand 09.12.2026 – Lexikon_Konkreta.md
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Mehl / Pulver / Staub | Lose Stoffmenge aus sehr feinen Feststoffteilchen, unabhängig von ihrer Entstehungsart. | Getreidemehl als intuitive Speziallesart, Holz-/Knochen-/Gesteinsmehl, Hausstaub, Mineralpulver. Wolke bezeichnet die schwebende Anordnung; Korn die abgrenzbare Einzeleinheit. Feine Zerteilung, Fragmentierung und Auflösung eines größeren Zusammenhangs als mögliche übertragene Lesarten, keine pauschale Gleichsetzung mit Niederlage. Siehe Autorentscheidung Ernährung. |
+
 ### Schlamm / Brei (Kandidat; Stand 07.12.2026)
 
 | Begriff | Synonyme, Referenzlesarten und Ergebnis | Status / weiterer Kern |
@@ -1730,11 +1812,27 @@ Autor: Temperaturintervall. Die Bedeutung der unspezifizierten Konstruktion mit 
 | Teig (P) | Formbare, zusammenhaltende Mischung mit einem stark verformbaren Feststoff-Flüssigkeits-Gefüge. | Brotteig, Keksteig, dough, Modellier- oder Kittmasse als Formanalogie. Nahrung ist für den allgemeinen Konsistenzkern nicht nötig. Nähe zu Knetmasse und Schlamm/Brei: Zusammenführung prüfen. |
 | Creme / Salbe (P) | Streichfähiger Stoffkörper, der eine weiche, zusammenhängende Schicht auf einer Oberfläche bilden kann. | Hautcreme, Salbe, Cremefüllung, Polierpaste. Teig und Schlamm/Brei können strukturell ähnlich sein; Auftragbarkeit als zusätzliche typische Bestimmung. Kandidat mit hohem Zusammenführungspotenzial. |
 
+#### Punkt 5 – 07.12.2026 (Lexikon_Konkreta.md)
+
+| Kern | Allgemeine und spezielle Lesarten | Belege und Grenzen |
+|---|---|---|
+| Brei / Schlamm (E/P) | Weiche, verformbare Masse mit geringer eigener Formstabilität; Gel, Schleim, Paste, Creme, Teig, Matsch. Übertragen: schlecht differenzierte Vermischung, Gedankenbrei, Einheitsbrei. | Sanskrit paṅka (Schlamm, Salbe, moralische Unreinheit), Hawaiianisch lepo (Erde, Schlamm, Schmutz, Abfall), Tamil kuḻampu (Brei/Gemisch, verwandtes Verb für Verwirrung). Formstabilität und innere Differenzierung sind getrennte Dimensionen; Betonblock als Gegenprobe. |
+
+#### Quellenstand 09.12.2026 – Lexikon_Konkreta.md
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Schlamm / Brei | Weiche, verformbare Masse mit geringer eigener Formstabilität; geringe innere Differenzierung als übertragene Erweiterung prüfen. | Erdschlamm, Getreidebrei, Gel, Schleim, Paste, Creme, Teig, Gedankenbrei. Abgrenzung zu Flüssigkeit und Festkörper; siehe Punkt 5. |
+
 ### Eis (Kandidat; Stand 07.12.2026)
 
 | Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
 |---|---|---|
 | Eis | Durch Gefrieren aus flüssigem Wasser entstandener oder als feste Wasserphase vorliegender Stoff. | Eiswürfel, Gletschereis, Wassereis. Andere gefrorene Stoffe nur mit entsprechender Spezifikation; Wasser+Festigkeit als möglicher Ersatz. |
+
+#### Quellenstand 09.12.2026 – Lexikon_Konkreta.md
+
+- **Eis** ist kompositionell aussichtsreich, sobald Wasser phasenunabhängig und der feste Aggregatzustand eindeutig ausdrückbar sind.
 
 ### Glas (Kandidat; Stand 07.12.2026)
 
@@ -1781,6 +1879,18 @@ Autor: Temperaturintervall. Die Bedeutung der unspezifizierten Konstruktion mit 
 | Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
 |---|---|---|
 | Öl/Fett | Speiseöl bzw. Körper-/Speisefett | Konkurrierende Prototypen; zunächst keine eindeutige engere Defaultlesart festlegen. |
+
+#### Punkt 5 – 07.12.2026 (Lexikon_Konkreta.md)
+
+| Kern | Allgemeine und spezielle Lesarten | Belege und Grenzen |
+|---|---|---|
+| Öl / Fett (E/P) | Ölartige Stofffamilie einschließlich Speiseöl, Körperfett, Schmiere, Schmierfett, Mineralöl. Weitere Prüfregister: Reichhaltigkeit, Schmierung, erleichterter Ablauf. | Māori hinu, japanisch abura, Hawaiianisch momona (fett, reichhaltig, fruchtbar, süß); Sanskrit sneha (Öl, Fett, Zuneigung) als ungewöhnliche einzelsprachlich belegte Verbindung. Keine automatische Fusion von Zuneigung, Reichhaltigkeit und Schmierung; Stoffkern bleibt. |
+
+#### Quellenstand 09.12.2026 – Lexikon_Konkreta.md
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Öl / Fett | Stofffamilie überwiegend wasserabweisender, typischerweise lipider oder ölartig kohlenwasserstoffbasierter Substanzen. | Speiseöl, Schmieröl, Körperfett, Maschinenfett, Schmiere, Mineralöl. Flüssigkeit/halbfeste Konsistenz unterscheiden; Schmierung und Reichhaltigkeit als weitere Prüfregister (Punkt 5). Wasserabweisung allein reicht nicht. Chemische Abgrenzung von Fett und Mineralöl offen. |
 
 ### Salz (Kandidat; Stand 07.12.2026)
 
@@ -2651,10 +2761,6 @@ Die Ergebnisse des Einzelvergleichs und der anschließenden Diskussion werden au
 
 #### Gemeinsame Angaben – Konkreta, Stand 07.12.2026
 
-| Referenz | Präzisierung der Alltagsinstanz | Grenze / möglicher Aufbau |
-|---|---|---|
-| Milch | Von Säugetieren gebildete Nährflüssigkeit; zusätzlich alltagssprachliche funktionale Produktanaloga. | Pflanzendrink kann Milch ersetzen; biologischer Stoffkern und Produktanalogie unterscheidbar. |
-
 | Familie | Vorschlag für einen gemeinsamen Kern / verbleibende Trennung |
 |---|---|
 | Individuum – biologischer Typ – Funktionsrolle | Artzugehörigkeit, typbestimmende Gestalt und aktuell ausgeübte Rolle getrennt halten. Ein Hund wird nicht zur Katze durch andersartige Tätigkeit, ein defekter Hammer bleibt Hammer, ein Stein kann als Hammer dienen. |
@@ -2672,6 +2778,22 @@ Körper (Original ohne Definition). **Bestand.**
 | Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
 |---|---|---|
 | Körper | Materiell zusammenhängender, räumlich abgrenzbarer Träger. | Menschlicher Körper; Festkörper, Himmelskörper, Maschinenkörper (body). Organismus nicht vorausgesetzt; vorläufiger Kern. |
+
+### Milch (Eigenständigkeit autorbestätigt; Quellenstand 09.12.2026)
+
+#### Bisher integrierte Fassung – Arbeitsstand 07.12.2026
+
+| Referenz | Präzisierung der Alltagsinstanz | Grenze / möglicher Aufbau |
+|---|---|---|
+| Milch | Von Säugetieren gebildete Nährflüssigkeit; zusätzlich alltagssprachliche funktionale Produktanaloga. | Pflanzendrink kann Milch ersetzen; biologischer Stoffkern und Produktanalogie unterscheidbar. |
+
+#### Quellenstand 09.12.2026 – Lexikon_Konkreta.md
+
+- **Milch und Ei** werden als eigenständige Primitive geführt. Für Milch ist ein flüssiges Medium zur Nährstoffzufuhr der Prüfkern. Die vorhandene breite Lesart Blut/Nährmedium überschneidet sich damit. Zufuhr und interne Verteilung sind als Unterscheidung zu prüfen. Für Ei bleibt der breitere Entwicklungskern gegenüber Keim und Samen offen.
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Milch (Eigenständigkeit autorbestätigt) | Flüssiges Medium, das einem Organismus oder wachsenden System als Nährstoffzufuhr bereitgestellt wird (Prüfkern). | Säugetiermilch als Alltagsspeziallesart. Breite und Abgrenzung zu Blut/Nährmedium offen. |
 
 ### Nahrung (Altstand 30.11.2026)
 
@@ -2694,11 +2816,30 @@ Autorbeispiele für den Bedeutungskern (keine verbindliche Übersetzung vorgegeb
 | Referenz | Präzisierung der Alltagsinstanz | Grenze / möglicher Aufbau |
 |---|---|---|
 | Gemüse | Für die Ernährung verwendete pflanzliche Teile, typischerweise nicht als süßes Obst eingeordnet. | Wurzel, Blatt, Frucht, Samen und Stiel können Gemüse sein; Ernährungskategorie, keine Abstammungsgruppe. |
-| Brot | Durch Garen einer typischen Getreide- oder vergleichbaren Teigmasse hergestelltes Nahrungsmittel. | Nahrung + Teig + Herstellung als Prüfansatz. Ein runder Brotlaib ist nicht allein aufgrund seiner Form Brot. |
 
 | Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
 |---|---|---|
 | Nahrung | Menschliches Essen | Zufuhrstoff, der einen Vorgang erhält → Nahrungsmittel für Menschen; nicht alle Nahrung ist Essen. |
+
+#### Quellenstand 09.12.2026 – Lexikon_Konkreta.md
+
+- **Lebensmittelnamen** erhalten keine obligatorische Bildung mit Nahrung. Eigenständige Primitive, konventionelle Speziallesarten und Komposita werden nach Bedeutung und Gebrauch beurteilt.
+
+### Brot (Prüfregister; Quellenstand 09.12.2026)
+
+#### Bisher integrierte Fassung – Arbeitsstand 07.12.2026
+
+| Referenz | Präzisierung der Alltagsinstanz | Grenze / möglicher Aufbau |
+|---|---|---|
+| Brot | Durch Garen einer typischen Getreide- oder vergleichbaren Teigmasse hergestelltes Nahrungsmittel. | Nahrung + Teig + Herstellung als Prüfansatz. Ein runder Brotlaib ist nicht allein aufgrund seiner Form Brot. |
+
+#### Quellenstand 09.12.2026 – Lexikon_Konkreta.md
+
+**Brot** bleibt eine konkrete Lesart im Prüfregister. Der Sprachvergleich stützt Verbindungen zu Grundversorgung und geformter Masse. Substrat ist als allgemeiner Kern bislang schwach begründet.
+
+| Referenz | Präzisierung der Alltagsinstanz | Grenze / möglicher Aufbau |
+|---|---|---|
+| Brot (Prüfregister) | Durch Garen einer typischen Getreide- oder vergleichbaren Teigmasse hergestelltes Nahrungsmittel. | Grundversorgung und geformte Masse als mögliche Erweiterungen prüfen. Die eigenständige Wurzel bleibt offen. |
 
 ### Ader / Maserung (Kandidat; Stand 07.12.2026)
 
@@ -4143,7 +4284,7 @@ Ansammlung kleinster Schwebepartikel (Original S. 21); Wolke, Staubwolke, Rauchw
 |---|---|---|
 | Blatt | Pflanzenblatt | Flächenhaftes Glied → grünes Pflanzenblatt; Papierblatt ebenfalls sehr häufig. |
 
-### Ei (P; Eigenständigkeit prüfen; Arbeitsstand 07.12.2026)
+### Ei (Eigenständigkeit autorbestätigt; Quellenstand 09.12.2026)
 
 #### Bisher integrierte Konkreta-Fassung – Arbeitsstand 06.12.2026
 
@@ -4160,6 +4301,12 @@ Ansammlung kleinster Schwebepartikel (Original S. 21); Wolke, Staubwolke, Rauchw
 | Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
 |---|---|---|
 | Ei (P; Eigenständigkeit prüfen) | Tierische Fortpflanzungseinheit mit typbestimmender Entwicklungsrolle, häufig mit schützender Hülle und Nährvorrat. | Vogel-, Fisch-, Insektenei, auch unbefruchtet. Ei bleibt unabhängig von Essbarkeit, Form und Schale Ei. Als Speziallesart von Keim/Samen prüfen; Korn erfasst primär Form/Einzeleinheit, nicht Fortpflanzung. |
+
+#### Quellenstand 09.12.2026 – Lexikon_Konkreta.md
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Ei (Eigenständigkeit autorbestätigt) | Tierische Fortpflanzungseinheit mit typbestimmender Entwicklungsrolle, häufig mit schützender Hülle und Nährvorrat. | Vogel-, Fisch-, Insektenei, auch unbefruchtet. Ein breiterer Entwicklungskern und die Abgrenzung zu Keim und Samen bleiben in Prüfung. |
 
 ### Samen (P; Eigenständigkeit prüfen; Arbeitsstand 07.12.2026)
 
@@ -4202,6 +4349,10 @@ Ansammlung kleinster Schwebepartikel (Original S. 21); Wolke, Staubwolke, Rauchw
 | Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
 |---|---|---|
 | Berg | Großräumige örtliche Erhebung über ihre unmittelbare Umgebung mit ansteigenden Seiten. | Berg, Hügel; aufgehäufter Berg Erde. Keine feste Höhe als begriffsnotwendig; Gipfel oberer Endpunkt. |
+
+#### Quellenstand 09.12.2026 – Lexikon_Konkreta.md
+
+**Berg** bleibt eine mögliche Speziallesart von Erhebung.
 
 ### Tal (Kandidat; Stand 07.12.2026)
 
@@ -4795,6 +4946,10 @@ Ansammlung kleinster Schwebepartikel (Original S. 21); Wolke, Staubwolke, Rauchw
 |---|---|---|
 | Karte/Plan | Landkarte | Räumliche Darstellung → geographische Karte. |
 
+### Uhr (Kompositum in Prüfung; Quellenstand 09.12.2026)
+
+- **Uhr** wird vorläufig als Kompositum geprüft. Messinstrument ist der breitere mögliche Kern. Die Bildung soll Zeitposition, Zeitdauer und vorbestimmte Zeitspanne bei Bedarf spezifizieren können.
+
 ### Zeiger (Kandidat; Stand 07.12.2026)
 
 | Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
@@ -4806,4 +4961,3 @@ Ansammlung kleinster Schwebepartikel (Original S. 21); Wolke, Staubwolke, Rauchw
 | Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
 |---|---|---|
 | Skala | Geordnetes System sicht- oder anders wahrnehmbarer Referenzmarken, durch das Werte vergleichbar oder ablesbar werden. | Linealskala, Thermometerskala, Messskala, scale. Abstrakter Zahlenbereich allein ist keine konkrete Skala; Raster bezeichnet die regelmäßige Anordnung. |
-

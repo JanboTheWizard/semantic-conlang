@@ -792,3 +792,20 @@ Quelle: `Sammlung/Lexikon_Konkreta (1).md`. Vergleichsfassung: `Bearbeitet/Lexik
 - Geprüft: Alle 639 unterschiedlichen Quellinhaltszeilen sind als vollständige unveränderte Zeichenfolgen im Lexikon enthalten. Alle ursprünglichen Überschriftentexte der Quelle sind ebenfalls enthalten; gemeinsame Überschriften stehen teilweise im bereits integrierten Quellenkontext.
 - Geprüft gegen den Lexikonstand vor dieser Integration: Keine bisherige nichtleere Inhaltszeile fehlt oder wurde umformuliert. Zehn Eintragsüberschriften wurden organisatorisch aktualisiert; Quellenüberschriften wurden ergänzt.
 - Der Abgleich prüft Unicode-Zeichen, ohne ursprüngliche Leerzeilen und Zeilenenden. Keine erneute fachliche Prüfung der Definitionen oder Verifizierung der verlinkten Quellen. Beide Quelldateien bleiben unverändert.
+
+## Integration Lexikon_Konkreta.md – Dateistand 09.12.2026
+
+Quelle: `Sammlung/Lexikon_Konkreta.md`. Geprüft: Wortlaut der 666 unterschiedlichen Inhaltszeilen und Überschriftentexte; Zuordnung der letzten Ergänzungen und Umverteilungen zu den Zielabschnitten; Datums- und Statusbezüge. Acht aufgeteilte Absätze sind zeichengetreu mit jeweils einem Leerzeichen zwischen den Teilen rekonstruierbar. Der Gesamtabgleich aller Dateien in `Bearbeitet` steht aus.
+
+| Originalzeile | Ablage der Satzteile in Originalreihenfolge |
+|---|---|
+| 14 | Lexikon: Uhr; Brot |
+| 15 | Lexikon: Eis; Berg; Zeichen/Spur; Geschlecht; Familie |
+| 38 | Überlegungen: konkrete/abstrakte Lesarten; Lexikon: Rückstand; Kanal; Überlegungen: konkrete/abstrakte Lesarten |
+| 44 | Lexikon: Quellenstatus Punkt 5; Überlegungen: Verfahrensvorgaben; Lexikon: Quellenstatus Punkt 5 |
+| 183 | Überlegungen: Entwicklungsverfahren; Regeln: Lautform; Überlegungen: Entwicklungsverfahren |
+| 319 | Überlegungen: Verallgemeinerungsdurchgang; Regeln: Lautform; Überlegungen: Verallgemeinerungsdurchgang |
+| 606 | Überlegungen: Entwicklungsziel; Lexikon: Status der Runde 2 |
+| 797 | Überlegungen: Abdeckung; Lexikon: Status der Runde 2; Überlegungen: Abdeckung |
+
+Die sieben Tabellenzeilen aus Punkt 5 (Originalzeilen 48–54) stehen bei den jeweiligen Stoffeinträgen unter 07.12.2026, spätere Bestandsfassungen getrennt unter Quellenstand 09.12.2026. Die biologische Gruppenvorgabe (Zeile 266) steht im Lexikon-Quellenkontext zu Lebensgruppen, die Vorgabe zu Lebensmittelnamen (Zeile 13) bei Nahrung. Originalstatus und Widersprüche bleiben erhalten. Eigene „Offen: …“-Aufträge sind entfernt; Quellenkennzeichnungen sind gekürzt. Keine erneute fachliche Quellenprüfung.
