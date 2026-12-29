@@ -204,6 +204,12 @@ Ausgangsstruktur, aus der sich ein größeres Ganzes entwickelt; Keim, Keimzelle
 |---|---|---|
 | Keim | Pflanzenkeim | Kleine sich entwickelnde Ausgangsstruktur; Kristallkeim etc. weiter. Samen ist nicht automatisch jeder Keim. |
 
+#### Ergänzung aus Lexikon_Konkreta (1).md – Arbeitsstand 07.12.2026
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Keim | Ausgangseinheit, aus der sich eine größere Struktur oder ein Geschehen entwickelt. | Pflanzenkeim, Kristallkeim, Keim einer Idee/eines Konflikts; Samen und Ei als mögliche konventionelle Speziallesarten mit spezifischer biologischer Entwicklungsrolle. Ein beliebiger Auslöser ohne Ausgangsstruktur bzw. erkennbare Entwicklungsbeziehung genügt nicht. |
+
 ### Reife (skalare Wurzel; Autorpräzisierung 11.12.2026)
 
 **Reife (skalare Wurzel; Autorpräzisierung 11.12.2026):** Grad der Ausbildung einer Einheit in ihrer typischen Entwicklung. Der konkrete Bezugsrahmen kann körperlich, funktional oder andersartig sein. Reife allein bezeichnet die Größe. Alter, Qualität, Fähigkeit und Erfolg sind davon zu unterscheiden; weitere Entwicklung ist auch nach Erreichen eines reifen Stadiums möglich. Autorentscheidung: Die unmarkierte Prädikation `Frucht_Reife` bedeutet „Die Frucht ist reif“; `Frucht/Reife` ist die kurze Form für „Die Frucht ist unreif“. `Frucht_Reife RefB/Intensität` ist die ausführliche Form für geringe Reife. `Reife Frucht_RefA` bezeichnet den Reifegrad der Frucht. `Person RefA/Reife` bezeichnet eine junge Person; `Person-Reife` ist das vom Autor vorgeschlagene Kompositum für Kind (Minus bezeichnet hier die lexikalische Spezifikation, keine neue Satzverknüpfung). `Ich_Reife` kann im biologischen Kontext entsprechend „ich bin reif/erwachsen“ ausdrücken. `Person+Reife` für Erwachsener bleibt ein Vorschlag, keine zusätzliche notwendige Wurzel. `Ich_Folge:Reife` bezeichnet das Hervorbringen von Reife, nicht das Erzeugen eines Erwachsenen; `Ich_Folge:Frucht_Reife` als Probe für die Verursachung der Fruchtreife. Kein neues Primitiv Vollform/Erwachsener nötig. Die früheren Glossen „Frucht_Reife = Reifegrad der Frucht“ und „Ich_Reife = neutrale Zuordnung ohne hohe Ausprägung“ sind durch diese Autorpräzisierung überholt. Die Kurzformen für Reife begründen keine pauschale Regel für alle anderen Skalen oder diskreten Gegenstände.
@@ -287,6 +293,16 @@ Resultat, Ergebnis einer Handlung/eines Prozesses, Hervorgebrachtes; kausales He
 | Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
 |---|---|---|
 | Frucht | Essbare Baum-/Pflanzenfrucht | Frucht als biologische Struktur weiter, Obst als alltagssprachliche Spezialklasse. |
+
+#### Ergänzung aus Lexikon_Konkreta (1).md – Arbeitsstand 07.12.2026
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Frucht / Ertrag | Als eigenständiges Resultat erfassbares Erzeugnis einer Entwicklung oder Tätigkeit; auch erlangter Ertrag als Arbeitslesart. | Pflanzenfrucht, Obst, Produkt, Arbeitsertrag, Gewinn, unerwünschter Ertrag. Folge bezeichnet die Kausalrelation, Erfolg die Zielerreichung. Erzeuger- und Empfängerperspektive sowie Erntevorgang noch grammatisch prüfen; siehe Autorentscheidung Ernährung. |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Frucht / Ertrag | Essbare Baum-/Pflanzenfrucht | Erzeugnis bzw. erlangter Ertrag als allgemeiner Arbeitskern; siehe Autorentscheidung Ernährung. |
 
 ### Resonanz / Mitschwingen (Abstrakter Prüfkandidat; Stand 07.12.2026)
 
@@ -558,6 +574,12 @@ Bevorzugt werden sehr häufige, intuitive Prototypen, für die keine zusätzlich
 
 **Prüfresultat:** Die wichtigsten zusätzlichen Allgemein–Spezial-Beziehungen liegen bei Stoffen, Himmelskörpern und den bereits breit definierten Körper-/Funktionsstrukturen. Die Liste enthält bewusst auch Konflikte und Abgrenzungen, um unkontrollierte Mehrdeutigkeit zu vermeiden. Viele Prototypen sind bereits in den Definitionen enthalten; hier geht es um deren mögliche konventionelle Benennung mit derselben Wurzel, keine neuen Primitive. Für übrige Einträge wurde keine zusätzliche eindeutige alltagsdominante Speziallesart festgelegt. Weitere Beispiele wie Eis (Wasser + Festigkeit), Batterie (Speicher + Energie), Schule (Ort + Lernen) und Fisch werden im neuen `Lexikon_Komposita.md` geprüft. Kodierung von Zahlen, Farbe und Chemie ist ein eigener Entwicklungsbereich; alltagssprachliche Spezialnamen können parallel dazu existieren.
 
+#### Konkreta – zusätzlicher Quellenstand aus Lexikon_Konkreta (1).md
+
+Quelle: `Sammlung/Lexikon_Konkreta (1).md`, Arbeitsstand 07.12.2026. Übernommen werden die gegenüber `Bearbeitet/Lexikon_Konkreta_7_12.md` und dem vorhandenen Lexikon fehlenden Texte. Die gemeinsame Statuslegende steht im vorhergehenden Quellenkontext. Die dort wiedergegebenen gemeinsamen Originalüberschriften und Hinweise gelten auch für diesen Quellenstand. Verweise wie „oben“, „unten“, „siehe Punkt 4“ und „siehe Autorentscheidung Ernährung“ beziehen sich auf die Originaldatei bzw. die gleichnamigen übernommenen Abschnitte. Ältere Konkreta-Tabellen bleiben als früherer Quellenstand erhalten; abweichende Definitionen werden nicht vermischt. Die Autorpräzisierung 11.12.2026 zu Keim/Kind bleibt gesondert erhalten.
+
+**Arbeitsstand 07.12.2026.** Eigenständiges Arbeitslexikon. Ein Eintrag beschreibt einen intuitiv identifizierbaren Gegenstandstyp, Stoff oder eine konkrete Struktur. Die Alltagsinstanz dient als Ausgangspunkt; die Definition erfasst den gemeinsamen typbestimmenden Kern. Beispiele sind deutsche und englische Gebrauchsweisen oder gekennzeichnete analoge Anwendungen, keine zusätzlichen Primitive. Ein Gegenstand behält seinen Typ bei Defekt oder sachfremder Verwendung. Eine bloße zufällige Eigenschaft einer Instanz definiert keinen Typ.
+
 ## Modell, Referenz und Zuordnung
 
 #### Gemeinsame Angaben – Konkreta, Stand 07.12.2026
@@ -653,6 +675,12 @@ Alle neuen Rollenlesarten sind Testmaterial, nicht verbindliche Grammatik. Die g
 |---|---|---|
 | Zeichen / Marke | Wahrnehmbare unterscheidbare Form oder Stelle, die konventionsgemäß auf einen Inhalt, Zustand oder Bezug verweist. | Buchstabe, Wegzeichen, Symbol, Markierung, sign. Eine natürliche Spur kann Information liefern ohne Konvention; Spur separat. |
 | Spur | Materielle oder erkennbare Folge früherer Anwesenheit, Bewegung oder Tätigkeit, die Rückschlüsse auf ihren Ursprung erlaubt. | Fußspur, Reifenspur, Kratzspur, trace, digitale Spur. Spur als Fahrbahn ist Weg/Schiene; Abdruck als spezifische Form der Spur. |
+
+#### Ergänzung aus Lexikon_Konkreta (1).md – Arbeitsstand 07.12.2026
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Spur | Erkennbare verbleibende Veränderung, die auf eine vorausgegangene Einwirkung, Anwesenheit oder Tätigkeit verweist. | Fußspur, Reifenspur, Kratzspur, Abdruck, verheilte Narbe, historisches Überbleibsel, digitale Spur. Eine Narbe muss keine aktuelle Schädigung sein; Spur als Fahrbahn ist Weg/Schiene. Siehe Punkt 4. |
 
 ### Dokument / Aufzeichnung / Inschrift (E)
 
@@ -1613,6 +1641,12 @@ Autor: Temperaturintervall. Die Bedeutung der unspezifizierten Konstruktion mit 
 |---|---|---|
 | Sand/Korn | Mineralsand bzw. Sandkorn | Korn als Einzelstruktur vs. Sand als Menge; keine automatische Gleichsetzung beider. |
 
+#### Ergänzung aus Lexikon_Konkreta (1).md – Arbeitsstand 07.12.2026
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Sand / Korn | Kleine, einzeln abgrenzbare Einheiten eines Stoffes oder einer Ansammlung; kontextuell auch die entsprechende lose Stoffmenge. | Getreidekorn, Sandkorn, Salzkorn, Granulat, Perle. Sand als typische mineralische Mengenlesart. Sehr feine lose Feststoffmenge: Mehl/Pulver/Staub. Entwicklungsrolle gehört zu Keim/Samen. Nicht jede abstrakte Einheit ohne kontextuellen Bezug ist ein Korn. |
+
 ### Tropfen (Kandidat; Stand 07.12.2026)
 
 | Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
@@ -1663,11 +1697,19 @@ Autor: Temperaturintervall. Die Bedeutung der unspezifizierten Konstruktion mit 
 |---|---|---|
 | Fleisch | Weiches, vorwiegend zelluläres Gewebe eines lebenden oder ehemals lebenden Körpers, das einen erheblichen Teil seiner Masse bildet. | Tierfleisch, Fruchtfleisch, flesh/pulp. Botanisches Fruchtfleisch und Muskelfleisch spezifizieren; Knochen/Hülle ausgeschlossen. |
 
-### Staub (Kandidat; Stand 07.12.2026)
+### Mehl / Pulver / Staub (Erweiterung E/P; Arbeitsstand 07.12.2026)
+
+#### Bisher integrierte Konkreta-Fassung – Arbeitsstand 06.12.2026
 
 | Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
 |---|---|---|
 | Staub | Menge sehr kleiner trockener Feststoffteilchen, die sich leicht verstreuen oder auf Oberflächen ablagern. | Hausstaub, Mineralstaub, dust. Wolke bezeichnet deren schwebende Anordnung; Staub die Stoffform. |
+
+#### Ergänzung aus Lexikon_Konkreta (1).md – Arbeitsstand 07.12.2026
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Mehl / Pulver / Staub | Lose Stoffmenge aus sehr feinen Feststoffteilchen, unabhängig von ihrer Entstehungsart. | Getreidemehl als intuitive Speziallesart, Holz-/Knochen-/Gesteinsmehl, Hausstaub, Mineralpulver. Wolke bezeichnet die schwebende Anordnung; Korn die abgrenzbare Einzeleinheit. Vollständige Zerteilung als mögliche übertragene Lesart, keine pauschale Gleichsetzung mit Niederlage. Siehe Autorentscheidung Ernährung. |
 
 ### Schlamm / Brei (Kandidat; Stand 07.12.2026)
 
@@ -2572,6 +2614,39 @@ Natürlichkeit, Wildheit, Ungeplantheit. **Bestand.**
 
 - **Zivilisiertheit / Wildheit / Natur:** historisches Paar Zivilisiertheit (Kultur) und Natur (animalisch, tierisch, ungeplant; Z. 352–356). Natur bzw. Natürlichkeit als alternative Erweiterung von Wildheit; kulturell geprägt gegenüber natürlich entstanden als mögliche Partnerbeziehung. Nicht alles Natürliche ist tierisch, nicht alles Ungeplante natürlich. Keine endgültige Aufspaltung.
 
+## Autorbewertung und Arbeitsstand – Medizin und biologische Veränderungen (Punkt 4)
+
+Die Ergebnisse des Einzelvergleichs und der anschließenden Diskussion werden auf Autorauftrag aufgenommen. Funktion wird vorrangig zur Krankheitsbeschreibung geprüft; Parasit soll zunächst über allgemeinere Beziehungen erschlossen werden. Keine neue verbindliche Grammatik. Die folgenden Erweiterungen sind Arbeitskerne, keine abschließend geprüften Fusionen.
+
+| Kern / Status | Arbeitsdefinition und Speziallesarten | Grenzen und Ausdrucksprüfung |
+|---|---|---|
+| Wunde / Schaden (N) | Durch eine schädigende Einwirkung entstandene Beeinträchtigung einer bestehenden Struktur; Wunde, Kratzer, Materialschaden, seelische Verletzung. | Japanisch kizu (傷), Sanskrit vraṇa und Koreanisch sangcheo als bisherige Wörterbuchbelege. Eine angeborene Unzulänglichkeit ist nicht automatisch Schaden; eine Prellung verlangt keine Öffnung. Geschwür als spezielle Gewebeschädigung, bei Bedarf Tiefe und Gewebeverlust angeben. |
+| Spur / Narbe (Erweiterung) | Erkennbare verbleibende Veränderung, die auf eine vorausgegangene Einwirkung oder Anwesenheit verweist; Fußspur, Abdruck, Narbe, historisches Überbleibsel. | Eine verheilte Narbe muss keine Funktionsstörung sein. Klassisch-arabisch ʾaṯar (أثر) als bisheriger Beleg für Spur, Überrest und Wirkung; spezielle Narbenlesart nicht erneut verifiziert. |
+| Funktion / Krankheit (abstrakter Querverweis) | Gesundheit bzw. beeinträchtigte charakteristische Funktionsfähigkeit; `Ich/Funktion` als alltagssprachlicher Prüfbeleg für Krankheit. | Nicht jede Erkrankung hebt sämtliche Funktionen auf, nicht jede Infektion führt zu Beschwerden. Unzulänglichkeit bleibt erhalten; Fusion mit Krankheit vorerst zurückgestellt. Beschwerden, Verletzung, Befall und Ansteckungsfähigkeit getrennt ausdrücken. |
+| Befall / Besiedlung (N/P) | Fremde Einheit setzt sich in oder auf einer bestehenden Struktur fest; Infektion, Schimmelbefall, Ungeziefer, Schadsoftware, Besetzung. | Bloße Anwesenheit genügt nicht; Schaden ist optional. Ersetzbarkeit durch Ort, Inneres, Fortdauer, Entwicklung und Folge prüfen. Infektion und bloße Kolonisation medizinisch unterscheidbar. Frühere Sprachbelege: Māori pā (betreffen/befallen), japanisch utsuru (übergehen/anstecken) und mushibamu (zerfressen/untergraben); unterschiedliche Teilaspekte, keine nachgewiesene allgemeine Kolexifikation. |
+| Gast / Wirt (N, relationale Familie) | Gast: Einheit, die in oder an einem fremden Trägersystem besteht oder tätig ist und dessen Raum, Ressourcen oder Leistungen nutzt. Wirt: Trägerperspektive derselben Beziehung. | Gast, Mieter, biologischer Symbiont, Parasit, technisches Gastprogramm. Zustimmung, Dauer, Gegenleistung, Nutzen und Schaden separat spezifizieren. Ersetzbarkeit durch Ort, Mittel, Nahrung und weitere Kerne prüfen. Keine automatische neue Umkehroperation. Früherer chinesischer Beleg jì (寄) für Unterkunft/Anlehnung und jìshēng (寄生) für parasitäres Leben ist Anregung; genaue Familiengrenze offen. |
+| Parasit (P; Eigenständigkeit zurückgestellt) | Biologischer Spezialtyp: Organismus, der in enger Beziehung zu einem Wirt auf dessen Kosten profitiert. | Kein eigener taxonomischer Rang; biologische Wertung sachlich, menschliche Bezeichnung meist abwertend. Zecke, Mistel, Kuckuck (Brutparasit), wirtschaftlicher Schmarotzer, Ressourcennutzer; parasitäre Kapazität als fachsprachliches anderes Register (unerwünschter Nebeneffekt, kein Nutznießer). Keine pauschale Gleichsetzung mit Abhängigkeit oder Gast. Mögliches lexikalisiertes Kompositum Gast + Schaden, erst nach Prüfung; Vorteil und Nachteil der Beziehung müssen zuordenbar bleiben. |
+| Erreger (P) | Einheit mit Fähigkeit, eine Krankheit auszulösen. | `Virus_Folge:Krankheit` war ein semantisches Prüfbeispiel, keine abschließende Übersetzung; Krankheit hier über Funktion prüfen. Erregereigenschaft setzt keine bereits eingetretene Erkrankung voraus. Keim allein reicht nicht. |
+
+**Beziehungstest:** Mutualismus (+/+), Kommensalismus (+/0), Parasitismus (+/−), Konkurrenz (−/−), Amensalismus (0/−); Zeichen hier nur wissenschaftliche Metanotation. Die Auswirkungen sind biologisch/ökonomisch, nicht zwingend moralisch. `A_Mittel:B`, `A_Nahrung:B`, `A_Folge:B/Funktion` als experimentelle Teilbeschreibungen: Nutzung bzw. Erhaltung von A und Beeinträchtigung von B. Der gemeinsame Bezug auf dieselbe Nutzung, Graduierung der Beeinträchtigung und Rollenbindung sind noch offen. Nahrung allein erfasst etwa Brutparasitismus nicht. Gast/Wirt muss gegen bloße Nutzung, Beute, Diebstahl und allgemeine Abhängigkeit geprüft werden. Keine endgültige Kompositafestlegung.
+
+## Autorentscheidung und vertiefte Prüfung – Ernährung, 07.12.2026
+
+**Autorbewertung 07.12.2026:** Die Ergebnisse der vertieften Untersuchung sind positiv bewertet und zur Aufnahme in den Arbeitsbestand freigegeben. Die erweiterten Kerne unten und in den Bestandszeilen gelten als Arbeitsdefinitionen. Honig/Sirup und Gewürz/Würze bleiben Kandidaten; die genaue Fusion von Korn/Samen/Ei und Frucht/Ernte sowie ihre Rollenbindung bleiben ausdrücklich prüfbar. Die bestätigten biologischen Gruppen behalten Status S. Die Spezialinstanz Bienenhonig ist durch ihre biologische Herstellung bestimmt; die allgemeinere Wurzel umfasst auch andere konzentrierte süße Stoffe. Getreidemehl, Pulver und Staub werden vorläufig unter demselben Kern geführt. Die hier dokumentierten Erweiterungen haben Vorrang vor älteren engeren Definitionen.
+
+**Bestätigt:** Pilz als biologischer Gruppenkern neben Tier, Pflanze, Fisch, Säugetier und Vogel. Hutpilz als intuitive Speziallesart. Die Zugehörigkeit zur Pilzgruppe, nicht die Hutform, ist typbestimmend. Weitere Lebensformen bleiben nach bisherigem Status. Autorfrage zur Typbestimmung: Bienenhonig und Ei sind durch ihre biologische Herkunft bzw. Entwicklungsfunktion bestimmt, nicht allein durch Geschmack oder Konsistenz. Breitere Wurzelregister sind möglich, soweit intuitiv begründet; die folgenden Definitionen sind positiv bewertete Arbeitskerne, keine abschließend geprüften Fusionen.
+
+| Familie | Arbeitskern / Speziallesarten | Beleg und Abgrenzung |
+|---|---|---|
+| Honig / Sirup (N) | Süßer konzentrierter, typischerweise fließfähiger Stoff; Bienenhonig als spezielle Herkunftslesart. | [Tamil tēṉ](https://agarathi.com/word/%E0%AE%A4%E0%AF%87%E0%AE%A9%E0%AF%8D): Honig, Nektar, Süße; [japanisch mitsu](https://kotobank.jp/jeword/%E8%9C%9C): Honig, Sirup, Nektar, Honigtau. [Codex](https://www.fao.org/4/w0076e/w0076e30.htm) bestimmt echten Honig über die Bienenherstellung; Kristallisation ändert den Typ nicht. Zähigkeit nicht notwendig. Bienenherkunft bei Bedarf spezifizieren. Übertragene angenehme Süße eher Geschmack/Gefühl; keine pauschale Gleichsetzung mit Honig. |
+| Korn / Samen / Ei (E/P) | Korn: kleine einzeln abgrenzbare Stoffeinheit; Samen: verbreitbare Entwicklungs-/Ausgangseinheit; Ei: tierische Fortpflanzungseinheit als Spezialtyp, auch unbefruchtet. | [Koreanisch al](https://krdict.korean.go.kr/eng/dicSearch/SearchView?ParaWordNo=74893): Ei, Beere, Korn, Perle, Glühbirne, Muskelknoten (letzte Lesarten nur Einzelsprachenbeleg). [CLICS SEED](https://clics.clld.org/parameters/714): 47 Links zu GRAIN, 35 zu FRUIT, 16 zu EGG; keine unabhängigen Familienzahlen aus diesen Rohlinks ableiten. [Japanisch tane](https://kotobank.jp/word/%E7%A8%AE-76661): Samen, Anlass, Ursache, Stoff/Material. Samen/Keim als Ausgangseinheit für weitere Entwicklung, z. B. Idee, Konflikt, Kristall. Korn als kleinste portionierte Einheit, auch geringe Menge (engl. grain). Funktionale Entwicklungsrolle von Form unterscheiden. |
+| Mehl / Pulver / Staub (E/P) | Lose Stoffmenge aus sehr feinen Feststoffteilchen, Speziallesart Getreidemehl. | [Japanisch kona](https://kotobank.jp/jeword/%E7%B2%89): Mehl, Pulver, Staub. Herkunft durch Mahlen bei Bedarf; Staub kann auch anders entstehen. Übertragene Pulverisierung (völlige Zerteilung/Zerstörung) als Ergebniszustand, keine automatische Erweiterung auf jede abstrakte Niederlage. |
+| Gewürz / Würze (N/P) | Gezielte Zugabe zur charakteristischen qualitativen Anreicherung eines Ganzen; Gewürz als Speziallesart. | [Koreanisch yangnyeom](https://krdict.korean.go.kr/eng/dicSearch/SearchView?ParaWordNo=73135): Würzmittel, reizsteigernde Zugabe; dt. einer Erzählung Würze geben. Kein beliebiger Zusatz (z. B. Baustahl im Beton); Zweck qualitative Bereicherung. Ersetzbarkeit durch Geschmack/Mittel/Folge prüfen, sonst Kandidat. |
+| Geschmack (abstrakter Querverweis, E/P) | Geschmacksempfindung bzw. charakteristische subjektiv wahrnehmbare Qualität; Genuss und Geschmacksvorliebe als zu prüfende Register. | [Japanisch ajiwau](https://kotobank.jp/word/%E5%91%B3%E3%82%8F%E3%81%86-424750): schmecken, Bedeutung/Sinn vertieft erfahren; historischer literarischer Beleg. [Māori reka](https://maoridictionary.co.nz/word/6690): süß/schmackhaft, angenehm. Geschmack einer Sache und Vorliebe einer Person nicht automatisch gleichsetzen. |
+| Frucht / Ertrag / Ernte (E/P) | Aus einer Entwicklung/Tätigkeit hervorgegangenes, als Ergebnis erfassbares Gut bzw. Resultat. Frucht als Erzeugnis, Ernte als erlangter Ertrag; Rollen ausdrücklich spezifizieren, wenn nötig. | [Māori hua](https://maoridictionary.co.nz/search?keywords=hua): Frucht, Ei, Nachwuchs, Ergebnis, Gewinn, auch negative Resultate im Beleg 1907; [Sanskrit phala](https://sanskritdictionary.com/?q=phala): Frucht, Ertrag, Folge, Belohnung/Bestrafung, Zins. [Chinesisch shōuhuò](https://dict.revised.moe.edu.tw/dictView.jsp?ID=129940&la=1&powerMode=0): Ernte, erlangtes Ergebnis, Erkenntnis, Leistung (historische Han-/Tang-Belege). [Klassisch-arabisch ḥaṣada](https://www.arabic-english-dictionary.com/content/06_h/109_hsd): ernten, Folgen des eigenen Handelns erfahren (Sprichwort). [Biblisch-hebräisch qāṣar](https://seethebible.org/bible/deuteronomy/24/19): ernten, bildlich Folgen von gutem/schlechtem Handeln. Letztere sind bildliche Textbelege, keine Häufigkeitsmessung. Ergebnis weder zwingend positiv noch selbst erzeugt; auch fremde Frucht kann geerntet werden. Folge bezeichnet die Kausalrelation, Erfolg Zielerreichung, Eigentum Besitzverhältnis. Erntevorgang (Einsammeln) und Ergebnis unterscheiden; erst Ausdrucksmöglichkeiten prüfen, keine zweite Wurzel beschlossen. |
+
+**Prüfbeispiele (experimentell):** `Arbeit_Frucht:Geld` (Arbeit bringt Geld als Ertrag hervor); `Ich_Ernte:Geld` (ich erlange Geld als Ertrag; nur bei akzeptierter Rollenlesart, keine festgesetzte Grammatik). Vergleich: `Ich_Folge:Geld` drückt Verursachung aus; `Ich_Eigentum:Geld` Eigentum. Kein allgemeines Erhaltens- oder Aufnahmeprimitiv aus diesen Beispielen ableiten. Ernte als eigenständige Wurzel nur dann, wenn die Empfängerperspektive mit vorhandenen Mitteln nicht sinnvoll spezifiziert werden kann.
+
 ## Körper und Versorgung
 
 #### Gemeinsame Angaben – Konkreta, Stand 07.12.2026
@@ -2719,7 +2794,13 @@ Autorbeispiele für den Bedeutungskern (keine verbindliche Übersetzung vorgegeb
 |---|---|---|
 | Spinnentier | Tier der intuitiven Spinnentiergruppe, typischerweise vier Beinpaare. | Spinnen, Skorpione, Milben, Zecken; nicht alle Tiere mit acht Beinen gehören dazu. |
 
-### Tier (Kandidat; Stand 07.12.2026)
+### Gemeinsame Angaben – Lebensgruppen, Autorpräzisierung 07.12.2026 aus Lexikon_Konkreta (1).md
+
+Die frühere Autorformulierung „etc.“ ist nicht einzeln aufgelöst. Am 07.12.2026 bestätigt der Autor Pilz als biologischen Gruppenkern und nennt Tier, Pflanze, Fisch, Säugetier und Vogel ausdrücklich als gleichartige Grundkategorien. Diese sechs werden als S geführt; weitere ungenannte Gruppen bleiben Kandidaten. Der Status dieser Tabelle und der ausdrücklich bestätigten Einträge hat Vorrang vor älteren Prüfregisterangaben.
+
+### Tier (S; Autorpräzisierung 07.12.2026)
+
+#### Bisher integrierte Konkreta-Fassung – Arbeitsstand 06.12.2026
 
 | Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
 |---|---|---|
@@ -2738,7 +2819,19 @@ Autorbeispiele für den Bedeutungskern (keine verbindliche Übersetzung vorgegeb
 |---|---|---|
 | Tier | Fisch? Hund? | **Offen.** Keine pauschale Zuordnung eines einzigen Tiers als Speziallesart von Tier. Fisch, Vogel, Säugetier sind mögliche intuitive Lebensformkerne; siehe Komposita-Lexikon. |
 
-### Pflanze (Kandidat; Stand 07.12.2026)
+#### Ergänzung aus Lexikon_Konkreta (1).md – Arbeitsstand 07.12.2026
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Tier | Tierischer Organismus; prototypisch eigenständige Nahrungsaufnahme und koordinierte Reaktion. | S – Autorpräzisierung 07.12.2026 |
+
+| Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
+|---|---|---|
+| Tier | Fisch? Hund? | **Speziallesart offen.** Keine pauschale Zuordnung eines einzigen Tiers. Fisch, Vogel und Säugetier sind ausdrücklich bestätigte eigenständige Lebensformkerne. |
+
+### Pflanze (S; Autorpräzisierung 07.12.2026)
+
+#### Bisher integrierte Konkreta-Fassung – Arbeitsstand 06.12.2026
 
 | Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
 |---|---|---|
@@ -2748,7 +2841,15 @@ Autorbeispiele für den Bedeutungskern (keine verbindliche Übersetzung vorgegeb
 |---|---|---|
 | Pflanze | Lebender Organismus mit typischerweise ortsgebundenem Wachstum und Stoffbildung über Umweltaufnahme, oft mit Photosynthese. | Baum, Gras, Blume. Nichtphotosynthetische Pflanzen bleiben Pflanzen; Pilz/Bakterien nicht durch Ortsbindung allein ausgeschlossen. Taxonomisch präzise Definition noch offen. |
 
-### Pilz (Kandidat; Stand 07.12.2026)
+#### Ergänzung aus Lexikon_Konkreta (1).md – Arbeitsstand 07.12.2026
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Pflanze | Typischerweise ortsgebundener, wachsender Organismus mit Stoffbildung aus Umweltaufnahme. | S – Autorpräzisierung 07.12.2026 |
+
+### Pilz (S; Autorpräzisierung 07.12.2026)
+
+#### Bisher integrierte Konkreta-Fassung – Arbeitsstand 06.12.2026
 
 | Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
 |---|---|---|
@@ -2758,13 +2859,33 @@ Autorbeispiele für den Bedeutungskern (keine verbindliche Übersetzung vorgegeb
 |---|---|---|
 | Pilz | Organismus mit ausgedehntem Fadengeflecht oder einzelliger verwandter Lebensform, der Stoffe durch Aufnahme aus seiner Umgebung gewinnt. | Speisepilz, Schimmelpilz, Hefe; Pilzform eines Bauteils ist Kopf+Stiel. Biologische Gruppengrenze nicht vollständig durch diese intuitive Beschreibung erfasst (auch andere Organismen nehmen Stoffe auf); Artbegriff vor endgültiger Festlegung prüfen. |
 
-### Säugetier (Kandidat; Stand 07.12.2026)
+#### Ergänzung aus Lexikon_Konkreta (1).md – Arbeitsstand 07.12.2026
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Pilz | Organismus der Pilzgruppe, meist fädig oder einzellig, mit Stoffaufnahme aus der Umgebung. | S – Autorpräzisierung 07.12.2026 |
+
+| Referenzbegriff | Arbeitskern / Prüfansatz | Anwendungen / Grenze |
+|---|---|---|
+| Pilz (S; siehe Lebensgruppen oben) | Organismus der biologischen Gruppe Fungi. | Hutpilz als intuitive Speziallesart; Schimmel, Hefe und Myzelorganismus gehören zur allgemeinen Gruppe. Bloße Pilzform eines Bauteils genügt nicht. |
+
+### Säugetier (S; Autorpräzisierung 07.12.2026)
+
+#### Bisher integrierte Konkreta-Fassung – Arbeitsstand 06.12.2026
 
 | Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
 |---|---|---|
 | Säugetier | Tier der säugenden, typischerweise behaarten Lebensform. | Prioritärer Kandidat |
 
-### Vogel (Kandidat; Stand 07.12.2026)
+#### Ergänzung aus Lexikon_Konkreta (1).md – Arbeitsstand 07.12.2026
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Säugetier | Tier der säugenden, typischerweise behaarten Lebensform. | S – Autorpräzisierung 07.12.2026 |
+
+### Vogel (S; Autorpräzisierung 07.12.2026)
+
+#### Bisher integrierte Konkreta-Fassung – Arbeitsstand 06.12.2026
 
 | Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
 |---|---|---|
@@ -2774,7 +2895,15 @@ Autorbeispiele für den Bedeutungskern (keine verbindliche Übersetzung vorgegeb
 |---|---|---|
 | Vogel | Lebewesen der Vogelgruppe; typischerweise Federn, Flügel, Schnabel, Eier. | Flugfähigkeit ist keine notwendige Bedingung; Pinguin und Strauß bleiben Vögel. Feder/Hülle als Strukturregister gesondert. |
 
-### Fisch (Kandidat; Stand 07.12.2026)
+#### Ergänzung aus Lexikon_Konkreta (1).md – Arbeitsstand 07.12.2026
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Vogel | Gefiedertes Tier mit Schnabel und Flügeln. | S – Autorpräzisierung 07.12.2026 |
+
+### Fisch (S; Autorpräzisierung 07.12.2026)
+
+#### Bisher integrierte Konkreta-Fassung – Arbeitsstand 06.12.2026
 
 | Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
 |---|---|---|
@@ -2783,6 +2912,12 @@ Autorbeispiele für den Bedeutungskern (keine verbindliche Übersetzung vorgegeb
 | Referenz | Präzisierung der Alltagsinstanz | Grenze / möglicher Aufbau |
 |---|---|---|
 | Fisch | Alltagsgruppe aquatischer Wirbeltiere mit typischen Kiemen und Flossen. | Wale und Delfine sind keine Fische; kein einzelnes Form- oder Lebensraummerkmal genügt. Biologische Fischgruppen sind nicht eine einzige enge Abstammungsklade. |
+
+#### Ergänzung aus Lexikon_Konkreta (1).md – Arbeitsstand 07.12.2026
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Fisch | Alltagsgruppe aquatischer Wirbeltiere mit typischen Flossen und Kiemen. | S – Autorpräzisierung 07.12.2026 |
 
 ### Lebewesen (Kandidat; Stand 07.12.2026)
 
@@ -2900,11 +3035,19 @@ Autorbeispiele für den Bedeutungskern (keine verbindliche Übersetzung vorgegeb
 |---|---|---|
 | Weichtier | Tier der Weichtiergruppe mit typischerweise weichem Hauptkörper. | Kandidat |
 
-### Parasit (Kandidat; Stand 07.12.2026)
+### Parasit (P; Eigenständigkeit zurückgestellt; Arbeitsstand 07.12.2026)
+
+#### Bisher integrierte Konkreta-Fassung – Arbeitsstand 06.12.2026
 
 | Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
 |---|---|---|
 | Parasit | Organismus, der auf Kosten eines Wirts lebt. | Kandidat; relationale Zerlegung prüfen |
+
+#### Ergänzung aus Lexikon_Konkreta (1).md – Arbeitsstand 07.12.2026
+
+| Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
+|---|---|---|
+| Parasit | Lebensweise eines Organismus, der in enger Wirtsbeziehung auf dessen Kosten profitiert; keine taxonomische Gruppe. | Prüfregister P: Eigenständigkeit zurückgestellt; Gast/Wirt + Nutzen/Schaden bzw. Kompositum prüfen. Siehe Punkt 4. |
 
 ### Kraut (Kandidat; Stand 07.12.2026)
 
@@ -4000,7 +4143,9 @@ Ansammlung kleinster Schwebepartikel (Original S. 21); Wolke, Staubwolke, Rauchw
 |---|---|---|
 | Blatt | Pflanzenblatt | Flächenhaftes Glied → grünes Pflanzenblatt; Papierblatt ebenfalls sehr häufig. |
 
-### Ei (Kandidat; Stand 07.12.2026)
+### Ei (P; Eigenständigkeit prüfen; Arbeitsstand 07.12.2026)
+
+#### Bisher integrierte Konkreta-Fassung – Arbeitsstand 06.12.2026
 
 | Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
 |---|---|---|
@@ -4010,11 +4155,25 @@ Ansammlung kleinster Schwebepartikel (Original S. 21); Wolke, Staubwolke, Rauchw
 |---|---|---|
 | Ei | Hühnerei | Ei einer häufigen Haustierart; nicht alle Eier sind Hühnereier. Als Default stark kulturabhängig. |
 
-### Samen (Kandidat; Stand 07.12.2026)
+#### Ergänzung aus Lexikon_Konkreta (1).md – Arbeitsstand 07.12.2026
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Ei (P; Eigenständigkeit prüfen) | Tierische Fortpflanzungseinheit mit typbestimmender Entwicklungsrolle, häufig mit schützender Hülle und Nährvorrat. | Vogel-, Fisch-, Insektenei, auch unbefruchtet. Ei bleibt unabhängig von Essbarkeit, Form und Schale Ei. Als Speziallesart von Keim/Samen prüfen; Korn erfasst primär Form/Einzeleinheit, nicht Fortpflanzung. |
+
+### Samen (P; Eigenständigkeit prüfen; Arbeitsstand 07.12.2026)
+
+#### Bisher integrierte Konkreta-Fassung – Arbeitsstand 06.12.2026
 
 | Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
 |---|---|---|
 | Samen | Abtrennbare Fortpflanzungseinheit mit Keim, die zur Entwicklung eines neuen Organismus bestimmt ist. | Pflanzensamen; Saatgut, Spore als funktional verwandter Typ. Keim bezeichnet die Ausgangsstruktur, Samen ihre verbreitbare Einheit. Kandidat möglicherweise Keim + Hülle. |
+
+#### Ergänzung aus Lexikon_Konkreta (1).md – Arbeitsstand 07.12.2026
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Samen (P; Eigenständigkeit prüfen) | Verbreitbare Ausgangs- bzw. Fortpflanzungseinheit. | Pflanzensamen, Saatgut; Spore und Ei als funktional verwandte Typen. Allgemeines Ausgangsmaterial oder Keim einer Idee nach Referenzsprachbelegen. Zusammenführung mit Keim prüfen; ein Korn muss keine Entwicklungsfunktion haben. |
 
 ### Strauch / Büschel (Kandidat; Stand 07.12.2026)
 

@@ -781,3 +781,14 @@ Bei Integration vor den älteren Autorbewertungen einfügen.
 ## Integration Konkreta – Dateistand 07.12.2026
 
 Quelle: `Sammlung/Lexikon_Konkreta_7_12.md` (Dateistand 07.12.2026; Arbeitsstände im Text 05./06.12.2026). Alle Originaltexte stehen im Lexikon; gemeinsame Quellenhinweise unter „Gemeinsamer Quellen- und Prüfstatus“. Die Gruppierung entscheidet keine Wurzelfusion.
+## Integration Lexikon_Konkreta (1).md – Arbeitsstand 07.12.2026
+
+Quelle: `Sammlung/Lexikon_Konkreta (1).md`. Vergleichsfassung: `Bearbeitet/Lexikon_Konkreta_7_12.md` (im Text Arbeitsstand 06.12.2026); die früher angegebene Datei `Sammlung/Lexikon_Konkreta_7_12.md` ist am bisherigen Ablageort nicht vorhanden.
+
+- Der Dateivergleich ergibt 41 neue oder abweichende nichtleere Zeilen: 39 Inhaltszeilen und zwei Überschriften. Alle gemeinsamen Inhaltszeilen waren bereits wortgetreu im Lexikon vorhanden.
+- Die Quelle enthält 671 nichtleere Inhaltszeilen, davon 639 unterschiedliche (einschließlich Tabellenköpfen und Trennzeilen; ohne Markdown-Überschriften). 600 unterschiedliche Zeilen waren bereits enthalten; die 39 fehlenden wurden jeweils genau einmal wortgetreu ergänzt.
+- Medizin und Ernährung wurden als vollständige neue Abschnitte mit ihren Vorbemerkungen, Tabellen und Prüfbeispielen übernommen. Abweichende Bestandszeilen stehen bei den vorhandenen Einträgen; ihre Originaltabellenköpfe bleiben erhalten.
+- Die sechs ausdrücklich bestätigten biologischen Gruppen tragen in den Eintragsüberschriften Status S; Parasit, Ei und Samen den jeweiligen Prüfstatus. Mehl/Pulver/Staub steht beim bisherigen Staub-Eintrag. Frühere Definitionen und Statuszeilen bleiben als unterscheidbarer Quellenstand erhalten. Die Autorpräzisierung 11.12.2026 zu Keim/Kind bleibt gesondert erhalten.
+- Geprüft: Alle 639 unterschiedlichen Quellinhaltszeilen sind als vollständige unveränderte Zeichenfolgen im Lexikon enthalten. Alle ursprünglichen Überschriftentexte der Quelle sind ebenfalls enthalten; gemeinsame Überschriften stehen teilweise im bereits integrierten Quellenkontext.
+- Geprüft gegen den Lexikonstand vor dieser Integration: Keine bisherige nichtleere Inhaltszeile fehlt oder wurde umformuliert. Zehn Eintragsüberschriften wurden organisatorisch aktualisiert; Quellenüberschriften wurden ergänzt.
+- Der Abgleich prüft Unicode-Zeichen, ohne ursprüngliche Leerzeilen und Zeilenenden. Keine erneute fachliche Prüfung der Definitionen oder Verifizierung der verlinkten Quellen. Beide Quelldateien bleiben unverändert.
