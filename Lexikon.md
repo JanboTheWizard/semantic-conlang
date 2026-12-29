@@ -179,6 +179,22 @@ Von einer Hauptstruktur abgehende Verzweigung; Ast, Zweig, Verzweigung. **Kandid
 |---|---|---|
 | Ast | Baumast | Seitliche Verzweigung → botanischer Ast. |
 
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Positiv bewertete weitere Kandidaten (noch nicht endgültig aufgenommen)**
+
+Quellen: v5 Z. 186.
+
+| Begriff | Arbeitsdefinition |
+|---|---|
+| Ast | Von einer Hauptstruktur abgehende Verzweigung |
+
 ### Parallelzweig / Seitenzweig / Geschwister / Parallelableitung (N; eigenständiger Arbeitskandidat)
 
 **Kern:** Andere Einheit, mit der eine unmittelbare Stamm-/Herkunftseinheit geteilt wird, im selben relevanten Ableitungsrahmen. Symmetrische Beziehung, keine Hierarchie der beiden Zweige. Eine gemeinsame unmittelbare Grundlage reicht im allgemeinen Kern; vollständige Übereinstimmung der Elternmenge ist zusätzlich ausdrückbar. Beispiele: Geschwister und Halbgeschwister (genaue biologische bzw. soziale Elternrelation spezifizieren), aus derselben Ausgangsversion gebildete Softwareforks, Schwesterzellen, Schwesterorganisationen, gleichrangige Unterknoten desselben Elternknotens, parallele Ableitungen aus derselben Ausgangsform. Bloß gleiche Art, gleiche Generation, zeitliche Gleichzeitigkeit, ähnliche Eigenschaften oder entfernter gemeinsamer Vorfahr reichen nicht. Autorentscheidung 11.12.2026: Geschwister ist eine Speziallesart eines eigenständigen breiten Primitivs, kein Kompositum. Arbeitsname Parallelzweig; Seitenzweig ist eine alternative deutsche Glosse desselben Kerns. Zwei Stammrelationen mit demselben Referenten können den Gehalt paraphrasieren, begründen aber keine Ablehnung als Primitiv. Eine allgemeine laterale Abzweigung im Raum ist nicht zwangsläufig eine Geschwisterbeziehung.
@@ -263,6 +279,22 @@ Ausgangsstruktur, aus der sich ein größeres Ganzes entwickelt; Keim, Keimzelle
 Quelle: `Sammlung/Konkreta_Lessons_Learned.md` (undatiert).
 
 - Autorregel: Primitive als eigenständige Äußerung A, in A/B/C und als konkreter Referent bzw. Zustand oder Größe prüfen. Keine positionsabhängige Umdeutung des semantischen Kerns (Keim als Kind; Ich_Keim = ein Kind bei mir, keine eigene Jugend oder Elternschaft).
+
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Positiv bewertete weitere Kandidaten (noch nicht endgültig aufgenommen)**
+
+Quellen: v5 Z. 195.
+
+| Begriff | Arbeitsdefinition |
+|---|---|
+| Keim | Ausgangsstruktur, aus der sich ein größeres Ganzes entwickelt |
 
 ### Reife (skalare Wurzel; Autorpräzisierung 11.12.2026)
 
@@ -953,6 +985,133 @@ Die Statusangaben gelten für diesen Quellenstand; abweichende bestehende Fassun
 - Suche ist nach der Autorenkorrektur kein eigenständiges Primitiv. Sie beschreibt den Prozess, zu wissen, wo etwas ist, oder etwas zu haben.
 - Blühen und Spaziergang sind als Primitive beanstandet; dafür sind bessere, allgemeinere Ausdrücke zu entwickeln.
 
+#### Sprachsystem – Quellenstand 26.11.2026
+
+**Sprachsystem – bestätigtes Konzept und Forschungsgrundlagen**
+
+Quellen: Kopie = `Sammlung/Sprachsystem_Konzept_und_Forschungsgrundlagen - Kopie.md`; v3 = `Sammlung/Sprachsystem_Konzept_und_Forschungsgrundlagen_v3.md`; v5 = `Sammlung/Sprachsystem_Konzept_und_Forschungsgrundlagen_v5.md`.
+
+Originalstatus und Abschnittsverweise gelten jeweils innerhalb der angegebenen Fassung; die Übernahme ändert keine heutigen Arbeitsregeln.
+
+Quellen: v5 Z. 3.
+
+Stand: 26.11.2026. Arbeitsdokument zur Weiterentwicklung der Plansprache. Das korrigierte Transkript `UEBERSICHT_Transkript_korrigiert.md` bleibt als eigenständige Originalquelle unverändert. Teil I enthält ausdrücklich bestätigte Festlegungen; Teil II enthält ausschließlich einen knappen Index benötigter Forschungsressourcen und offener Entscheidungen. Unbestätigte Entwürfe bleiben im Gespräch bzw. in den älteren Versionen. Deutsche oder englische Wörter sind vorläufige Bedeutungsbezeichnungen, keine festgelegten Silben der Sprache. Englische Referenzbegriffe genügen.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**1. Ziel und Lexikon**
+
+Quellen: Kopie Z. 12; v3 Z. 12; v5 Z. 14.
+
+- Konkreta und Abstrakta gehören gleichermaßen zum Inventar. Mögliche konkrete Kerne sind Himmel, Keim, Netz; die endgültige Auswahl ist offen.
+
+Quellen: v3 Z. 13; v5 Z. 15.
+
+- Konkrete Begriffe sollen möglichst allgemein definiert werden: Fenster als Öffnung in einer sonst geschlossenen Fläche; eine entsprechende Verschluss-Perspektive ist ebenfalls im Original vorgesehen; Bein als allgemeines stützendes Element; Himmel als Überdeckung oberhalb eines Bezugsobjekts. Hausfenster, Tischbein, Betthimmel usw. sind Beispiele für Spezialisierungen.
+
+Quellen: Kopie Z. 14; v3 Z. 14; v5 Z. 16.
+
+- Im Alltag genügt oft eine allgemeine Aussage. Durch zusätzliche Relationen lässt sie sich beliebig präzisieren. Redundante Primitive sollen vermieden werden, etwa Kauf, wenn die Bedeutung aus anderen Primitiven konstruiert werden kann. Durchlässigkeit und Innenraum wurden als eigenständige Vorschläge abgelehnt; Letzterer lässt sich mit Inneres und räumlicher Ausdehnung ausdrücken (`~Ort` umfasst Volumen).
+
+**I. Bestätigte Festlegungen des Autors**
+
+**1. Ziel und Lexikon**
+
+**Lexikalische und morphologische Ökonomie (Autorpräzisierung)**
+
+Quellen: v3 Z. 21; v5 Z. 23.
+
+- Natürliches Konkretum: von selbst entstanden (z. B. Stein, Himmel). Teleonomisches Konkretum: durch einen Zweck bestimmt bzw. von Menschen erzeugt. Ob die Unterscheidung langfristig sinnvoll ist, bleibt offen. Die Klassifikation ist vorläufig und wird nicht als notwendige Struktur des Lexikons vorausgesetzt.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**2. Wortfamilien und Operatoren**
+
+**Bestätigte Beispiele und Arbeitsmatrix (noch kein vollständiges Inventar)**
+
+Quellen: Kopie Z. 35–36; v3 Z. 43–44; v5 Z. 45–46.
+
+| Bedeutungsbereich / Wurzel | `A` | `¬A` | `~A` | `¬~A` |
+|---|---|---|---|---|
+| Räumlich-zeitliche Verortung | Ort | Zeitpunkt | Raum, Strecke, Volumen | Dauer |
+| Orientierung | Beginn | Ende | Herkunft, Richtung | Zielrichtung |
+
+Quellen: v5 Z. 47.
+
+| Bedeutungsbereich / Wurzel | `A` | `¬A` | `~A` | `¬~A` |
+|---|---|---|---|---|
+| Quantität / Teil-Ganzes | Anzahl | Element, Mitglied | Größe, Menge, Intensität | Teil, Teilmenge |
+
+Quellen: Kopie Z. 37–41, 43; v3 Z. 45–49, 51; v5 Z. 48–52, 54.
+
+| Bedeutungsbereich / Wurzel | `A` | `¬A` | `~A` | `¬~A` |
+|---|---|---|---|---|
+| Kausalität | Folge | Ursache | Richtung der Entwicklung | im Original vorhanden; Definition noch zu prüfen |
+| Handeln / Realisierung | Tätigkeit | Zustand | Mittel | im Original Eigenschaft; weitere Zuordnung offen |
+| Bewertung | Meinung | offen | Gefühl | offen |
+| Information / Wahrheit | Wahrheit | Unwahrheit (Original) | Information, Wissenszusammenhang | im Original Vermutung u. a.; noch zu prüfen |
+| Temperatur | Temperatur | offen | Temperaturintervall | offen |
+
+Anmerkung: Zeitpunkt/Dauer, Ursache, Ende und die vorläufigen Angaben zu den noch nicht ausdrücklich besprochenen Gegenformen sind aus dem Originaltranskript übernommen bzw. zusammengefasst. Sie sind keine neu bestätigten Definitionen. `Ort` und `Folge` sind ausdrücklich verschieden: räumliche Koinzidenz versus kausales Hervorbringen.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Bestätigte schematische Definitionen konkreter Primitive**
+
+Quellen: v3 Z. 131; v5 Z. 169.
+
+Die folgenden Definitionen wurden vom Autor ausdrücklich positiv bewertet (keine endgültige Entscheidung über die Aufnahme sämtlicher Wörter ins Inventar):
+
+Quellen: v5 Z. 178.
+
+Die Definition soll die erforderlichen Merkmale vollständig angeben. Viele weitere derartige semantische Kerne sind zu sammeln; keine unnötigen oder variablen Rollen in die Definition aufnehmen. Der Autor bewertet auch die weitere Kandidatenliste (Schale, Kanal, Ast, Gelenk, Anker, Membran, Haken, Keil, Knoten, Raster, Filter, Keim) vorläufig positiv; sie bleibt bis zur Abgrenzung und Redundanzprüfung ein Kandidatenbestand, keine endgültige Inventarliste.
+
+**II. Forschungsindex und offene Entscheidungen**
+
+**Quellenindex: weitere Ansatzpunkte im Originalnotizbuch (keine neuen Regeln)**
+
+Quellen: v5 Z. 243–248.
+
+- S. 3: Meinung und Wissen mit drei Spezifikationsstufen (unspezifiziert, Thema/Gegenstand, ganzer Sachverhalt). `A_B:C` ist dort auch mit `A_B <_Thema:C` in Beziehung gesetzt.
+
+- S. 6–7: Ich/Du auch als räumlich-zeitliche Deixis; Es/¬Es/~Es/¬~Es als Referenz, Frage, unbestimmter bzw. negativer Referent. Die Gleichsetzung `Etwas = ~Es` steht ausdrücklich im Original. `Thema` hat eine abstrakte und eine stofflich-konkrete Lesart.
+
+- S. 9–10, 12: Anzahl/Element/Menge/Teilmenge als bereits angelegte Viererfamilie; Teil und Unterschied zur Beschreibung von Fremdkörpern bzw. Verunreinigung ohne Wertung. Eigentum, Recht, Möglichkeit, Intelligenz und Gedächtnis als weitere zu katalogisierende Kandidaten.
+
+- S. 13–16: Allquantifizierung mittels Negation, notwendige Bedingungen, Absicht, Bewegung, Verursachung, Vertrauen und Essen als Testfälle für vollständige Konstruktionen. Die ursprünglichen Notationen bleiben im Transkript.
+
+- S. 17–20: wiederkehrende Definitionen von Werkzeugen, selbsttätigen Akteuren (auch Tier oder Maschine) und Objekten über Funktion oder Struktur. Geeignet für spätere Redundanz- und Frequenztests.
+
+- S. 19, 21: Flüssigkeit/Wasser als Beispiel unterschiedlicher Spezifikationsstufen; Wolke allgemein als Ansammlung kleinster Schwebepartikel, speziell als atmosphärische Wolke. Prüfen, wie weit solche prototypischen Lesarten mit dem Ziel klarer semantischer Kerne vereinbar sind.
+
+Quellen: v3 Z. 3.
+
+Stand: 26.11.2026. Arbeitsdokument zur Weiterentwicklung der Plansprache. Das korrigierte Transkript `UEBERSICHT_Transkript_korrigiert.md` bleibt als eigenständige Originalquelle unverändert. Teil I enthält ausdrücklich bestätigte Festlegungen; Teil II enthält ausschließlich einen knappen Index benötigter Forschungsressourcen und offener Entscheidungen. Unbestätigte Entwürfe bleiben im Gespräch bzw. in den älteren Versionen. Deutsche Wörter sind vorläufige Bedeutungsbezeichnungen, keine festgelegten Silben der Sprache.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Bestätigte schematische Definitionen konkreter Primitive**
+
+Quellen: v3 Z. 140.
+
+Die Definition soll die erforderlichen Merkmale vollständig angeben. Viele weitere derartige semantische Kerne sind zu sammeln; keine unnötigen oder variablen Rollen in die Definition aufnehmen.
+
+Quellen: Kopie Z. 3.
+
+Stand: 26.11.2026. Arbeitsdokument zur Weiterentwicklung der Plansprache. Das korrigierte Transkript `UEBERSICHT_Transkript_korrigiert.md` bleibt als eigenständige Originalquelle unverändert. Teil I enthält ausdrücklich bestätigte Festlegungen; Teil II enthält offene Fragen, Fachliteratur und Vorschläge. Deutsche Wörter sind vorläufige Bedeutungsbezeichnungen, keine festgelegten Silben der Sprache.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**1. Ziel und Lexikon**
+
+Quellen: Kopie Z. 13.
+
+- Konkrete Begriffe sollen möglichst allgemein definiert werden: Fenster als Öffnung in einer sonst geschlossenen Fläche oder als entsprechender Verschluss; Bein als allgemeines stützendes Element; Himmel als Überdeckung oberhalb eines Bezugsobjekts. Hausfenster, Tischbein, Betthimmel usw. sind Beispiele für Spezialisierungen.
+
 ## Modell, Referenz und Zuordnung
 
 #### Gemeinsame Angaben – Konkreta, Stand 07.12.2026
@@ -1229,6 +1388,22 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 98. Originalstatus und
 
 - Wahrheit: einzelner Fakt bzw. binärer Wahrheitswert als Ausgangsidee → Information als Menge/Zusammenhang von Fakten. Unterschied zwischen Wahrheitswert, Fakt und Aussage sowie falscher Information noch sauber abgrenzen.
 
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**2. Wortfamilien und Operatoren**
+
+**Bedeutungsregister (Beispiele, noch zu erweitern)**
+
+Quellen: Kopie Z. 55; v3 Z. 63; v5 Z. 66.
+
+| Primitiv | Semantischer Kern / deutsche Lesarten | Abgrenzung / Satzbeispiel |
+|---|---|---|
+| Information | Zusammenhang / Menge von Fakten | `~Wahrheit`; Umgang mit falscher Information offen |
+
 ### Übertragung (Bestand, Querverweis)
 
 Keine neue Definition: Sprache_Lexikon_neu.md führt den experimentellen Kandidaten bereits als **quellabhängige Weitergabe eines spezifizierten Inhalts durch einen Träger unter Erhalt der für diesen Inhalt relevanten Identität bzw. unterscheidbaren Merkmale**. `A_Übertragung:C`: A ist Träger, C Inhalt; B bezeichnet die Übertragungsinstanz. Keine automatische erfolgreiche Wahrnehmung, Wahrheit oder Eigentumsübertragung. A `Übertragung_Dauer:5 Sekunden`; B `Kabel_Übertragung:Information`, `Licht_Übertragung:Optik`; C `Ich_Mittel:Übertragung`. `Kabel_Fähigkeit:Kabel_Übertragung:Information` bezeichnet Eignung, nicht aktuelle Weitergabe. `Glas_Fähigkeit:Glas_Übertragung:Optik` als experimentelle Kurzform für Durchsichtigkeit; vollständiger Materialtest verlangt Weg, Grenzen und stofflichen Einschluss. Bloßer Lichtdurchgang genügt nicht für erkennbare optische Merkmale. Durchlässigkeit bleibt als eigenständige Wurzel abgelehnt; Fähigkeit/Möglichkeit plus Passage/Übertragung nach bisherigem Arbeitsstand. Leeres Loch, mattes Glas, unabhängig erzeugte Kopie und ungenutztes Kabel als Gegenproben. Frühere Definition und offene Fragen beibehalten; keine neue Grammatik.
@@ -1368,6 +1543,22 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 600. Originalstatus un
 |---|---|---|
 | Qualität/Intensität | `Es_Qualität:7` | Ordinale 0–9-Stufen denkbar, Richtung und Standard vereinbaren. 7 ist nicht automatisch 7/10 einer objektiven Güte. |
 
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**2. Wortfamilien und Operatoren**
+
+**Bedeutungsregister (Beispiele, noch zu erweitern)**
+
+Quellen: Kopie Z. 59; v3 Z. 67; v5 Z. 70.
+
+| Primitiv | Semantischer Kern / deutsche Lesarten | Abgrenzung / Satzbeispiel |
+|---|---|---|
+| Qualität | neutrale Eigenschaftsdimension oder positive Bewertung je nach Konstruktion | `Fahrrad_Zustand:¬Qualität` |
+
 ### Kopplung (Ergänzung: Kurzäußerung)
 
 Kontaktaufnahme, Verbindung herstellen
@@ -1422,6 +1613,22 @@ Richtigkeit, Korrektheit, Zutreffen einer Aussage; einzelner Fakt/Wahrheitswert.
 
 Ja, richtig
 
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**2. Wortfamilien und Operatoren**
+
+**Bedeutungsregister (Beispiele, noch zu erweitern)**
+
+Quellen: Kopie Z. 54; v3 Z. 62; v5 Z. 65.
+
+| Primitiv | Semantischer Kern / deutsche Lesarten | Abgrenzung / Satzbeispiel |
+|---|---|---|
+| Wahrheit | einzelner Fakt bzw. Wahrheitswert als Ausgangsidee | Wahrheit eines Sachverhalts von Behauptung unterscheiden |
+
 ### Falschheit (Ergänzung: Kurzäußerung)
 
 #### Altstand 30.11.2026 – Falschheit (Original: `¬Wahrheit`)
@@ -1465,6 +1672,24 @@ Wille, Bitte, Hoffnung; gewünschter Gegenstand oder Sachverhalt. **Bestand.**
 #### Bestätigte kontextuelle Kurzäußerung (A allein)
 
 Bitte
+
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Autorbeispiele**
+
+Quellen: Kopie Z. 96–99; v3 Z. 110–113; v5 Z. 148–151.
+
+```text
+Ich_Wunsch:Regen
+```
+
+Regen spezifiziert den Wunsch; tatsächlicher Regen wird dadurch nicht behauptet.
 
 ### Erfolg (Ergänzung: Kurzäußerung)
 
@@ -1623,6 +1848,22 @@ Lokalisierte Verknüpfung mehrerer Elemente; Knoten, Knotenpunkt. **Kandidat.**
 | Elektrode     | Anschlussglied + elektrische Ladung                        | Kompositum       |
 | Kontaktstelle | Berührungsstelle bzw. gemeinsamer Ort zweier Oberflächen   | Satzkonstruktion |
 
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Positiv bewertete weitere Kandidaten (noch nicht endgültig aufgenommen)**
+
+Quellen: v5 Z. 192.
+
+| Begriff | Arbeitsdefinition |
+|---|---|
+| Knoten | Lokalisierte Verknüpfung mehrerer Elemente |
+
 ### Brücke / Überbrückung (E; als eigener Kandidat beibehalten)
 
 **Kern:** Struktur, die einen Übergang zwischen getrennten Bereichen unter Überwindung oder Umgehung einer dazwischenliegenden Trennung ermöglicht. Konkrete Alltagsinstanz: Flussbrücke, Steg, Überführung; auch Zahnbrücke, elektrische Überbrückung eines Widerstands, Adapter zwischen inkompatiblen Systemen, Zwischenfinanzierung über einen Liquiditätsengpass, mathematische Hilfskonstruktion zur Überwindung einer Schwierigkeit. Die Lage oberhalb eines Hindernisses ist konkrete Speziallesart, keine zwingende Eigenschaft aller Register. Kopplung/Verbindung (bereits experimentell dokumentiert) setzt keinen zu überwindenden Zwischenbereich voraus; daher Brücke nicht vorschnell darin auflösen. Tunnel/Kanal können einen durch einen Bereich hindurch führenden Weg bereitstellen; mögliche gemeinsame Generalisierung als Hindernisüberwindung bleibt offen. Oberes/Unteres und räumliche Spezifikation für Über-/Unterführung; keine neue Lagegrammatik.
@@ -1663,6 +1904,22 @@ Struktur aus miteinander verbundenen Elementen; Netz, Netzwerk, Geflecht. **Kand
 |---|---|---|
 | Netz | Struktur aus vielen miteinander verbundenen Elementen mit mehreren Verknüpfungsstellen. | Fischernetz; Spinnennetz, Geflecht, Verkehrsnetz, Computernetz (network). Ein regelmäßiges Raster allein genügt nicht. |
 
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Bestätigte schematische Definitionen konkreter Primitive**
+
+Quellen: v3 Z. 135; v5 Z. 173.
+
+| Begriff | Definierendes Merkmal |
+|---|---|
+| Netz | Struktur aus miteinander verbundenen Elementen |
+
 ### Bein (Altstand 30.11.2026)
 
 Aus einem Hauptkörper hervorgehendes stützendes Element; Bein, Tischbein, Stütze in dieser Funktion. **Kandidat.**
@@ -1687,6 +1944,22 @@ Autorbeispiel: Menschenbein, Tischbein und andere Stützen.
 |---|---|---|
 | Bein | Anatomisches Bein | Stütz-/Fortbewegungsglied → Bein eines Menschen/Tieres. |
 
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Bestätigte schematische Definitionen konkreter Primitive**
+
+Quellen: v3 Z. 136; v5 Z. 174.
+
+| Begriff | Definierendes Merkmal |
+|---|---|
+| Bein | Aus einem Hauptkörper hervorgehendes stützendes Element |
+
 ### Gelenk (Altstand 30.11.2026)
 
 Bewegliche Verbindung zwischen Strukturen; Gelenk, Scharnier. **Kandidat.**
@@ -1709,6 +1982,22 @@ Bewegliche Verbindung zwischen Strukturen; Gelenk, Scharnier. **Kandidat.**
 |---|---|---|
 | Gelenk | Körpergelenk | Bewegliche Verbindung → biologisches Gelenk; Scharnier mögliche weitere Spezialisierung. |
 
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Positiv bewertete weitere Kandidaten (noch nicht endgültig aufgenommen)**
+
+Quellen: v5 Z. 187.
+
+| Begriff | Arbeitsdefinition |
+|---|---|
+| Gelenk | Bewegliche Verbindung zwischen Strukturen |
+
 ### Raster (Altstand 30.11.2026)
 
 Regelmäßige räumliche Anordnung von Elementen; Raster, Gitter. **Kandidat.**
@@ -1722,6 +2011,22 @@ Regelmäßige räumliche Anordnung von Elementen; Raster, Gitter. **Kandidat.**
 | Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
 |---|---|---|
 | Raster | System regelmäßig angeordneter Plätze, Linien oder Zellen. | Karopapier; Gitterraster, Pixelraster, Koordinatenraster (grid). Elemente brauchen nicht materiell verbunden zu sein. |
+
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Positiv bewertete weitere Kandidaten (noch nicht endgültig aufgenommen)**
+
+Quellen: v5 Z. 193.
+
+| Begriff | Arbeitsdefinition |
+|---|---|
+| Raster | Regelmäßige räumliche Anordnung von Elementen |
 
 ## Querverweise – Ergänzungen zu weiteren Primitiven
 
@@ -1775,6 +2080,22 @@ Kanal bezeichnet eine abgegrenzte Durchleitung, die baulich oder funktional real
 | Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
 |---|---|---|
 | Kanal | Länglicher räumlicher Durchleitungsbereich mit seitlicher Begrenzung. | Wasserkanal; Rohrleitung, Rinne, Gehörgang, cable channel. Informationskanal als funktionale Analogie; keine tatsächliche Passage vorausgesetzt. |
+
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Positiv bewertete weitere Kandidaten (noch nicht endgültig aufgenommen)**
+
+Quellen: v5 Z. 185.
+
+| Begriff | Arbeitsdefinition |
+|---|---|
+| Kanal | Länglicher, begrenzter Raum zur Weiterleitung |
 
 ### Fahrzeug / Träger (Querverweis)
 
@@ -2255,6 +2576,36 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 102, 599. Originalstat
 | Bereich | Einfacher Ausdruck (Illustration) | Nutzen / Grenze |
 |---|---|---|
 | Temperatur | `Es_Temperatur:3 Grad` | Bereits metrisch präzisierbar; 0–9 als relative Stufen nur mit festem Bezugsbereich sinnvoll. Keine Partnerform Kälte. |
+
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**2. Wortfamilien und Operatoren**
+
+**Bedeutungsregister (Beispiele, noch zu erweitern)**
+
+Quellen: v3 Z. 68; v5 Z. 71.
+
+| Primitiv | Semantischer Kern / deutsche Lesarten | Abgrenzung / Satzbeispiel |
+|---|---|---|
+| Temperatur | neutraler Temperaturwert oder hohe Temperatur in nicht spezifizierter Konstruktion | `Es_Temperatur`, `Es/Temperatur`, `Es_Temperatur:3 Grad` |
+
+Quellen: Kopie Z. 60.
+
+| Primitiv | Semantischer Kern / deutsche Lesarten | Abgrenzung / Satzbeispiel |
+|---|---|---|
+| Temperatur | neutraler Temperaturwert oder hohe Temperatur in nicht spezifizierter Konstruktion | `Es_Temperatur`, `Es_Temperatur:3 Grad` |
+
+**II. Forschung, Benchmarks und offene Entscheidungen**
+
+**9. Gradsemantik und semantische Ökonomie**
+
+Quellen: Kopie Z. 213.
+
+Für `Es_Temperatur` gegenüber `Es_Temperatur:3 Grad` passt die Forschung zu graduierbaren Prädikaten und Maßphrasen (Kennedy; Gradsemantik). Formal als Arbeitsvorschlag: `Temperatur(x)` ist eine skalare Größe, `x_Temperatur:v` legt den Wert fest; `x_Temperatur` kann eine oberhalb eines Vergleichsstandards liegende Ausprägung ausdrücken. Diese Defaultregel muss grammatisch festgelegt werden und kann nur für skalare Primitive gelten. Bei `Ich_Ring` wäre eine vergleichbare positive Gradinterpretation unpassend. Der Vergleichsstandard ist nicht zwangsläufig universell (3 °C können für Luft kühl und für Tiefkühlung warm sein). Falls nur grammatischer Kontext relevant sein soll, muss der Standard konventionell oder durch explizite Bezugnahme bestimmbar sein.
 
 ### Temperaturintervall (Original: `~Temperatur`) (Altstand 30.11.2026)
 
@@ -2956,6 +3307,22 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 99. Originalstatus und
 
 - Meinung: konkret formulierbare, überprüfbare Stellungnahme → Gefühl als diffuser, vager psychischer Bewertungszustand. Die Überprüfbarkeit des Vorliegens bzw. Inhalts einer Meinung bedeutet nicht, dass ihr Inhalt objektiv wahr ist.
 
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**2. Wortfamilien und Operatoren**
+
+**Bedeutungsregister (Beispiele, noch zu erweitern)**
+
+Quellen: Kopie Z. 52; v3 Z. 60; v5 Z. 63.
+
+| Primitiv | Semantischer Kern / deutsche Lesarten | Abgrenzung / Satzbeispiel |
+|---|---|---|
+| Meinung | konkrete, überprüfbar formulierbare Stellungnahme | `Ich_M:C_D` – ich finde, dass C_D; Verifizierbarkeit der Äußerung von Wahrheit ihres Inhalts unterscheiden |
+
 ### Gefühl (Original: `~Meinung`) (Altstand 30.11.2026)
 
 Gefühl, psychisch; vager Bewertungszustand. **Bestand.**
@@ -2976,6 +3343,22 @@ Quelle: `Sammlung/Projektstand_Fakten_und_Ideen.md` (undatiert), Z. 190–191. O
 
 - Furcht als Erwartung eines schlechten Geschehens auf der emotionalen Ebene untersuchen.
 - Gefühl könnte eine neutrale Version von Hoffnung und Furcht sein. Das ist noch zu klären.
+
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**2. Wortfamilien und Operatoren**
+
+**Bedeutungsregister (Beispiele, noch zu erweitern)**
+
+Quellen: Kopie Z. 53; v3 Z. 61; v5 Z. 64.
+
+| Primitiv | Semantischer Kern / deutsche Lesarten | Abgrenzung / Satzbeispiel |
+|---|---|---|
+| Gefühl | diffuser, weniger spezifisch bestimmter Bewertungszustand | `~Meinung`; Definition weiter präzisieren |
 
 ### Gedanke (Altstand 30.11.2026)
 
@@ -2998,6 +3381,37 @@ Quelle: Vokabeln Z. 182–187; XY-Deutsch Z. 123–124.
 - C: Ich_Gedanke:Situation – Ich denke an die Situation.
 
 ## Ursache, Entwicklung und Zustände
+
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**2. Wortfamilien und Operatoren**
+
+**Bedeutungsregister (Beispiele, noch zu erweitern)**
+
+Quellen: Kopie Z. 57; v3 Z. 65; v5 Z. 68.
+
+| Primitiv | Semantischer Kern / deutsche Lesarten | Abgrenzung / Satzbeispiel |
+|---|---|---|
+| Folge | Ergebnis, Hervorbringen eines Sachverhalts | `Ich_Folge:Regen` |
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Autorbeispiele**
+
+Quellen: Kopie Z. 70–74; v3 Z. 84–88; v5 Z. 122–126.
+
+```text
+Ich_Folge:Regen
+Regen_¬Folge:Ich
+```
+
+Beide sind Konversen: Ich bewirke Regen / der Regen wird durch mich verursacht.
 
 ### Ursache (Original: `¬Folge`) (Altstand 30.11.2026)
 
@@ -3071,6 +3485,22 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 284–292. Originalsta
 - `X = Etwas_Flüssigkeit` bzw. `Etwas_Inneres:Flüssigkeit` → Bewässerer.
 - `X = Jmd_Meinung` → Überzeuger, Missionar.
 
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**2. Wortfamilien und Operatoren**
+
+**Bedeutungsregister (Beispiele, noch zu erweitern)**
+
+Quellen: Kopie Z. 49; v3 Z. 57; v5 Z. 60.
+
+| Primitiv | Semantischer Kern / deutsche Lesarten | Abgrenzung / Satzbeispiel |
+|---|---|---|
+| Tätigkeit | bestimmtes Tun, Handlung | dynamisch; Handlung/Prozess als Paar verworfen, da zu ähnlich |
+
 ### Zustand (Original: `¬Tätigkeit`) (Altstand 30.11.2026)
 
 Zustand, Ergehen, wie es um etwas/jemanden steht. **Bestand.**
@@ -3080,6 +3510,22 @@ Zustand, Ergehen, wie es um etwas/jemanden steht. **Bestand.**
 - C: kein belegtes Beispiel.
 
 **XY-Ergänzung (30.11.2026):** XY: Gegensatzperspektive zur Veränderung/Entwicklung. Funktionszustand eines Systems, etwa intakt/defekt, als Abgrenzung zu Funktion prüfen. (XY-Deutsch, Z. 109–114; Autor 30.11.)
+
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**2. Wortfamilien und Operatoren**
+
+**Bedeutungsregister (Beispiele, noch zu erweitern)**
+
+Quellen: Kopie Z. 50; v3 Z. 58; v5 Z. 61.
+
+| Primitiv | Semantischer Kern / deutsche Lesarten | Abgrenzung / Satzbeispiel |
+|---|---|---|
+| Zustand | statische Beschaffenheit | `Fahrrad_Zustand:¬Qualität` |
 
 ## Mittel, Funktion, Fähigkeit und Absicht
 
@@ -3132,6 +3578,32 @@ Quelle: `Sammlung/Projektstand_Fakten_und_Ideen.md` (undatiert), Z. 189. Origina
 **2.5 Semantische Zerlegung**
 
 - Verzicht als absichtliches Nichtnutzen verstehen.
+
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**2. Wortfamilien und Operatoren**
+
+**Bedeutungsregister (Beispiele, noch zu erweitern)**
+
+Quellen: Kopie Z. 51; v3 Z. 59; v5 Z. 62.
+
+| Primitiv | Semantischer Kern / deutsche Lesarten | Abgrenzung / Satzbeispiel |
+|---|---|---|
+| Mittel | wodurch bzw. womit etwas ausgeführt wird, Benutzung eines Gegenstands | `Ich_Mittel:Gitarre` – ich benutze/spiele eine Gitarre |
+
+**II. Forschung, Benchmarks und offene Entscheidungen**
+
+**6. Tätigkeit und Mittel; allgemeine Regel für `~`**
+
+Quellen: Kopie Z. 146, 148.
+
+Die etablierte Aktionsart (Vendler) unterscheidet unter anderem Zustände, Aktivitäten, zielgerichtete Vollzüge und punktuelle Ereignisse. Das stützt die statisch/dynamische Achse; es begründet keine universelle Ableitung Tätigkeit → Mittel. Aktivitäten können selbst zeitlich ausgedehnte Prozesse sein. Handlung/Prozess als eigenes Paar wäre daher wenig ergiebig.
+
+FrameNet und die Ereignissemantik trennen die ausgeführte Handlung von ihrer Realisierung: Instrument (verwendeter Gegenstand), Means (ermöglichende Weise/Handlung), Manner (Art und Weise), Agent, Ziel und weitere Rollen. Eine ausgeführte Tätigkeit besitzt eine Realisierung, aber kein obligatorisch getrenntes Werkzeug oder eindeutig bestimmtes Mittel. Der breite Mittelbegriff kann Körperteil, Verfahren, Werkzeug oder vermittelnde Handlung umfassen. `Ich_Mittel:Gitarre` spezifiziert Nutzung, nicht bloße Verfügbarkeit. Ob die Tätigkeit aktuell, habituell oder beabsichtigt ist, muss die Grammatik festlegen.
 
 ### Funktion (Altstand 30.11.2026)
 
@@ -3282,6 +3754,18 @@ Schlechtheit, Unzulänglichkeit; `Fahrrad_Zustand:Unzulänglichkeit` defekt. **B
 
 **XY-Ergänzung (30.11.2026):** XY: Schlechtheit als semantischer Partner, nicht notwendigerweise jede fehlende Qualität. Intakt/defekt als Funktionszustand prüfen. (Vokabeln, Z. 20–23, 402–406; Autor 30.11.)
 
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**II. Forschung, Benchmarks und offene Entscheidungen**
+
+**9. Gradsemantik und semantische Ökonomie**
+
+Quellen: Kopie Z. 215.
+
+`¬Qualität` kann schlechte Qualität bezeichnen, ohne die physische Abwesenheit von Eigenschaften zu behaupten. `¬` als lexikalischer Gegenoperator ist von `/` als Aussagen-/Relationsnegation getrennt zu prüfen. Ein weiterer Test: Bedeutet `Fahrrad_Zustand:¬Qualität` einen Funktionsdefekt oder jede negative Bewertung (z. B. Kratzer)? Der Autorbeleg bleibt erhalten, die genaue Grenze ist offen.
+
 ### Speicher (Kandidat; Stand 07.12.2026)
 
 | Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
@@ -3314,6 +3798,26 @@ English meaning - Cambridge Dictionary
 
 ## Raum, Zeit, Richtung und Bewegung
 
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Autorbeispiele**
+
+Quellen: Kopie Z. 81–86; v3 Z. 95–100; v5 Z. 133–138.
+
+```text
+Ich_~Beginn
+Ich_¬~Beginn:Schule
+Dies_Mittel:Beine
+```
+
+Räumlich gerichtete Bewegung, gegebenenfalls ohne Intention; zur Schule gehen; zu Fuß zur Schule gehen. `Dies` bezieht sich auf die vorherige Bewegungskonstruktion.
+
 ### Ort (Altstand 30.11.2026)
 
 Ortspunkt, Aufenthaltsort, räumlicher Bezug. **Bestand; `Ich_Ort:Regen`.**
@@ -3323,6 +3827,36 @@ Ortspunkt, Aufenthaltsort, räumlicher Bezug. **Bestand; `Ich_Ort:Regen`.**
 - C: kein belegtes Beispiel.
 
 **XY-Ergänzung (30.11.2026):** XY: räumliche Position eines Objekts oder einer Handlung; Punkt vs. Raumbereich. `Ich_Ort:Ich` – Ich bin hier (historische Übertragung); `Ich_Ort:Haus` lokalisiert beim Haus, nicht notwendig im Inneren. Ortsänderung von Konfigurationsänderung unterscheiden. (Vokabeln, Z. 227–237, 358–363)
+
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**2. Wortfamilien und Operatoren**
+
+**Bedeutungsregister (Beispiele, noch zu erweitern)**
+
+Quellen: Kopie Z. 56; v3 Z. 64; v5 Z. 67.
+
+| Primitiv | Semantischer Kern / deutsche Lesarten | Abgrenzung / Satzbeispiel |
+|---|---|---|
+| Ort | räumliche Position / räumliches Zusammentreffen | `Ich_Ort:Regen` |
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Autorbeispiele**
+
+Quellen: Kopie Z. 76–79; v3 Z. 90–93; v5 Z. 128–131.
+
+```text
+Ich_Ort:Regen
+```
+
+Ich bin dort, wo es regnet. Dies ist von der kausalen Aussage verschieden.
 
 ### Raumbereich (Original: `~Ort`) (Altstand 30.11.2026)
 
@@ -3810,6 +4344,20 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 147–149. Originalsta
 
 **Offene Autorfrage:** Drückt `Ich_Tätigkeit:Musik` das momentane Musizieren oder eine allgemeine/häufige Tätigkeit aus? Beides muss unterscheidbar sein. Zu entscheiden ist, ob dafür ein Primitiv (Häufigkeit, Regelmäßigkeit o. Ä.) genügt oder eine eigene grammatische Markierung notwendig wird. `A..B` ist ein historischer Entwurf, keine abschließend festgelegte Lösung. Episodizität, Habitualität, Generizität und Iterativität unterscheiden; auch Zustände und Beziehungen können allgemein oder speziell ausgesagt werden. Die zeitliche Interpretation unmarkierter Aussagen bleibt offen.
 
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Episodische und allgemeine Aussagen**
+
+Quellen: v3 Z. 78; v5 Z. 116.
+
+Der Autor verlangt eine Unterscheidung zwischen einer speziellen (z. B. gerade stattfindenden) Handlung und einer allgemeinen bzw. häufig ausgeübten Tätigkeit: `Ich_Tätigkeit:Musik` – musiziere ich gerade oder allgemein? Das Original enthält bereits `A..B` = A hat gewöhnlich B (PDF-Seite 2). Offen ist ausdrücklich, ob Habitualität überhaupt grammatisch markiert oder über ein Primitiv ausgedrückt werden soll. Auch die zeitliche Interpretation der unmarkierten Form und generische Gesetzmäßigkeiten bleiben offen.
+
 ### Vorgänger (Altstand 30.11.2026)
 
 Element, Zustand oder Ereignis, das in einer relevanten Ordnung vor einem anderen liegt; nicht notwendigerweise unmittelbar, falls nicht spezifiziert. Vorläufer, frühere Instanz; für Ordinalzahlen Zahl der Vorgänger in geordneter Menge. Nicht mit kausalem Ursprung gleichsetzen. **Kandidat.**
@@ -3862,6 +4410,39 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 179. Originalstatus un
 | Konstruktion (ursprüngliche Notation) | Bedeutung / Anmerkung |
 |---|---|
 | `Ich_Folge_Eigentümer:Ring` = `Ich_Folge:Ich_Eigentümer:Ring` | Ich erlange Eigentum am Ring (Autorglosse: „ich kaufe einen Ring“). Ein eigenes Primitiv für Kauf ist nach Autorauffassung unnötig. Offene Abgrenzung: Auch Schenkung oder Erbschaft können denselben Eigentumswechsel bewirken; eine etwaige Gegenleistung ist noch auszudrücken. |
+
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**2. Wortfamilien und Operatoren**
+
+**Bedeutungsregister (Beispiele, noch zu erweitern)**
+
+Quellen: Kopie Z. 58; v3 Z. 66; v5 Z. 69.
+
+| Primitiv | Semantischer Kern / deutsche Lesarten | Abgrenzung / Satzbeispiel |
+|---|---|---|
+| Eigentum | juristisch relevantes Besitzrecht / Zugehörigkeit | `Ich_Eigentum:Ring` – der Ring gehört mir; verschieden von faktischem Haben |
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Autorbeispiele**
+
+Quellen: Kopie Z. 88–94; v3 Z. 102–108; v5 Z. 140–146.
+
+```text
+Ich_Ring
+Ich_Eigentum:Ring
+Ich_Folge_Eigentümer: Ring
+Ich_Folge:Ich_Eigentümer:Ring
+```
+
+Faktisches Haben/Verfügen über einen Ring; rechtlich relevanter Besitz; Herbeiführen des eigenen Eigentums (Autorglosse: Kauf). Der Eigentumswechsel ist auch durch Schenkung, Erbschaft usw. möglich; Gegenleistung als Kriterium für spezifischen Kauf bleibt zu prüfen.
 
 ### Recht (Altstand 30.11.2026)
 
@@ -4084,6 +4665,18 @@ Autorbeispiele für den Bedeutungskern (keine verbindliche Übersetzung vorgegeb
 #### Quellenstand 09.12.2026 – Lexikon_Konkreta.md
 
 - **Lebensmittelnamen** erhalten keine obligatorische Bildung mit Nahrung. Eigenständige Primitive, konventionelle Speziallesarten und Komposita werden nach Bedeutung und Gebrauch beurteilt.
+
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**4. Arbeitsverfahren (verbindliche Autorpräzisierung)**
+
+Quellen: v5 Z. 210.
+
+Autorbeispiel zur Generalisierung: Nahrung umfasst auch Holz als Nahrung für Feuer und Mobbing als Nahrung für Wut. Eine auf die Versorgung von Organismen beschränkte Definition ist zu eng. Die getrennten Vorschläge Food, Fuel, Absorption usw. wurden als zu redundant kritisiert; die genaue Definition und Abgrenzung bleiben offen.
 
 ### Brot (Prüfregister; Quellenstand 09.12.2026)
 
@@ -5024,6 +5617,37 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 174–177, 180–181. 
 | `Fenster = Öffnung Wand_<<` | Fenster als Öffnung in einer Wand (Originalnotation des Autors, Rückbezug noch offen). |
 | `Fenster = ¬Öffnung` | Fenster aus der Perspektive des Verschlusses. |
 
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Autorbeispiele**
+
+Quellen: Kopie Z. 101–105; v3 Z. 115–119; v5 Z. 153–157.
+
+```text
+Fenster = Öffnung Wand_<<
+Fenster = ¬Öffnung
+```
+
+Zwei mögliche allgemeine Perspektiven auf Fenster, abhängig davon, ob die Öffnung oder der Verschluss gemeint ist. Notation des ersten Beispiels wie vom Autor angegeben.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Bestätigte schematische Definitionen konkreter Primitive**
+
+Quellen: v3 Z. 137; v5 Z. 175.
+
+| Begriff | Definierendes Merkmal |
+|---|---|
+| Fenster | Begrenzte Öffnung innerhalb einer sonst geschlossenen Fläche |
+
 ### Schale (Altstand 30.11.2026)
 
 Struktur, die einen Inhalt umgibt und begrenzt; Schale, Hülle, Schüssel. **Kandidat.**
@@ -5057,6 +5681,22 @@ Struktur, die einen Inhalt umgibt und begrenzt; Schale, Hülle, Schüssel. **Kan
 |---|---|---|
 | Schale/Hülle | Haut | Biologische Außenhülle; Rinde, Gehäuse weitere mögliche Speziallesarten. Keine konkurrierenden automatischen Ableitungen. |
 
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Positiv bewertete weitere Kandidaten (noch nicht endgültig aufgenommen)**
+
+Quellen: v5 Z. 184.
+
+| Begriff | Arbeitsdefinition |
+|---|---|
+| Schale | Struktur, die einen Inhalt umgibt und begrenzt |
+
 ### Membran (Altstand 30.11.2026)
 
 Dünne Schicht zur Trennung zweier Bereiche; Membran, Trennschicht. **Kandidat.**
@@ -5070,6 +5710,22 @@ Dünne Schicht zur Trennung zweier Bereiche; Membran, Trennschicht. **Kandidat.*
 | Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
 |---|---|---|
 | Membran | Dünne flächige Trennschicht zwischen zwei Bereichen. | Zellmembran; Trommelfell, Lautsprechermembran, Trennfolie. Durchlässigkeit ist optional; Abgrenzung zu Schale/Schicht prüfen. |
+
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Positiv bewertete weitere Kandidaten (noch nicht endgültig aufgenommen)**
+
+Quellen: v5 Z. 189.
+
+| Begriff | Arbeitsdefinition |
+|---|---|
+| Membran | Dünne Schicht zur Trennung zweier Bereiche |
 
 ### Filter (Altstand 30.11.2026)
 
@@ -5092,6 +5748,22 @@ Struktur zur selektiven Weiterleitung; Filter, Sieb. **Kandidat.**
 | Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
 |---|---|---|
 | Filter | Sieb | Selektiver Durchgang → mechanisches Sieb; Filter nicht generell porös. |
+
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Positiv bewertete weitere Kandidaten (noch nicht endgültig aufgenommen)**
+
+Quellen: v5 Z. 194.
+
+| Begriff | Arbeitsdefinition |
+|---|---|
+| Filter | Struktur zur selektiven Weiterleitung |
 
 ### Gefäß (Altstand 30.11.2026)
 
@@ -5198,6 +5870,22 @@ Mittel zur Übertragung eines mechanischen Impulses durch einen Schlag; Hammer, 
 |---|---|---|
 | Hammer | Schlagwerkzeug mit einem zur konzentrierten Stoßübertragung bestimmten Schlagkörper. | Handhammer; Vorschlaghammer, Klavierhammer, Hammerstein. Typisch Gewicht am Stab; Stiel nicht zwingend, sonst Ausschluss mechanischer Hammerformen. Axt und bloßes Pendel sind Grenzfälle (Schlagkörper vs. schneidende Kante bzw. Schwingfunktion). |
 
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Bestätigte schematische Definitionen konkreter Primitive**
+
+Quellen: v3 Z. 138; v5 Z. 176.
+
+| Begriff | Definierendes Merkmal |
+|---|---|
+| Hammer | Mittel zur Übertragung eines mechanischen Impulses durch einen Schlag |
+
 ### Anker (Altstand 30.11.2026)
 
 Element zur räumlichen Fixierung einer Struktur; Anker, Verankerung. **Kandidat.**
@@ -5211,6 +5899,22 @@ Element zur räumlichen Fixierung einer Struktur; Anker, Verankerung. **Kandidat
 | Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
 |---|---|---|
 | Anker | Element, das eine Struktur gegenüber einer tragenden Umgebung örtlich fixiert. | Schiffsanker; Erdanker, Wandanker, Verankerung eines Seils. Ein Bezugspunkt im Text ist eine übertragene Lesart, nicht automatisch materieller Anker. |
+
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Positiv bewertete weitere Kandidaten (noch nicht endgültig aufgenommen)**
+
+Quellen: v5 Z. 188.
+
+| Begriff | Arbeitsdefinition |
+|---|---|
+| Anker | Element zur räumlichen Fixierung einer Struktur |
 
 ### Haken (Altstand 30.11.2026)
 
@@ -5226,6 +5930,22 @@ Gekrümmtes Element zum Erfassen oder Festhalten; Haken, Haltehaken. **Kandidat.
 |---|---|---|
 | Haken | Gekrümmter oder abgewinkelter Fortsatz zum Erfassen, Einhängen oder Festhalten. | Kleiderhaken; Angelhaken, Kranhaken, Widerhaken (hook). Bloße Kurve ohne entsprechende Gestaltrolle genügt nicht. |
 
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Positiv bewertete weitere Kandidaten (noch nicht endgültig aufgenommen)**
+
+Quellen: v5 Z. 190.
+
+| Begriff | Arbeitsdefinition |
+|---|---|
+| Haken | Gekrümmtes Element zum Erfassen oder Festhalten |
+
 ### Keil (Altstand 30.11.2026)
 
 Sich verjüngender Körper zur Trennung oder Fixierung; Keil, Spaltkeil. **Kandidat.**
@@ -5239,6 +5959,22 @@ Sich verjüngender Körper zur Trennung oder Fixierung; Keil, Spaltkeil. **Kandi
 | Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
 |---|---|---|
 | Keil | Körper mit sich verjüngender Querschnittsform, der zwischen Flächen eindringt, trennt oder fixiert. | Spaltkeil; Türkeil, Keilform einer Schneide. Konischer Dorn ist verwandte, nicht identische Form. |
+
+#### Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Positiv bewertete weitere Kandidaten (noch nicht endgültig aufgenommen)**
+
+Quellen: v5 Z. 191.
+
+| Begriff | Arbeitsdefinition |
+|---|---|
+| Keil | Sich verjüngender Körper zur Trennung oder Fixierung |
 
 ### Griff / Henkel (Kandidat; Stand 07.12.2026)
 

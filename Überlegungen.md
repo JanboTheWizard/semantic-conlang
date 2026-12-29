@@ -616,3 +616,283 @@ In der zweiten Konstruktion soll die erste Informationseinheit den Referenten ch
 - Prüfen, ob ein sinnvoller Partner eines Primitivs eindeutig definiert werden kann oder ob mehrere logische Partner möglich sind.
 - Die Dimensionen so allgemein fassen, dass sie grundsätzlich auf jedes Primitiv angewandt werden können; ihre Anwendung muss nicht in jeder einzelnen Ausprägung sinnvoll sein.
 - Die Dimensionen zur Bedeutungserweiterung und zur Zusammenfassung bestehender Primitive nutzen, wo dies sinnvoll ist.
+
+## Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**II. Forschungsindex und offene Entscheidungen**
+
+Quellen: v3 Z. 152, 156–165; v5 Z. 214, 218–227.
+
+Dieser Abschnitt dokumentiert Vergleichsressourcen, keine zusätzlichen Sprachregeln.
+
+| Fragestellung | Fachbegriffe / Quellen |
+|---|---|
+| Semantische Kerne, Redundanz und weite Bedeutung | semantische Unterspezifikation, schematische Bedeutung, lexikalische Typologie; [NSM](https://nsm-approach.net/), [Concepticon](https://concepticon.clld.org/), [CLICS](https://clics.clld.org/) |
+| Morphologische Paarungen | paradigmatische Struktur, nichtkonkatenative Morphologie, lexikalische Funktionen (Mel’čuk), Konverse, Komplementarität, Antonymie; [DiffVec](https://github.com/ivri/DiffVec) |
+| Allgemeine Regel für `~` | boundedness, Zählbarkeit, Quantisierung, Skalen- und Pfadsemantik, semantische Rollen; Realisierungsfeld als bestätigter Arbeitsbegriff, keine fertige Definition |
+| Tätigkeit und Mittel | Ereignisstruktur, Frame-Semantik, Instrument/Means; [FrameNet](https://berkeleyfn.framenetbr.ufjf.br/) |
+| Konkreta und definierende Merkmale | Pustejovsky, *The Generative Lexicon* (1995), Qualia-Struktur: formal, constitutive, telic, agentive. Natural/artifact kinds als Vergleich, keine verbindliche Klassifikation. |
+| Wertende und wertneutrale Relationen | Gradsemantik, Skalen, Maßphrasen; `/` und `¬` auseinanderhalten |
+| Grammatik | Prädikat-Argument-Struktur, Wortartflexibilität, Kompositionalität, semantische Graphen/AMR, Diskursrepräsentationstheorie; Lojban, Toki Pona, Ithkuil als Teilbenchmarks |
+| Referenz | Anapher, Koreferenz, Diskursdeixis, Geltungsbereich, Diskurssalienz; [Lojban CLL 6.13](https://la-lojban.github.io/uncll/uncll-1.2.14/xhtml_section_chunks/section-pro-sumti.html), [CLL 7.6](https://la-lojban.github.io/uncll/uncll-1.2.14/xhtml_section_chunks/section-ri-gohi-series.html), [Gordon, Grosz & Gilliom (1993)](https://doi.org/10.1207/s15516709cog1703_1) |
+| Allgemeinheit | Habitualität, Generizität, Episodizität, Ereignisquantifikation; Carlson, [Habitual and Generic Aspect](https://academic.oup.com/edited-volume/38635/chapter-abstract/335339637) |
+| Gesprochene Realisierung | grammatischer Ton, Prosodie, morphologische und lexikalische Ökonomie; konkrete Phonetik später |
+
+**II. Forschungsindex und offene Entscheidungen**
+
+**Ergänzender Forschungsbezug: Auslassung und Komplementation**
+
+Quellen: v5 Z. 231–232.
+
+- Japanisch: Nullanapher / Argumentauslassung, Diskurskontinuität und Wiederaufnahme von Referenten. Als Benchmark für verständliche Auslassung bei bereits identifizierbaren Referenten; keine Übernahme japanischer Grammatik als Regel. [Discourse Coherence and Shifting Centers in Japanese Texts](https://academic.oup.com/book/48170/chapter-abstract/421388399); [Exploration into a new understanding of zero anaphora in Japanese everyday talk](https://benjamins.com/catalog/pbns.315.03ono).
+
+- Komplementation: ganze Sachverhalte können als Spezifikation C eingebettet werden; Geltungsbereich und Behauptungsstatus unterscheiden. Kompositionalität, Ellipse, Frequenzeffekte und Sprachökonomie sind Benchmarks für die spätere Abkürzungsbildung.
+
+**II. Forschungsindex und offene Entscheidungen**
+
+**Relationsdaten und Methoden**
+
+Quellen: v3 Z. 169–172; v5 Z. 236–239.
+
+- [WordNet](https://wordnet.princeton.edu/), [GermaNet](https://uni-tuebingen.de/germanet), [ConceptNet](https://conceptnet.io/): explizite lexikalische Beziehungen.
+
+- [DiffVec / Vylomova et al. 2016](https://aclanthology.org/P16-1158/): 12.458 gerichtete Wortpaare, 15 Relationstypen, Code zur Berechnung von Differenzvektoren. [SemEval-2012 Task 2](https://aclanthology.org/S12-1047/): Bewertungen der Prototypikalität von Paaren für 79 Relationen.
+
+- [BATS](https://vecto.space/projects/BATS/), [MATS](https://github.com/ATILF-UMR7118/MATS), [MultiLexBATS](https://github.com/nexuslinguarum/MultiLexBATS): Analogie- und Relationsdatensätze; MATS umfasst sechs Sprachen einschließlich Deutsch, MultiLexBATS 15 Sprachen.
+
+- [RelBERT (Ushio et al. 2021)](https://aclanthology.org/2021.emnlp-main.712/), [Code und vorberechnete Paarvektoren](https://github.com/asahi417/relbert): Relationsembeddings für geordnete Wortpaare, keine garantierte Translation im Wortvektorraum. [fastText](https://fasttext.cc/docs/en/crawl-vectors): Wortembeddings für additive Differenzvektoren. Beide sind Forschungswerkzeuge, keine Definitionen von `~` oder `¬`.
+
+**II. Forschungsindex und offene Entscheidungen**
+
+**Noch zu entscheiden**
+
+Quellen: v3 Z. 176; v5 Z. 252.
+
+- Einheitliche intuitive Definition der beiden Ableitungsachsen, vollständige Abdeckung der Wortfamilien ohne unbrauchbare Varianten; Temperaturfamilie als Test.
+
+Quellen: v5 Z. 253.
+
+- Rollenbezogene oder positionsbezogene Rückbezüge (insbesondere `<` als möglicher Rückbezug auf den unmittelbar vorausgehenden Begriff), Bezugsrahmen bei Verschachtelung, Bezug auf eine ganze Konstruktion versus einzelne Glieder; ursprüngliche und bestätigte Beispiele unverändert aufbewahren.
+
+Quellen: v3 Z. 178–179; v5 Z. 254–255.
+
+- Habitualität: Primitiv oder grammatische Markierung; Allgemeinheit und zeitliche Spezifikation.
+
+- Welche Klassifikation der Konkreta tatsächlich zur Definition und Wortbildung beiträgt.
+
+Quellen: v5 Z. 256.
+
+- Übersetzungsbasierter Ausbau des Inventars, Prüfung der Redundanz und sprachübergreifende Validierung. Vektorauswertung bisher nicht durchgeführt.
+
+Quellen: v3 Z. 177, 180.
+
+- Rollenbezogene Rückbezüge, Bezugsrahmen bei Verschachtelung, Bezug auf eine ganze Konstruktion versus einzelne Glieder; ursprüngliche Beispiele unverändert aufbewahren.
+
+- Vollständige Sammlung semantischer Kerne, Prüfung der Redundanz und sprachübergreifende Validierung. Vektorauswertung bisher nicht durchgeführt.
+
+**II. Forschung, Benchmarks und offene Entscheidungen**
+
+**5. Fachbegriffe und Vergleichsmodelle**
+
+Quellen: Kopie Z. 128–142.
+
+| Eigener Ansatz | Fachbegriff / Vergleich | Was modular genutzt werden kann |
+|---|---|---|
+| Wenige bedeutungstragende Grundeinheiten | Natural Semantic Metalanguage (NSM), semantische Primitive und semantische Moleküle | Reduktive Paraphrasen und Vergleichsinventar; universelle Unzerlegbarkeit ist eine stärkere These als hier nötig |
+| Weiter, klar definierter gemeinsamer Kern | lexikalische Unterspezifikation, schematische Bedeutung, Invarianz, semantische Generalisierung | gemeinsame Bedeutung verschiedener Lesarten; explizite Ausschlusskriterien |
+| Sprachübergreifende Wortbedeutungen | lexikalische Typologie, Kolexifikation, semantische Karten | CLICS und Concepticon; empirische Kandidatengruppen |
+| Paarbildung und systematische Wortableitung | lexikalische Relationen, Konversen, Komplementarität, Antonymie, lexikalische Funktionen (Meaning–Text Theory) | standardisierte Relationen und Ableitungsoperationen statt ad-hoc-Wortpaare |
+| Diskret und kontinuierlich | boundedness, Zählbarkeit, Quantisierung, Kumulativität, Skalen- und Pfadsemantik | konkrete formale Kriterien für Teilbereiche; kein einzelner etablierter Operator deckt alle bisherigen Paarungen ab |
+| Tätigkeit und Zustand | Aktionsart, Ereignisstruktur; Vendler, 1957 | statisch/dynamisch, Dauer, Endpunkt als getrennte Merkmale |
+| Tätigkeit und Mittel | Frame-Semantik, semantische Rollen, Instrument, Means, Manner; lexikalische Funktionen | dieselbe Ereignisstruktur aus unterschiedlichen Rollen betrachten |
+| Zweckdefinierte Konkreta | Generative Lexicon, Qualia-Struktur; funktionale / artifizielle Typen | systematische Definition über Kategorie, Teile, Funktion, Entstehung |
+| Allgemeine Bewertung vs. genauer Wert | Gradsemantik, positive Form, Gradargument, Maßphrasen, Vergleichsstandard | `A_B` als Bewertung relativ zu einer Norm und `A_B:C` als Messwert |
+| `A_B:C` | Prädikat-Argument-Struktur, binäre Relation, semantische Graphen, AMR | Darstellung von Relationen und wiederverwendeten Knoten; AMR ist Repräsentationsformat, keine gesprochene Sprache |
+| Rückbezüge | Anapher, Koreferenz, Diskursdeixis, Reifikation, DRT | Objekte, Ereignisse und Aussagen separat referenzieren; Zugänglichkeit in Negation/Modalität |
+| Flexible Makroreihenfolge | markierte grammatische Rollen, freie Wortstellung, Informationsstruktur | untersuchen, welche lokale Reihenfolge und Gruppengrenzen nötig sind |
+| Einsilbige Varianten | nichtkonkatenative Morphologie, Lautalternation, Paradigma | feste Form-Bedeutungs-Zuordnung; Analogie zu Wurzel-Muster-Systemen, keine Gleichsetzung |
+| Grammatische Tongebung | grammatischer Ton, Prosodie, Intonation | Ton als grammatischer Marker; Abgrenzung von Satzfokus, Frage und Emotion |
+| Plansprachen | Toki Pona, Lojban, Ithkuil, philosophische/apriorische Sprachen | kleines Lexikon, relationale Syntax und Referenzen, systematische morphologische Kodierung; jeweils Teilbenchmark |
+
+**II. Forschung, Benchmarks und offene Entscheidungen**
+
+**6. Tätigkeit und Mittel; allgemeine Regel für `~`**
+
+Quellen: Kopie Z. 150, 152.
+
+Vorläufige Hypothese: `A` profiliert eine bestimmte Ausprägung oder einen bestimmten Bezugspunkt; `~A` profiliert das dazugehörige Feld bzw. den Zusammenhang, in dem diese Ausprägung lokalisiert, entwickelt oder realisiert wird. Das ist eine Forschungsheuristik, keine festgelegte Definition. Bei Tätigkeit/Mittel ist der Wechsel zusätzlich ein Rollenwechsel von WAS zu WOMIT/WODURCH. Bei Meinung/Gefühl ist die Zuordnung nicht automatisch ableitbar; Gefühle können spezifisch sein und Meinungen diffus. Bei Wahrheit/Information ist eine Menge diskreter Fakten kein mathematisches Kontinuum. Die übergeordnete Regel darf deshalb nicht nur mathematische Kontinuität verlangen.
+
+Prüfverfahren: zu jedem Kandidaten Kern, Partner, Art der Entgrenzung, gemeinsame Semantik, Satzbeispiele und Gegenbeispiele erfassen. Blinde Vorhersage des Partners durch unabhängige Testpersonen prüfen. Eine allgemeine Regel, die mehrere gleich plausible Partner zulässt, reicht allein für intuitives Lernen noch nicht. Gegebenenfalls wenige ausdrücklich definierte Untertypen eines einheitlichen Ableitungsprinzips untersuchen. Keine neue verbindliche Wortfamilie festgelegt.
+
+**II. Forschung, Benchmarks und offene Entscheidungen**
+
+**6. Tätigkeit und Mittel; allgemeine Regel für `~`**
+
+**Weitere besonders relevante Theorie: Meaning–Text Theory**
+
+Quellen: Kopie Z. 156.
+
+Igor Mel’čuks lexikalische Funktionen bilden eine Bedeutung systematisch auf sprachspezifische lexikalische Ausdrücke ab. Beispiele: `Magn` (Intensivierung), `Anti` (Gegensatz), `Conv` (Konversion), `Incep`/`Fin`/`Cont` (Beginn/Ende/Fortdauer), `Real` (typische Realisierung einer Funktion). Diese Funktionen sind ein guter Katalog von möglichen Ableitungsachsen. Sie liefern je nach Sprache unterschiedliche Wörter oder Wendungen und sind keine universell einsilbigen, totalen Operatoren. Besonders relevant: Unterschied zwischen paradigmatischen Beziehungen (Wortvarianten) und syntagmatischen Beziehungen (typische Kombinationen im Satz).
+
+**II. Forschung, Benchmarks und offene Entscheidungen**
+
+**7. Pustejovsky: The Generative Lexicon**
+
+Quellen: Kopie Z. 160, 164–167, 169, 171.
+
+James Pustejovsky (1995) modelliert Lexikoneinträge u. a. durch Argumentstruktur, Ereignisstruktur, Qualia-Struktur und Typstruktur. Die vier Qualia-Rollen lassen sich als unabhängig betrachtete Beschreibungsdimensionen nutzen:
+
+| Rolle | Frage | Beispiel Gitarre | Beispiel Netz |
+|---|---|---|---|
+| Formal | Was ist es, welche Art/Form? | Instrument, bestimmter Gegenstand | verbundene Struktur |
+| Constitutive | Woraus besteht es? Welche Teile? | Saiten, Korpus | Knoten, Verbindungen |
+| Telic | Wozu dient es? | Musik erzeugen | auffangen oder verbinden, je nach Typ |
+| Agentive | Wie entstand es? | Herstellung | Knüpfen, Wachstum, Aufbau |
+
+Die Weiterentwicklung bei Pustejovsky/Jezek unterscheidet natürliche Typen (vor allem formale und konstitutive Rollen) und artifizielle Typen (zusätzlich Funktion bzw. Entstehung). Das ähnelt der Klassifikation natürlich/teleonomisch. Unterschied: Ein natürliches Objekt kann in einer konkreten Benutzung ein Mittel sein; ein hergestelltes Objekt kann gerade rein strukturell beschrieben werden. Deshalb ist zu prüfen, ob die Kategorien auf semantische Definitionen, Betrachtungsweisen oder reale Objekte angewendet werden.
+
+Ein weiterer Nutzen: typabhängige Bedeutungsverschiebung (type coercion), etwa „ein Buch beginnen“ als Lesen oder Schreiben; der Satzkontext aktiviert mögliche Ereignisse. Für diese Plansprache ist zu entscheiden, welche solche Informationen durch Grammatik eindeutig kodiert werden und welche lediglich erschlossen werden dürfen. Die vier Qualia-Rollen müssen nicht als vier neue Primitive eingeführt werden; vorhandene Begriffe für Konfiguration, Inhalt/Teil, Mittel/Ziel und Ursache/Beginn sind auf Abdeckung zu prüfen.
+
+**II. Forschung, Benchmarks und offene Entscheidungen**
+
+**8. Lojban: Referenzmechanismen als Benchmark**
+
+Quellen: Kopie Z. 175, 179–190, 192.
+
+Lojban unterscheidet Argumentausdrücke (*sumti*) und Prädikationen (*bridi*). Die Referenzgrammatik, Kapitel 7, enthält mehrere getrennte Mechanismen:
+
+| Form | Funktion |
+|---|---|
+| `ri` | Rückbezug auf den letzten geeigneten abgeschlossenen Argumentausdruck |
+| `ra`, `ru` | weniger präzise frühere bzw. weiter zurückliegende Argumentreferenz |
+| `ri xi n` (n als Zahlwort) | nummerierter Rückbezug auf frühere Argumentausdrücke |
+| `go'i`, `go'e` | Wiederaufnahme der letzten bzw. vorletzten Prädikation mit ihren Argumenten, soweit nicht überschrieben |
+| `go'a`, `go'u` | weiter zurückliegende Prädikationen |
+| `goi` + `ko'a`, `ko'e`, `ko'i` usw. | explizite Zuweisung eines Argumentreferenten an ein wiederverwendbares Pronomen; bis Neuzuweisung oder Aufhebung gültig |
+| `cei` + `broda` usw. | explizite Benennung einer Prädikatsform; nicht automatisch ein Ereignisreferent |
+| `di'u` | vorherige Äußerung als sprachliches Objekt |
+| `la'e di'u` | Bezug auf das Gemeinte / den Referenten der vorherigen Äußerung |
+| `vo'a` usw. | Rückbezug auf Argumentpositionen innerhalb derselben Prädikation |
+| `ke'a` | Referent, der durch einen Relativsatz näher bestimmt wird |
+| `zo'e` | kontextuell erschließbares, nicht ausdrücklich angegebenes Argument |
+
+Wichtig: `go'i` wiederholt eine Prädikation; um ein Ereignis als Argument zu verwenden, braucht man in Lojban eine geeignete Abstraktion oder Referenzkonstruktion. Das unterscheidet sich von `Dies` in der Plansprache.
+
+**II. Forschung, Benchmarks und offene Entscheidungen**
+
+**8. Lojban: Referenzmechanismen als Benchmark**
+
+**Übertragbares Minimalmodell (Vorschlag, keine Entscheidung)**
+
+Quellen: Kopie Z. 196–198, 200–205, 207, 209.
+
+- Lokaler Rückbezug: vorhandene `<`-Familie für abgeschlossene Begriffe. Zähleinheit eindeutig festlegen (keine bloße Silbenzählung).
+
+- Konstruktionsreferenz: `Dies` für das letzte abgeschlossene Relationsgefüge; klären, ob Sachverhalt, Aussageinhalt oder Äußerung gemeint ist.
+
+- Dauerhafte Referenz: wenige frei belegbare einsilbige Referenzmarker für Gesprächsobjekte und Konstruktionen, ähnlich `goi/ko'a`. Nummern in der folgenden Darstellung sind Metanotation, keine neuen Sprachzeichen.
+
+```text
+[1] Ich_¬~Beginn:Schule
+[2] [1]_Mittel:Beine
+[3] Fahrrad_Zustand:¬Qualität
+[2]_¬Folge:[3]
+```
+
+Das kaputte Fahrrad erklärt die Wahl des Mittels. Bezieht man dieselbe Ursache auf [1], erklärt sie die Bewegung zur Schule. Die Möglichkeit, Referenzen explizit zu markieren, muss mit dem Wunsch nach leichter gesprochener Sprache vereinbar bleiben.
+
+Offene Tests: Referenz auf Gruppen, mehrere Ereignisse, verschachtelte Relationen; Geltungsbereich von Negation, Wunsch, Frage, Bedingung und Quantoren. `Ich_Wunsch:Regen` ist bereits unproblematisch, wenn Regen als Begriff lediglich das Wunschobjekt spezifiziert. Bei Wunsch nach einer komplexen Aussage ist zu prüfen, wie diese als Inhalt gekennzeichnet wird, ohne sie als Tatsache zu behaupten. Ein Wunsch nach Regen behauptet Regen nicht; „Regen“ im Wunsch muss dennoch referenzierbar bleiben.
+
+**II. Forschung, Benchmarks und offene Entscheidungen**
+
+**10. Datenbanken und Zugriff**
+
+Quellen: Kopie Z. 221–227, 229.
+
+| Ressource | Zugriff | Verwendung | Grenzen |
+|---|---|---|---|
+| CLICS⁴ | öffentliche Weboberfläche, CLDF-Download/GitHub, ca. 108 MB komprimiertes Release-Archiv (Zenodo) | sprachübergreifende Kolexifikationen und semantische Karten | gemeinsame Wortform beweist keinen gemeinsamen invarianten Kern oder Ableitungsrichtung; Sprachfamilien und Regionen gewichten |
+| Concepticon | öffentliche Konzeptlisten und Datensatz | sprachunabhängigere Vergleichs-IDs, Kandidateninventar | Konzepte sind Vergleichseinheiten, keine bewiesenen Universalprimitive |
+| FrameNet | öffentliche Berichte, XML-Download, Python/NLTK | Frames und Rollen, insbesondere Handlungen/Mittel | englische Ausgangsdaten, viele detaillierte Rollen; Auswahl und Generalisierung nötig |
+| WordNet | öffentlicher Browser, NLTK | Synsets, Antonyme, Hypernyme, Meronyme, Ableitungen | englische Lexikalisierung; keine universelle ~-Funktion |
+| GermaNet | Website, Lizenzbedingungen prüfen | deutsche Bedeutungsnetze | Vollzugriff abhängig von Lizenz |
+| ConceptNet | öffentliche Website/Daten nach Verfügbarkeit | Alltagsrelationen, Zweck, Teil, Ursache | heterogene Datenqualität |
+| fastText | vortrainierte Modelle für 157 Sprachen, separat ausgerichtete Vektoren für 44 Sprachen | empirische Suche nach semantischen Richtungen | statische Wortvektoren vermischen Lesarten und erfassen auch Antonyme als ähnlich |
+
+Webzugriff auf die öffentlichen Dokumentationen und einzelne Onlineeinträge ist möglich. Die vollständigen Datensätze sind in dieser Sitzung nicht eingelesen worden; keine systematische CLICS-Abfrage, FrameNet-Auswertung oder Vektorrechnung behauptet. Für reproduzierbare Massenanalysen werden lokal ausgeführte Skripte oder eine geeignete Rechenumgebung mit bereitgestellten Dateien benötigt. Keine Modellneuschulung erforderlich.
+
+**II. Forschung, Benchmarks und offene Entscheidungen**
+
+**11. Experiment: natürliche semantische Paare mit Embeddings**
+
+Quellen: Kopie Z. 233, 235–242, 244.
+
+Ziel: prüfen, ob ein Operator als wiederkehrende Richtung im semantischen Raum approximierbar ist; neue Kandidaten vorschlagen und systematische Abweichungen entdecken.
+
+1. Eine Tabelle mit 20–50 möglichst gut bestätigten Paaren anlegen (die Anzahl ist ein Ziel für später, keine Voraussetzung für einen ersten explorativen Test). Pro Begriff eine definierte Lesart, mehrere kurze Glossen und Satzbeispiele. Auch Gegenbeispiele und andere Achsen aufnehmen: Konversion, Polarität, Teil/Ganzes, Realisierung, Punkt/Bereich, bestimmt/diffus.
+
+2. Für erste Tests vortrainierte deutsche und englische Vektoren nutzen. Wortvektoren normalisieren; mehrdeutige Übersetzungen getrennt behandeln. Optionale zweite Methode: mehrsprachige Satz-/Definitions-Embeddings als sinnbezogene Vergleichsbasis. Diese sind ebenfalls kein Garant für semantische Relationen.
+
+3. Für jedes Paar die Differenz `d_i = v(~A_i) - v(A_i)` berechnen. Richtungskohärenz über paarweise Kosinusähnlichkeiten und Länge der mittleren normalisierten Richtung messen. Mit zufälligen, frequenz- und wortartähnlichen sowie semantisch nahen Kontrollpaaren vergleichen.
+
+4. Leave-one-pair-out: aus allen übrigen Paaren die mittlere Richtung bestimmen. Für ein zurückgehaltenes A nach `v(A) + mean(d_train)` passende Kandidaten suchen. Rang des bestätigten Partners, Top-k-Treffer und Verbesserung gegenüber bloßer Nachbarschaft zu A messen. Vektornormalisierung und Suchverfahren konstant halten.
+
+5. Bei inkohärenten Richtungen die Differenzvektoren clustern und prüfen, ob Gruppen mit bekannten Relationen (Ausdehnung, Realisierung, Grad) zusammenfallen. Keine nachträglichen Gruppen als Beleg verkaufen; an zurückgehaltenen Paaren testen.
+
+6. Für die vier Varianten zusätzlich das semantische Quadrat testen: Stimmen die ~-Richtungen für A und ¬A überein? Stimmen die ¬-Richtungen für A und ~A überein? Eine lineare additive Repräsentation ist eine zusätzliche Modellhypothese, keine Voraussetzung der vom Autor festgelegten Kommutativität.
+
+7. Ergebnisse in mehreren Sprachen separat wiederholen; Vektoren nur mit geeigneter Ausrichtung direkt sprachübergreifend verrechnen. CLICS, WordNet und FrameNet zur inhaltlichen Validierung heranziehen.
+
+8. Kandidaten in realen `A_B:C`-Konstruktionen prüfen, redundante Kandidaten aussortieren und die verbliebenen durch Sprecher verschiedener Sprachen bewerten lassen.
+
+Rechenaufwand: CPU genügt. Ein erster Test mit einer reduzierten Vektordatei (50.000 Wörter × 300 Float32 ≈ 60 MB reine Matrix) ist klein. Vollständige 2-Millionen-Wort-Modelle können allein rund 2,4 GB reine Vektormatrix benötigen; Download-, Textdatei- und Indexgrößen weichen ab. Vokabular selektiv laden; für die Paaranalyse reichen zunächst wenige hundert bis tausend Wörter. Für offene Kandidatensuche ein größeres Vokabular verwenden. Python mit NumPy/Gensim, optional pandas und scikit-learn. Keine GPU und kein eigenes Training notwendig. Ergebnisse dieses Experiments liegen noch nicht vor.
+
+**II. Forschung, Benchmarks und offene Entscheidungen**
+
+**12. Inventar und Benchmarkplan**
+
+Quellen: Kopie Z. 248, 250–251, 253, 255.
+
+Zwei miteinander verknüpfte Tabellen sind vorzusehen:
+
+- Wortwurzelmatrix: Familien-ID, semantischer Bereich, A, ¬A, ~A, ¬~A, Status, dokumentierte Ableitungsregel, Abdeckungsprüfung.
+
+- Bedeutungsregister: Varianten-ID, definitorischer Kern, notwendige/ausgeschlossene Eigenschaften, sprachspezifische Übersetzungen, Beispiele als A/B/C, Kontrast zu anderen Primitiven, CLICS/Concepticon/FrameNet/WordNet-Verweise, offene Fragen.
+
+Redundanz praktisch testen: vollständig durch andere Primitive formulierbar? Falls ja, liefert eine eigene Silbe einen erheblichen Vorteil für häufige Aussagen, oder bleibt sie entbehrlich? Diese Ausnahme zur strikten Minimalität ist ein offener Vorschlag und keine bestätigte Regel. Ein Primitiv im Projekt ist eine bewusst gewählte lexikalische Basiseinheit; NSM behauptet dagegen semantische Unzerlegbarkeit. Beide Ziele sind zu unterscheiden.
+
+Benchmarks: Übersetzbarkeit häufiger Alltagsaussagen, Zahl der benötigten Silben, eindeutige Rollen- und Referenzzuordnung, Vorhersagbarkeit der Wortfamilien, Verwechslungen benachbarter Varianten, Lernaufwand und Verständlichkeit bei Sprechern verschiedener Sprachen. Die Universalität eines Konzepts garantiert keine universell leichte Aussprache oder intuitive Lautzuordnung. Diese Fragen erst in der späteren phonetischen Phase testen.
+
+**II. Forschung, Benchmarks und offene Entscheidungen**
+
+**13. Literatur und Ressourcen**
+
+Quellen: Kopie Z. 259–270, 272.
+
+- Goddard/Wierzbicka, Natural Semantic Metalanguage; Überblick [Word Meaning, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/archives/win2024/entries/word-meaning/); [Concepticon](https://concepticon.clld.org/).
+
+- François, A. (2008), [Semantic maps and the typology of colexification](https://benjamins.com/catalog/slcs.106.09fra); [CLICS⁴](https://clics.clld.org/), [Daten](https://github.com/clics/clics4), [Release](https://zenodo.org/records/19608447).
+
+- Fillmore, Frame Semantics; [FrameNet-Daten](https://berkeleyfn.framenetbr.ufjf.br/framenet_data), [NLTK FrameNet](https://www.nltk.org/howto/framenet).
+
+- Mel’čuk, Meaning–Text Theory; [Überblick](https://journals.rudn.ru/linguistics/article/view/32948/en_US), [Lexical Functions](https://www.benjamins.com/catalog/lis.36.app).
+
+- Vendler, Z. (1957), Verbs and Times; Überblick [Tense and Aspect](https://plato.sydney.edu.au/entries/tense-aspect/).
+
+- Pustejovsky, J. (1995), The Generative Lexicon, MIT Press; [bibliografischer Eintrag](https://books.google.com/books/about/The_Generative_Lexicon.html?id=p2GJBNpBVg4C); Pustejovsky/Jezek (2008), [Type and context](https://allegatifac.unipv.it/elisabettajezek/file/PustejovskyJezek2008IJL.pdf).
+
+- Cowan, J., The Complete Lojban Language, [Kapitel 7: Pro-sumti and pro-bridi](https://www.lojban.org/publications/reference_grammar/chapter7.html); [neuere Webfassung](https://la-lojban.github.io/uncll/uncll-1.2.14/xhtml_section_chunks/section-ri-gohi-series.html).
+
+- Kamp/Reyle, Discourse Representation Theory; [Überblick](https://plato.stanford.edu/entries/discourse-representation-theory/); [AMR](https://amr.isi.edu/).
+
+- Kennedy, Gradsemantik; [Measure phrases](https://semantics.uchicago.edu/kennedy/docs/kl07-measure.pdf); [The Grammar of Degree: Gradability Across Languages](https://doi.org/10.1146/annurev-linguistics-011718-012009).
+
+- [Princeton WordNet](https://wordnet.princeton.edu/), [NLTK WordNet](https://www.nltk.org/howto/wordnet), [GermaNet](https://uni-tuebingen.de/germanet), [ConceptNet](https://conceptnet.io/).
+
+- Mikolov et al. (2013), word2vec; [fastText 157 Sprachen](https://fasttext.cc/docs/en/crawl-vectors), [aligned vectors](https://fasttext.cc/docs/en/aligned-vectors); [Survey zu Wortbedeutungsrepräsentation und Embeddings](https://doi.org/10.1162/coli_a_00474).
+
+- Teilbenchmarks: [Toki Pona](https://tokipona.org/), [Lojban](https://www.lojban.org/), [Ithkuil](https://ithkuil.net/).
+
+Quellenhinweis: Literaturangaben dienen als Ausgangspunkt für die weitere Arbeit. Die verlinkten öffentlichen Beschreibungen von CLICS, FrameNet, Lojban, Gradsemantik, Meaning–Text Theory, Generative Lexicon und Embeddings wurden für dieses Konzept recherchiert; keine vollständige Auswertung der jeweiligen Daten oder Monographien. Die übrigen Fachbegriffe und Benchmarks stammen aus der bisherigen Diskussion und sind noch vertieft zu prüfen.

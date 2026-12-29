@@ -542,3 +542,238 @@ Beim Kundenbeispiel fehlt noch „nachträglich“. Beim Schlafbeispiel können 
 - Neue Kandidaten anhand konkreter Übersetzungen entwickeln, tatsächliche Wortverwendungen vergleichen, möglichst allgemeine Definitionen und passende Referenzlesarten/Synonyme angeben. Für A, B und C unterschiedliche sinnvolle Anwendungen testen, bei skalaren Bedeutungen auch wertende und neutrale Verwendungen. Keine fehlende Lesart erfinden.
 - Bei Entwicklungsdurchläufen neue Kandidaten fortlaufend ergänzen und in folgenden Übersetzungen verwenden. Ungelöste Fälle kennzeichnen. Bestehende bestätigte Definitionen und Regeln nicht eigenmächtig ändern.
 - Nur tatsächlich vereinbarte Festlegungen dokumentieren; offene Autorenideen getrennt festhalten. Keine unnötigen Wiederholungen und keine ungefragten spekulativen Erweiterungen.
+
+## Sprachsystem – Quellenstand 26.11.2026
+
+Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**1. Ziel und Lexikon**
+
+Quellen: v5 Z. 9.
+
+**Verbindliche Entwicklungsregel:** Die Sprache zunächst so simpel wie möglich und so umständlich wie nötig aufbauen. Erst wiederkehrende, häufige Konstruktionen anhand von Beispielen erkennen und anschließend gezielt abkürzen, um das Sprechen zu erleichtern. Vorab nur Abkürzungen einführen, deren Nutzen und Bedeutung hinreichend sicher sind.
+
+Quellen: Kopie Z. 9–11, 15; v3 Z. 9–11, 15; v5 Z. 11–13, 17.
+
+- Eine tatsächlich gesprochene und leicht erlernbare Sprache, möglichst unabhängig von der Muttersprache der Lernenden.
+
+- Jedes Primitiv hat eine einsilbige Form und trägt einen semantischen Kern. Ziel ist ein möglichst redundanzarmes Inventar klar abgegrenzter, jeweils weiter semantischer Felder.
+
+- Der grammatische Kontext und das Ergänzen von Auslassungen bestimmen die konkrete Lesart. Zusätzliche situative Informationen können einen Referenten identifizieren, ohne dadurch Teil des ausdrücklich Gesagten zu werden. Beispiel: „Die Person da drüben trägt einen Hut“ kann eine alte Frau meinen; ihr Alter und Geschlecht sind keine Bestandteile der Aussage.
+
+- Phonetik erst nach Erarbeitung und Katalogisierung der Primitive. Ableitungen sollen durch Lautvariation innerhalb einer Silbe realisiert werden; die konkrete Lautzuordnung steht noch aus.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**1. Ziel und Lexikon**
+
+**Lexikalische und morphologische Ökonomie (Autorpräzisierung)**
+
+Quellen: v3 Z. 19–20; v5 Z. 21–22.
+
+- Möglichst viel über einzelne Primitive ausdrücken; universell einsetzbare Konzepte wie Intensität und Fortdauer sollen als eigenständige Primitive geprüft werden. Möglichst wenige zusätzliche morphologische Achsen: Jede reservierte Lautalternation schränkt die unabhängige Belegung des Silbenraums ein. Umgekehrt dürfen häufige Gegenformen und Ableitungen keine langen Ketten aus zusätzlichen Primitiven und Rückbezügen verlangen. Gesprochene Natürlichkeit und leichte Erlernbarkeit haben Vorrang vor maximaler Formalisierung.
+
+- Das Ziel ist ein kleiner Lautbestand mit vielen unterscheidbaren einsilbigen Primitiven. Die Phonetik und die konkrete Lautzuordnung folgen erst nach der Katalogisierung. Keine feste Anzahl von Vokalen, Konsonanten oder Silbenformen beschlossen.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**2. Wortfamilien und Operatoren**
+
+Quellen: v5 Z. 27.
+
+Eine semantische Wortwurzel bezeichnet einen gemeinsamen Bedeutungsbereich. Die zugeordneten Varianten sollen gemeinsam die relevanten Bedeutungsspektren dieser Wurzel abdecken. Alle Primitive werden später in einer zentralen Matrix erfasst; zusätzlich erhält jede Variante eine eigene Bedeutungsbeschreibung mit möglichst vollständigem Bedeutungsregister (deutsche oder englische Referenzlesarten, Abgrenzungen und Anwendungsbeispiele). Semantische Kerne primär aus konkreten Übersetzungsaufgaben gewinnen, ihre Bedeutungsspektren durch Verwendung in unterschiedlichen Kontexten erweitern und Redundanzen prüfen; anschließend geeignete Paarungen erkennen (Arbeitsverfahren in Abschnitt 4). Das Register soll auch systematisch zeigen, welche Bedeutungen bereits durch andere Primitive oder Konstruktionen abgedeckt sind.
+
+Quellen: Kopie Z. 23, 25; v3 Z. 29, 31; v5 Z. 31, 33.
+
+| Grundform | Gegenform | kontinuierliche Form | kontinuierliche Gegenform |
+|---|---|---|---|
+| `A` | `¬A` | `~A` | `¬~A` |
+
+- Zu jedem Primitiv muss ein `~`-Partner existieren; ungenutzte Varianten sind unerwünscht.
+
+Quellen: v3 Z. 32–33; v5 Z. 34–35.
+
+- **Eigenständige Verwendbarkeit:** Jede morphologisch erzeugte Variante muss in der einfachen, nicht weiter spezifizierten Konstruktion `A_B` eine sinnvolle Aussage ergeben. `A_B:C` darf die Bedeutung spezifizieren, aber keine nutzlose ungebundene Variante erst nachträglich sinnvoll machen. Beispiel: Für `Es_~Temperatur` muss eine sinnvolle Lesart definiert werden. Sie ist noch offen.
+
+- „Realisierungsfeld“ findet der Autor als Arbeitsbegriff für `~` vielversprechend; die allgemeine Regel ist weiterhin nicht abgeschlossen.
+
+Quellen: Kopie Z. 26; v3 Z. 34; v5 Z. 36.
+
+- `~` soll einer allgemeinen, intuitiv erlernbaren Regel folgen. „Kontinuierlich“ umfasst auch Übergänge von diskret zu ausgedehnt, bestimmt zu diffus, einem einzelnen Fakt zu einem Informationszusammenhang und gegebenenfalls einer bestimmten Tätigkeit zu ihrem Mittel. Die exakte Regel bleibt offen.
+
+Quellen: v3 Z. 35; v5 Z. 37.
+
+- `¬` kennzeichnet eine semantische Gegenform (lexikalische Ableitung); diese kann auch eine Konverse sein. `/` negiert dagegen die grammatische Beziehung (Original, S. 2). Die beiden Operationen sind strikt zu unterscheiden. Konversen haben geringeren lexikalischen Mehrwert, da sie denselben Sachverhalt aus umgekehrter Perspektive darstellen. Wenn möglich sind semantisch ergiebigere Gegenformen zu wählen.
+
+Quellen: Kopie Z. 28–29; v3 Z. 36–37; v5 Z. 38–39.
+
+- `¬` und `~` sind kommutativ: `¬~A = ~¬A`. Die vier Varianten sind gleichwertige Versionen einer Silbe.
+
+- Weitere semantische Ableitungsachsen dürfen geprüft werden, etwa konkret/abstrakt oder positiv/negativ; ihre Zahl, Bedeutung und phonetische Realisierung sind noch nicht festgelegt.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+Quellen: Kopie Z. 64; v3 Z. 72; v5 Z. 75.
+
+Grundformen sind `A`, `A_B`, `A_B:C`. Die Wörter sind semantische Bausteine, deren grammatische Rolle durch ihre Position im jeweiligen Relationsgefüge und später durch Prosodie bestimmt wird. Eine feste globale Satzreihenfolge ist nicht geplant. Die konkreten Tonverläufe legt der Autor später fest.
+
+Quellen: v5 Z. 77.
+
+`Dies` verweist auf das vorangegangene Kompositum bzw. die vorangegangene Konstruktion. Rückbezüge auf einzelne Glieder bestehen bereits (`<`, `<<`, `<<<`, `&`). Die vollständigen Bindungsregeln für verschachtelte Konstruktionen werden noch erarbeitet. Zu prüfen ist insbesondere, ob die Rückbezüge feste Rollen A, B oder C adressieren können. Die folgenden vom Autor positiv bewerteten Beispiele geben lokale Lesarten vor; eine allgemeine Zeichenbelegung, insbesondere bei zweigliedrigen und verschachtelten Konstruktionen, ist weiterhin offen. Frei belegbare Referenzpronomen sind vorerst nicht erforderlich; kurze Referenzen, Wiederaufnahme und gegebenenfalls Auslassungen prüfen.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Bestätigte Konstruktionen und Rückbezüge**
+
+Quellen: v5 Z. 81, 85–89, 91, 93, 95, 97–100, 102, 104, 106–110, 112.
+
+Ausgangskonstruktion `Ich_Eigentum:Ring`:
+
+| Folgekonstruktion | Vom Autor bestätigte Lesart |
+|---|---|
+| `<_Gewicht` | Der Ring ist schwer. |
+
+`Ich_Eigentum:Ring <_Gewicht` = Ich habe einen schweren Ring / mein Ring ist schwer.
+
+`Ich_Eigentum:Ring <<<_Männlichkeit` = Ich bin der Eigentümer des Rings, mit ausdrücklich angegebener Männlichkeit. Die deutsche maskuline Bezeichnung kann diese Information implizieren; in der Plansprache wird sie nur bei Bedarf zusätzlich ausgedrückt. Keine obligatorische Geschlechtsmarkierung aus diesem Beispiel ableiten.
+
+Originalregeln (PDF S. 2), erneut vom Autor angesprochen:
+
+- `A_B_C` ist die Abkürzung für `A_B:A_C`.
+
+- `A_B &_C` steht für `A_B A_C` (A hat B und C).
+
+- `A_B <_C` steht für `A_B B_C`.
+
+- Das Original enthält auch `A_B C_&` = `A_B C_B` und nennt `<<` als Alternative zu `&`; allgemeine Regeln dieser Rückbezüge sind noch offen.
+
+Offener Testfall: `Ich_Gitarre <_Lautstärke`. Intuitiv bezieht sich `<` auf Gitarre. Der Autor schlägt vor zu prüfen, ob `<` immer auf den unmittelbar vorausgehenden Begriff verweist; diese Regel ist noch nicht endgültig festgelegt.
+
+Komplementation (bestätigte Beispiele):
+
+```text
+Ich_Wunsch:Du_Eigentum:Ring
+Ich_Wunsch:Ich_Eigentum:Ring
+Ich_Wunsch_Eigentum:Ring
+```
+
+Ich möchte, dass du einen Ring besitzt; ich möchte, dass ich einen Ring besitze; ich möchte einen Ring besitzen. Die dritte Konstruktion ist die Abkürzung der zweiten. Der Doppelpunkt kann eine vollständige Konstruktion als Spezifikation einbetten (deutsche Übersetzung gegebenenfalls „dass“). Der eingebettete Sachverhalt wird dadurch nicht selbst behauptet.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Episodische und allgemeine Aussagen**
+
+Quellen: v3 Z. 80; v5 Z. 118.
+
+Der Autor betont, dass ein Primitiv trotz fehlender fester Verbwortart intuitiv wie ein Prädikat verstanden werden kann: `Ich_Name:John` = ich heiße John. Name bleibt in anderen Rollen verwendbar. Ziel: intuitive gesprochene Sprache mit erlernbarer zugrunde liegender Logik.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Autorbeispiele**
+
+Quellen: v3 Z. 121–127; v5 Z. 159–165.
+
+```text
+Fahrrad_Zustand:¬Qualität
+Es_Temperatur
+Es/Temperatur
+Es_Temperatur:3 Grad
+```
+
+Defektes Fahrrad; es ist heiß; es ist kalt; es hat drei Grad. `¬Temperatur` ist ausdrücklich noch undefiniert, ebenso die unspezifizierte Lesart von `Es_~Temperatur` und die Gegenform `¬~Temperatur`. Im Original (S. 5) bezeichnet `~Temperatur` ein Temperaturintervall. Bei graduierbaren Dimensionen kann `A_B` eine wertende bzw. hohe Ausprägung und `A_B:C` eine neutrale Spezifikation ausdrücken.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**4. Arbeitsverfahren (verbindliche Autorpräzisierung)**
+
+Quellen: v5 Z. 199, 201–206, 208.
+
+**Primärer Ausgangspunkt sind konkrete Aussagen aus beliebigen Referenzsprachen und ihre Übersetzung.** Theoretische Inventarlisten und linguistische Datenbanken dienen als Hilfsmittel; sie bestimmen nicht den Bedarf an Primitiven.
+
+1. Beispielsätze in ihre kleinsten semantischen Atome zerlegen.
+
+2. Informationen, die für das Verständnis der beabsichtigten Aussage unnötig sind, weglassen oder optional spezifizierbar machen. Die vollständige Information muss bei Bedarf ausdrückbar bleiben.
+
+3. Die Aussage mit den vorhandenen Primitiven und vollständigen grammatischen Konstruktionen übersetzen. Daraus tatsächlich benötigte Primitive und grammatische Funktionen identifizieren.
+
+4. Dasselbe Primitiv gezielt in möglichst verschiedenen Kontexten erproben. Bedeutungen mutig in einem gemeinsamen, klar abgegrenzten semantischen Kern zusammenfassen, solange die intendierte Aussage eindeutig ausdrückbar bleibt. Auch tatsächliche Verwendungen eines Wortes in verschiedenen natürlichen Sprachen als Anhaltspunkte berücksichtigen.
+
+5. Neue Primitive bei nachgewiesenem Bedarf ergänzen; übermäßige Redundanz auch nachträglich bereinigen. Bedeutungsregister anhand der erprobten Verwendungen fortentwickeln und geeignete Paarungen erkennen.
+
+6. Häufige Konstruktionen anhand der Übersetzungen identifizieren und erst dann gezielt abkürzen. Phonetik und konkrete grammatische Prosodie nach der Katalogisierung festlegen.
+
+**Zielmaßstab:** Jede mögliche Aussage einer beliebigen Referenzsprache soll eindeutig und praktisch sprechbar abgebildet werden können. Eine optionale Zusatzinformation muss nicht in jeder Alltagsäußerung enthalten sein, darf aber nicht grundsätzlich unausdrückbar werden.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**2. Wortfamilien und Operatoren**
+
+Quellen: Kopie Z. 19; v3 Z. 25.
+
+Eine semantische Wortwurzel bezeichnet einen gemeinsamen Bedeutungsbereich. Die zugeordneten Varianten sollen gemeinsam die relevanten Bedeutungsspektren dieser Wurzel abdecken. Alle Primitive werden später in einer zentralen Matrix erfasst; zusätzlich erhält jede Variante eine eigene Bedeutungsbeschreibung mit deutschen Übersetzungsmöglichkeiten und Anwendungsbeispielen.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+Quellen: v3 Z. 74.
+
+`Dies` verweist auf das vorangegangene Kompositum bzw. die vorangegangene Konstruktion. Rückbezüge auf einzelne Glieder bestehen bereits (`<`, `<<`, `<<<`, `&`). Die vollständigen Bindungsregeln für verschachtelte Konstruktionen werden noch erarbeitet. Zu prüfen ist insbesondere, ob die Rückbezüge feste Rollen A, B oder C adressieren können. Es gibt noch keine bestätigte Zeichenbelegung dafür.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**4. Arbeitsreihenfolge**
+
+Quellen: Kopie Z. 116–120; v3 Z. 144–148.
+
+1. Semantische Kerne und Wortfamilien erfassen und abgrenzen.
+
+2. Allgemeine Ableitungsregeln entwickeln und an allen Familien testen.
+
+3. Grammatische Komposition, Rückbezüge, Geltungsbereiche und Auslassungen präzisieren.
+
+4. Sprachübergreifende Vergleichsdaten als Benchmark nutzen.
+
+5. Phonetik und grammatische Prosodie erst nach der Katalogisierung festlegen; anschließend Erlernbarkeit durch Sprecher verschiedener Muttersprachen testen.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**2. Wortfamilien und Operatoren**
+
+Quellen: Kopie Z. 27.
+
+- `¬` kennzeichnet eine semantische Gegenform; diese kann auch eine Konverse sein. Konversen haben geringeren lexikalischen Mehrwert, da sie denselben Sachverhalt aus umgekehrter Perspektive darstellen. Wenn möglich sind semantisch ergiebigere Gegenformen zu wählen.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+Quellen: Kopie Z. 66.
+
+`Dies` verweist auf das vorangegangene Kompositum bzw. die vorangegangene Konstruktion. Rückbezüge auf einzelne Glieder bestehen bereits (`<`, `<<`, `<<<`, `&`). Die vollständigen Bindungsregeln für verschachtelte Konstruktionen werden noch erarbeitet.
+
+**I. Bestätigte Festlegungen des Autors**
+
+**3. Grammatische Grundstruktur und Referenz**
+
+**Autorbeispiele**
+
+Quellen: Kopie Z. 107–112.
+
+```text
+Fahrrad_Zustand:¬Qualität
+Es_Temperatur
+Es_Temperatur:3 Grad
+```
+
+Defektes Fahrrad; es ist heiß; es hat drei Grad. Bei graduierbaren Dimensionen kann `A_B` eine wertende bzw. hohe Ausprägung und `A_B:C` eine neutrale Spezifikation ausdrücken.
