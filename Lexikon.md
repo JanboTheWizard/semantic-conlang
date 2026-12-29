@@ -795,6 +795,116 @@ Von den 53 unterschiedlichen untersuchten Begriffen sehe ich insbesondere bei fo
 
 Die übrigen Begriffe lassen sich zumindest semantisch auf vorhandene Kerne oder mögliche Komposita zurückführen. Einige Bestandteile sind noch Kandidaten, und die Satzkonstruktionen sind bislang nicht vollständig grammatisch validiert.
 
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quellen: `Sammlung/Sprache_Ergaenzungsdokument (1).md` und `Sammlung/Sprache_Ergaenzungsdokument.md`; Z. 1–612 sind identisch, Z. 615–690 stehen nur in der Fassung (1).
+
+Originalstatus und Abschnittsverweise gelten innerhalb dieses Quellenstands; die Übernahme ändert keine heutigen Arbeitsregeln.
+
+**Sprache – Ergänzende Festlegungen und Forschungsregister**
+
+**Aktualisierung 30.11.2026:** Abschnitt 9 enthält die neuesten verbindlichen Autorpräzisierungen und hat bei Konflikten Vorrang vor älteren Aussagen (insbesondere ist die Festlegung auf genau vier Formen und zwei Achsen überholt). Historische Festlegungen bleiben als Entwicklungsstand sichtbar.
+
+Stand: 27.11.2026
+
+Dieses Dokument sichert die Inhalte aus `ÜBERSICHT.pdf` (21 PDF-Seiten) und dem bisherigen Entwicklungsgespräch, die im zuletzt korrigierten Work-Paket `Sprache_Work_quellenbasiert.zip` fehlen oder dort bewusst nur in verkürzter Form stehen. Es ergänzt die vier Dateien, ersetzt sie jedoch nicht. Das Work-Paket bleibt unverändert. **Dieses Dokument ist keine Eingabe für den ersten Work-Durchlauf.**
+
+Statuskennzeichnung:
+- **Festlegung:** vom Autor ausdrücklich festgelegt oder bestätigt.
+- **Originalentwurf:** im handschriftlichen Notizbuch belegt; heutige Gültigkeit bzw. genaue Auslegung gegebenenfalls offen.
+- **Forschungsfrage / Prüfidee:** noch zu untersuchen; keine freigegebene Sprachregel.
+- **Referenz:** bereits besprochener externer Ansatz, der als Vergleich oder Werkzeug dienen kann.
+
+Quellenbasis: visuelle Durchsicht aller PDF-Seiten (bei Doppelseiten links/rechts), `UEBERSICHT_Transkript_korrigiert.md`, gesamter vorliegender Gesprächsverlauf und Abgleich mit den vier Dateien des korrigierten Work-Pakets. Frühere Konzept- und Forschungsdateien dienen ergänzend als Index. Kleine handschriftliche Zeichen, insbesondere bei den Konstruktionen auf S. 11, 14, 17–19, bleiben teilweise unsicher. Originalnotation wird dort dokumentiert, wo sie für die spätere Entwicklung relevant ist. Es erfolgt keine neue zeichengenaue Transkription. Literaturverweise werden aus der bisherigen Recherche übernommen; keine erneute externe Prüfung aller bibliographischen Einzelheiten und keine neuen Berechnungen.
+
+**1. Langfristiges Sprachkonzept**
+
+**1.2 Konkreta und Generalisierung**
+
+**Originalentwurf, S. 1:**
+
+```text
+Wörter
+├── Konkreta
+│   ├── natürlich
+│   │   ├── unbelebt (knu)
+│   │   └── belebt (knb)
+│   └── teleonomisch
+│       ├── unbelebt (ktu)
+│       └── belebt (ktb)
+└── Abstrakta
+    ├── physikalisch
+    └── logisch
+```
+
+**Autorpräzisierung:** Natürlich = von selbst entstanden (Stein, Himmel); teleonomisch = zweckbestimmt bzw. von Menschen erzeugt. Die Unterscheidung wird als mögliche, aber wenig aussichtsreiche Klassifikation behandelt; sie ist keine verbindliche Struktur des Lexikons. Zweck und Herkunft können auseinanderfallen (ein Stein als Werkzeug; ein Netz einer Spinne). Die Definition eines Kerns soll die tatsächlich erforderlichen Merkmale vollständig angeben; keine unnötigen, beliebig variablen Rollen vorsehen.
+
+Die positiv bewerteten Definitionen von Netz, Bein, Fenster, Hammer und weiteren konkreten Kernen stehen bereits im Work-Lexikon und werden hier nicht wiederholt. Die Generalisierung orientiert sich an tatsächlichem Sprachgebrauch. Beispiele aus dem Gespräch: Browserfenster, Tischbein, Betthimmel; biologische und nichtbiologische Nahrung (Holz für Feuer, Mobbing für Wut). Das sind Hinweise auf gemeinsame semantische Strukturen, keine abschließenden Beweise für die Grenzen des jeweiligen Primitivs.
+
+**2. Wortfamilien, morphologische Ökonomie und Lautsystem**
+
+**2.2 Semantische Deutung von `~`**
+
+| Wortfamilie | `A` | `¬A` | `~A` | `¬~A` |
+|---|---|---|---|---|
+| Raum/Zeit (S. 8) | Ort | Zeitpunkt | Strecke, Fläche, Volumen, Bereich | Dauer, Zeitintervall |
+| Orientierung (S. 7) | Beginn | Ende | Herkunft, Ursprung, Richtung, aus der man kommt | Zielrichtung, Ausrichtung |
+| Kausalität (S. 7) | Folge | Ursache | Entwicklungsrichtung | Ausgangszustand, Ursprung |
+| Tätigkeit (S. 7, 10) | Tätigkeit | Zustand | Mittel, Werkzeug, Realisierung | Eigenschaft; weitere Lesarten offen |
+| Quantität (S. 9–12) | Anzahl | Element | Größe, Menge, nichtphysische Intensität | Teil, Teilmenge |
+| Bewertung (S. 8) | Meinung | offen | Gefühl | offen |
+| Information (S. 8) | Wahrheit | Falschheit | Information, Wissen | Vermutung u. a.; Abgrenzung offen |
+| Temperatur (S. 5) | Temperatur | offen | Temperaturintervall | offen |
+| Referenz (S. 6–7) | Es | Fragebezug | Etwas | Nichts |
+
+Die Einzeldefinitionen sind im Work-Lexikon enthalten. Diese Matrix sichert ihren ursprünglichen Zusammenhang; sie ist keine abgeschlossene Systematik. Insbesondere die genaue Funktion von `¬~Tätigkeit` und `¬~Wahrheit` ist noch zu prüfen.
+
+**Autorbegründungen für `~`:**
+
+- Temperatur: Einzelwert → Intervall. Ort: Punkt → räumlicher Bereich.
+
+**3. Erweiterte Grammatik außerhalb des ersten Work-Durchlaufs**
+
+**3.3 Weitere bestätigte Autorbeispiele**
+
+Durchlässigkeit und Innenraum als eigenständige Primitive wurden abgelehnt: Durchlässigkeit soll sich über vorhandene Kerne ausdrücken lassen; räumliche Ausdehnung/Volumen sind bereits unter `~Ort` erfasst. Eine endgültige Konstruktion für Durchlässigkeit liegt nicht vor. Die separate enge Definition von Nahrung als Organismenversorgung und die redundante Einführung von Food/Fuel/Absorption usw. wurden ebenfalls verworfen. Die breitere Nahrungsdefinition steht als Kandidat im Work-Lexikon.
+
+**4. Weitere Inhalte des Notizbuchs, die im Work-Paket fehlen**
+
+Die folgenden Angaben sind **Originalentwürfe**, keine neu freigegebenen Regeln oder Work-Übersetzungen. Die deutschen Glossen und Formeln werden soweit lesbar aus dem korrigierten Transkript übernommen; dort stehen die vollständigen Seiten und Unsicherheitsvermerke.
+
+**4. Weitere Inhalte des Notizbuchs, die im Work-Paket fehlen**
+
+**4.1 Noch nicht als selbständige Work-Primitive geführte Ansätze (S. 11–12)**
+
+- S. 13–19 verwenden zusätzlich Situations-, Jemand-, Werkzeug- und Richtungsbezeichnungen. Nicht alle davon sind eigene definierte Primitive. Sie dürfen nicht ohne Prüfung als solche übernommen werden.
+
+**5. Weitere offene semantische Fragen**
+
+Diese Fragen ergeben sich aus dem PDF und den diskutierten Problemen; keine davon ist eine vorweggenommene Lösung:
+
+**9. Autorpräzisierungen und XY-Quellen – 30.11.2026**
+
+Dieser Abschnitt hat bei Konflikten Vorrang vor den älteren Festlegungen dieses Dokuments. Die sechs historischen RTF-Dateien bleiben unverändert und werden nicht kommentiert. Die Ergänzungen beruhen auf ihrer bereitgestellten Textextraktion und dem Autorauftrag vom 30.11.2026; eigene Analysen sind getrennt markiert. Das operative Grammatikblatt des ersten Work-Durchlaufs bleibt unverändert.
+
+**9. Autorpräzisierungen und XY-Quellen – 30.11.2026**
+
+**9.7 Weitere historische Anwendungsfelder und Dokumentpflege**
+
+Im Lexikon bei vorhandenen Einträgen dokumentiert: Verwandtschaft über gemeinsame Herkunft/Generation (Vokabeln Z. 505–506); Sprache als Informationsmittel/-gefäß (Z. 502); Alter aus Existenz und Dauer (Z. 210–214, 239–244); Fortbewegung vs. Konfigurationsänderung (Z. 358–363); Komparativ/Superlativ über Plus/Minus und Anzahl/Menge (Z. 376–387); getrennte Sprecher-/Empfängerzeit (XY-Deutsch Z. 26–39); Ordinalzahlen über Vorgänger/Nachfolger (Vokabeln Z. 250–259); Begrüßung durch Wahrnehmung/Wunsch (Z. 521–524); Maßeinheiten über definierte Teile von Raum/Zeit (Z. 476–477, 507–508); Relationenkonverse (Z. 92–94). Historische Diskretheit/Kontinuität als intuitiv ergänzende Begriffsperspektiven zulässig, nicht zwingend ein und dieselbe Dimension: zwei Stunden täglich ist kontinuierlicher Einzelvorgang und diskrete Wiederholung; ein abgeschlossener Vorgang kann lange dauern. Kein Grund, allein deshalb intuitive Partner zu verwerfen; nur keine logisch falsche Gleichsetzung der Aussagen erzwingen.
+
+Neue Kandidaten im Lexikon: Funktion, Fähigkeit, Wahrnehmung, Alternative, Vorgänger, Nachfolger, Regelmäßigkeit, Gefäß, Absicht, Mehrheit, Situation, Geschlecht, Oberes, Unteres, Vorderes, Hinteres, Seitliches, Mittleres. Hülle unter Schale ergänzt statt doppelt angelegt. Breite Lesart der Lebendigkeit, historische Vermutung und weitere alternative Definitionen bei den vorhandenen Einträgen ergänzt. Die sechs XY-RTF-Originale bleiben als Quellen unverändert; keine kommentierten Fassungen anlegen. Die alte Work-Grammatik bleibt für den eingeschränkten Durchlauf unverändert; keine neuen Zeichen daraus ableiten.
+
+**12. Autorpräzisierungen nach Vergleich des neueren historischen Entwurfs (30.11.2026, 13:31)**
+
+Quellen: Grammatik.rtf, Grammatikwörter.rtf, Phonologie.rtf, Silbenwörter.rtf, Wortarten.rtf; Autorpräzisierungen vom 30.11.2026. Dieser Abschnitt ergänzt, nicht ersetzt, die bisherigen Dokumentinhalte. Die operative Grammatik des eingeschränkten ersten Work-Durchlaufs bleibt unverändert. Neue Zeichen und Konstruktionen sind Arbeitsnotationen für spätere Tests, sofern nicht ausdrücklich als bereits bestätigt bezeichnet.
+
+**12. Autorpräzisierungen nach Vergleich des neueren historischen Entwurfs (30.11.2026, 13:31)**
+
+**12.5 Umfang dieser Fortschreibung**
+
+Die unter Abschnitt 4 des vorherigen Vergleichs benannten semantischen Alternativen sind im Lexikon als Kandidaten bzw. Erweiterungen vorhandener Einträge aufgenommen (Falschheit, Identität, Unbelebtheit, Möglichkeit, Ende, Sorte/Eigenschaft, Musik, Information, Natur/Wildheit/Zivilisiertheit). Anti wird nicht produktiv übernommen. Andere Vorschläge aus dem Vergleich (z. B. eigenständige mathematische Operatorprimitive, Komp1 und zusätzliche Partnerbeziehungen) wurden mangels ausdrücklicher Auswahl in diesem Auftrag nicht als neue Einträge aufgenommen. Die fünf historischen RTF-Dateien bleiben unverändert. Keine endgültige Phonologie oder neue operative Work-Grammatik beschlossen.
+
 ## Modell, Referenz und Zuordnung
 
 #### Gemeinsame Angaben – Konkreta, Stand 07.12.2026
@@ -1061,6 +1171,16 @@ Information, Aussage, Tatsache, Zusammenhang, Fakt, Sachverhalt, Wissen; Menge/Z
 | ------------ | ----------------------------------------- | ------------------------ |
 | Nachricht    | Information + Übertragung                 | Kompositum               |
 
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 98. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**2. Wortfamilien, morphologische Ökonomie und Lautsystem**
+
+**2.2 Semantische Deutung von `~`**
+
+- Wahrheit: einzelner Fakt bzw. binärer Wahrheitswert als Ausgangsidee → Information als Menge/Zusammenhang von Fakten. Unterschied zwischen Wahrheitswert, Fakt und Aussage sowie falscher Information noch sauber abgrenzen.
+
 ### Übertragung (Bestand, Querverweis)
 
 Keine neue Definition: Sprache_Lexikon_neu.md führt den experimentellen Kandidaten bereits als **quellabhängige Weitergabe eines spezifizierten Inhalts durch einen Träger unter Erhalt der für diesen Inhalt relevanten Identität bzw. unterscheidbaren Merkmale**. `A_Übertragung:C`: A ist Träger, C Inhalt; B bezeichnet die Übertragungsinstanz. Keine automatische erfolgreiche Wahrnehmung, Wahrheit oder Eigentumsübertragung. A `Übertragung_Dauer:5 Sekunden`; B `Kabel_Übertragung:Information`, `Licht_Übertragung:Optik`; C `Ich_Mittel:Übertragung`. `Kabel_Fähigkeit:Kabel_Übertragung:Information` bezeichnet Eignung, nicht aktuelle Weitergabe. `Glas_Fähigkeit:Glas_Übertragung:Optik` als experimentelle Kurzform für Durchsichtigkeit; vollständiger Materialtest verlangt Weg, Grenzen und stofflichen Einschluss. Bloßer Lichtdurchgang genügt nicht für erkennbare optische Merkmale. Durchlässigkeit bleibt als eigenständige Wurzel abgelehnt; Fähigkeit/Möglichkeit plus Passage/Übertragung nach bisherigem Arbeitsstand. Leeres Loch, mattes Glas, unabhängig erzeugte Kopie und ungenutztes Kabel als Gegenproben. Frühere Definition und offene Fragen beibehalten; keine neue Grammatik.
@@ -1149,6 +1269,27 @@ Quelle: Deutsch-XY Z. 32–35; XY-Deutsch Z. 126–133.
 
 Hallo, gesehen, Kenntnisnahme der Anwesenheit
 
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 579–590. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**9. Autorpräzisierungen und XY-Quellen – 30.11.2026**
+
+**9.5 Funktion, Lebendigkeit und Informationsaufnahme**
+
+Historische Informationsstufen (XY-Deutsch Z. 126–133; Vokabeln Z. 161–180): sinnliches Erfassen, Aufnahme eines Informationsinhalts, Verstehen des Inhalts, Verstehen der Absicht. Folgende Testübersetzungen sind eigene semantische Analysen; geschachtelte Aussagen und Komposita sind für spätere Grammatik, nicht für den ersten Work-Durchlauf.
+
+| Beabsichtigte Aussage | Vorhandene Kerne / Kandidat | Ergebnis |
+|---|---|---|
+| Ich sehe das Buch. | Information + Optik + Entwicklung (Optik des Buches) | Deckt Aufnahme neuer visueller Information, aber nicht zwingend erneutes Sehen ohne Wissenszuwachs. Wahrnehmung als Kandidat nötig, falls Entwicklung zu eng. |
+| Ich höre einen Klang. | Information + Klang + Entwicklung; alternativ `Ich_Wahrnehmung:Klang` | Sinneskanal über Spezifikation, kein eigenes Primitiv für jedes Wahrnehmungsverb nötig. |
+| Ich lese das Buch. | Information des Buches aufnehmen; zusätzlich Optik oder Sensorik als Mittel, wenn nötig | Informationsaufnahme allein schließt Zuhören nicht aus; das Medium nur spezifizieren, wenn relevant. Kein eigenes Primitiv Lesen derzeit nötig. |
+| Ich weiß etwas über das Buch. | `Ich_Information:Buch` | Bestehender Kern für Informationsbesitz; nicht automatisch wahr, wenn Wissen streng faktiv gemeint ist. Wahrheit gegebenenfalls explizit spezifizieren. |
+| Ich verstehe den Inhalt des Buches. | Information des Buches + Intelligenz als Verarbeitungskapazität + Erfolg einer tatsächlichen Verarbeitung | `Ich_Information:Buch` allein reicht nicht. Intelligenz allein besagt nur Fähigkeit; Erfolg der konkreten Informationsverarbeitung ist entscheidend. Eine flüssige eindeutige Konstruktion steht mangels Ereignis-/Rückbezugsgrammatik noch aus. Kein eigenes Primitiv Verstehen vorerst erforderlich. |
+| Ich verstehe die Absicht des Autors. | Information + Absicht/Wunsch des Autors | Gegenstand des Wissens explizit; kann von Inhalt des Buches abweichen. |
+
+Ergebnis: Vorhandene Sinneskerne und Information reichen für viele Spezifikationen; nur der Vorgang der Wahrnehmung hat eine erkennbare Lücke gegenüber Informationsbesitz und bloßer Entwicklung. Wahrnehmung als Kandidat aufnehmen; kein getrenntes Lexikon für sehen/hören/lesen/verstehen. Gedanke, Intelligenz, Gedächtnis, Thema und Erfolg in Beispielen weiter kombinieren. Keine externe Korpus- oder Lautanalyse durchgeführt.
+
 ### Qualität (Ergänzung: Kurzäußerung)
 
 #### Altstand 30.11.2026 – Qualität
@@ -1166,6 +1307,18 @@ Autor: wertende Verwendung („es hat Qualität/keine Qualität“) und wertneut
 #### Bestätigte kontextuelle Kurzäußerung (A allein)
 
 Alles Gute, freundliche Begrüßung und Verabschiedung
+
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 600. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**9. Autorpräzisierungen und XY-Quellen – 30.11.2026**
+
+**9.6 Gleichrangige Gruppen, Ziffern und Kontinua (Prüfidee, keine Festlegung)**
+
+| Bereich | Einfacher Ausdruck (Illustration) | Nutzen / Grenze |
+|---|---|---|
+| Qualität/Intensität | `Es_Qualität:7` | Ordinale 0–9-Stufen denkbar, Richtung und Standard vereinbaren. 7 ist nicht automatisch 7/10 einer objektiven Güte. |
 
 ### Kopplung (Ergänzung: Kurzäußerung)
 
@@ -1649,6 +1802,18 @@ Quelle: Vokabeln Z. 88–90, 439–441; Autor 30.11..
 
 **Geschlecht** ist eine gemeinsame deutsche Glosse für Geschlechtsklassifikation und Abstammung.
 
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 601. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**9. Autorpräzisierungen und XY-Quellen – 30.11.2026**
+
+**9.6 Gleichrangige Gruppen, Ziffern und Kontinua (Prüfidee, keine Festlegung)**
+
+| Bereich | Einfacher Ausdruck (Illustration) | Nutzen / Grenze |
+|---|---|---|
+| Geschlecht | `Mensch_Geschlecht:männlich` oder Zahlencode | Nominale gleichrangige Ausprägungen; 0/1 sind konventionelle Etiketten, nicht Mengen oder Wertungen. Weitere Spezifikation bei Bedarf; nicht auf alle biologischen Fälle eine erzwungene binäre Klassifikation anwenden. |
+
 ### Gemeinsame Informationen
 
 #### Prüfungen und Grenzen
@@ -1775,6 +1940,24 @@ Sichtbares Farbspektrum, im Original als Zahl 0–9 vorgesehen. **Bestand; keine
 
 **Autorpräzisierung 30.11.2026:** Farbton bei Bedarf mit Licht/Helligkeit spezifizieren; physikalische Grundlagen als Orientierung. Farbigkeit/Sättigung als mögliche Spezifikation des bestehenden Kerns prüfen, da Farbton und Helligkeit allein Grau nicht von gleich hellen bunten Farben unterscheiden. Beispiel Auto_Farbe:5 Auto_Licht:2 (illustrativ: dunkelgrün; keine feste Skala). Keine neue verbindliche Definition.
 
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 596–598, 627–629. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**9. Autorpräzisierungen und XY-Quellen – 30.11.2026**
+
+**9.6 Gleichrangige Gruppen, Ziffern und Kontinua (Prüfidee, keine Festlegung)**
+
+| Bereich | Einfacher Ausdruck (Illustration) | Nutzen / Grenze |
+|---|---|---|
+| Farbe | `Auto_Farbe:5` | Farbton in 10 Sektoren eines Farbrings kodierbar; Grün=5 ist Autorbeispiel, keine feste Tabelle. Helligkeit/Sättigung separat, nur wenn benötigt. Schwarz, Weiß, Grau sind nicht auf einer reinen Farbtonskala; Braun ist kontext-/helligkeitsabhängig. Mehr Ziffern können Sektoren feiner unterteilen, wenn eine Interpolationsregel festgelegt ist. |
+
+**10. Einzelprimitive, Arbeitsnotation und physikalische Fundierung (30.11.2026)**
+
+**10.3 Farbe und Licht**
+
+Autor: Farbe bei Bedarf durch Licht/Helligkeit spezifizieren. Physikalisch orientierte Arbeitsanalyse: Farbton, Helligkeit und Sättigung sind verschiedene Dimensionen. Schwarz/Weiß/Grau sind achromatisch; allein ein Farbton und seine Helligkeit genügen nicht zur Unterscheidung von Grau und einem gleich hellen gesättigten Farbton. Licht/Helligkeit als vorhandenen Kern nutzen; Sättigung zunächst als Spezifikation der Farbigkeit prüfen (kein zusätzliches Primitiv ohne belegten Bedarf). Beispiele: Auto_Farbe:5 Auto_Licht:2 (dunkles Grün, illustrative Skalen); achromatisch mit geringer/mittlerer/hoher Helligkeit (Schwarz/Grau/Weiß, bei definiertem Bezugsrahmen). Weder fehlende Farbangabe noch niedrige Helligkeit bedeutet automatisch achromatisch. Physikalische Größen (Leuchtdichte, Spektralverteilung) und Wahrnehmungsgrößen (Helligkeit, Farbton, Sättigung) unterscheiden, ohne obligatorisch separate Primitive einzuführen. Keine feste numerische Skala oder verbindliche neue Definition beschlossen.
+
 ### Musik (Altstand 30.11.2026)
 
 **Kandidat bzw. Prüfbegriff für festes Kompositum.** Historisches Muster Klang_Zivilisiertheit (Wortarten Z. 21); Prüfalternative kulturell bzw. musikalisch gestalteter Klang, ggf. mit Absicht/Funktion. Nicht jeder kulturell erzeugte Klang ist Musik (z. B. Maschinenlärm). Musik kann auch auf natürlich entstehenden Klängen beruhen, wenn sie musikalisch verwendet werden. Keine Entscheidung über eigenes Primitiv oder Kompositum. B-Prüfbeispiel aus Bestand: Ich_Tätigkeit:Musik. A/C noch keine belegten Beispiele.
@@ -1802,6 +1985,14 @@ RAE - ASALE
 
 Keine zusätzliche Wurzel erforderlich.
 
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 314. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**5. Weitere offene semantische Fragen**
+
+- Gewicht/Masse sowie Helligkeit/Weißheit sind physikalisch unterschiedliche Größen. Ob ihre gemeinsame lexikalische Behandlung praktisch tragfähig ist, muss getestet werden.
+
 ### Material (Altstand 30.11.2026)
 
 **Kandidat; möglicher semantischer Partner von Thema.** Stoff, der zur physischen Zusammensetzung eines Gegenstands oder Systems beiträgt. Die alternative Kernlesart von Thema ist inhaltlicher bzw. informationeller Bezug (abstrakt); Material ist stoffliche Konstitution (konkret). Die bisherige breite Definition von Thema einschließlich stofflicher Lesart bleibt als historische Alternative erhalten, soll aber gegen diese Trennung getestet werden. Kein festes morphologisches Verhältnis vorgegeben.
@@ -1825,6 +2016,16 @@ Keine zusätzliche Wurzel erforderlich.
 | ------------- | ---------------------------------------------------------- | ---------------- |
 | Leiter        | Material, das den Durchgang elektrischer Ladung ermöglicht | Satzkonstruktion |
 | Isolator      | Material, das einen bestimmten Durchgang verhindert        | Satzkonstruktion |
+
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 647. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**12. Autorpräzisierungen nach Vergleich des neueren historischen Entwurfs (30.11.2026, 13:31)**
+
+**12.1 Entwicklungsregeln (Autor)**
+
+- Thema als inhaltlicher Bezug (nicht zwingend Sprechen) und Material als stoffliche Konstitution werden als abstrakt/konkret verwandte Kandidatenlesarten geprüft. Ich_Thema:Fleisch vs. Ich_Material:Fleisch; Buch_Thema:Holz vs. Buch_Material:Holz. Lexikon enthält Material als neuen Kandidaten und bewahrt die ältere breite Thema-Definition. Nicht automatisch ausschließliche Zusammensetzung behaupten.
 
 ### Gewicht (Altstand 30.11.2026)
 
@@ -1884,6 +2085,24 @@ Flüssiger Zustand, Wasser; alleinstehend Wasser, sonst ggf. Zustand. **Bestand.
 |---|---|---|
 | Flüssigkeit | Wasser | **Autorbestätigt.** Alltagswasser als Speziallesart; chemisches H₂O phasenunabhängig separat kodieren. Die separate N-Kandidatur Wasser in §8 ist damit als Speziallesart einzuordnen; keine zusätzliche unabhängige Wurzel. |
 
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 293, 602. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**4. Weitere Inhalte des Notizbuchs, die im Work-Paket fehlen**
+
+**4.5 Selbsttätige Akteure und Objekte (S. 19–21)**
+
+- Originalerklärung: Flüssigkeit bedeutet alleinstehend „Wasser“, sonst gegebenenfalls Flüssigkeitszustand. `Etwas_Zustand:Flüssigkeit` = etwas ist flüssig. Die Zustands-/Stoffunterscheidung ist im Work-Lexikon verkürzt erhalten; das konkrete Beispiel und die Prüfung entsprechender Lesarten für Gasförmigkeit/Festigkeit bleiben hier erhalten.
+
+**9. Autorpräzisierungen und XY-Quellen – 30.11.2026**
+
+**9.6 Gleichrangige Gruppen, Ziffern und Kontinua (Prüfidee, keine Festlegung)**
+
+| Bereich | Einfacher Ausdruck (Illustration) | Nutzen / Grenze |
+|---|---|---|
+| Aggregatzustand | `Wasser_Zustand:Flüssigkeit` | Fest/flüssig/gasförmig als drei geläufige Zustände; Zahlencode könnte Kurzform sein, ist keine stetige Skala. Plasma, Gemische und Zustandsübergänge gegebenenfalls spezifizieren. Bereits vorhandene Primitive können verständlicher sein. |
+
 ### Wasser (Quellenstand 05.12.2026)
 
 Quelle: `Sammlung/Lexikon_Konkreta(1).md`, Z. 295.
@@ -1923,6 +2142,24 @@ Temperaturwert; `Es_Temperatur` heiß; `Es/Temperatur` kalt; `Es_Temperatur:3 Gr
 - C: kein belegtes Beispiel.
 
 **XY-Ergänzung (30.11.2026):** XY: neutraler Wert bzw. unmarkiert Hitze, eventuell Feuer. Der historische Vorschlag Kälte als Anti-Temperatur ist ausdrücklich **nicht übernommen**; die heutige grammatische Negation und undefinierte Partnerform bleiben bestehen. (Vokabeln, Z. 461–462; Autor 30.11.)
+
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 102, 599. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**2. Wortfamilien, morphologische Ökonomie und Lautsystem**
+
+**2.2 Semantische Deutung von `~`**
+
+- Temperatur: `Es_Temperatur` heiß; `Es/Temperatur` kalt; `Es_Temperatur:3 Grad` neutraler Wert. `¬Temperatur` bleibt undefiniert. Der frühere Vorschlag `¬Temperatur = kalt` ist ausdrücklich verworfen. Die früher vorgeschlagene Familie „heiß/kalt/große Spanne/kleine Spanne“ ist ebenfalls keine Festlegung.
+
+**9. Autorpräzisierungen und XY-Quellen – 30.11.2026**
+
+**9.6 Gleichrangige Gruppen, Ziffern und Kontinua (Prüfidee, keine Festlegung)**
+
+| Bereich | Einfacher Ausdruck (Illustration) | Nutzen / Grenze |
+|---|---|---|
+| Temperatur | `Es_Temperatur:3 Grad` | Bereits metrisch präzisierbar; 0–9 als relative Stufen nur mit festem Bezugsbereich sinnvoll. Keine Partnerform Kälte. |
 
 ### Temperaturintervall (Original: `~Temperatur`) (Altstand 30.11.2026)
 
@@ -2021,6 +2258,16 @@ Rückstand bezeichnet den nach einer Operation verbleibenden Teil, etwa einen St
 | Kern | Definition | Synonyme und Speziallesarten; Abgrenzung |
 |---|---|---|
 | Schmutz / Verunreinigung | Unerwünschter Bestandteil, der die angestrebte Reinheit oder Beschaffenheit eines Systems beeinträchtigt; materielle und abstrakte Register. | Dreck, Unrat, Staub auf einer Oberfläche, Störstoff, Kontamination; engl. dirt auch Erde; Erde ist nur im passenden Kontext Schmutz. Ein ungenutzter sauberer Rückstand ist nicht notwendig Schmutz. Nichtmateriale Störungen, Datenverunreinigung und Makel als positiv bewertete Prüfregister; siehe Punkt 5. |
+
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 192. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**4. Weitere Inhalte des Notizbuchs, die im Work-Paket fehlen**
+
+**4.1 Noch nicht als selbständige Work-Primitive geführte Ansätze (S. 11–12)**
+
+- S. 12: Fremdkörper, Schmutz, Verunreinigung, Fleck, ausdrücklich nicht wertend gemeint; Zerlegungsversuch `Teil <_Unterschied`. Kein eigener neuer Kandidat allein aufgrund dieser historischen Notiz.
 
 ### Schleim (Kandidat; Stand 07.12.2026)
 
@@ -2451,6 +2698,14 @@ Rückstand bezeichnet den nach einer Operation verbleibenden Teil, etwa einen St
 
 ## Referenten, Ansprache und Fragebezug
 
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 310. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**5. Weitere offene semantische Fragen**
+
+- Die Familie Es/Fragebezug/Etwas/Nichts und die räumlich-zeitlichen Lesarten von Ich/Du/Es bilden einen ursprünglichen Versuch, Pronomen, Deixis, Frage und Quantifizierung mit wenigen Kernen auszudrücken. Geltungsbereich der Quantoren und genaue Fragesyntax sind offen.
+
 ### Ich (Altstand 30.11.2026)
 
 Informationsproduzent; auch hier, jetzt. **Bestand.**
@@ -2535,6 +2790,14 @@ Gegenstand einer Aussage, komplexe Information, Inhalt, Bezug; konkret: Konstitu
 
 **XY-Ergänzung (30.11.2026):** XY: Information mit einem Gegenstand als Spezifikation kann dessen Thema bezeichnen. Thema und Wissen über ein Thema sind nicht identisch. Stofflich-konkrete Lesart bleibt erhalten. (Vokabeln, Z. 161–166)
 
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 309. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**5. Weitere offene semantische Fragen**
+
+- `Thema` hat eine abstrakte Lesart (Gegenstand einer Aussage) und eine konkrete (Konstituent/Inhaltsstoff, S. 6). Prüfen, ob ein gemeinsamer Kern die stoffliche und informationelle Beziehung eindeutig erfasst; `A_B:C` als thematische Spezifikation (S. 3) berücksichtigen.
+
 ### Vermutung (Original: `¬~Wahrheit`) (Altstand 30.11.2026)
 
 Vermutung, im Original „unwahre aber verifizierbare Aussage“. **Bestand; Ungewissheit/Falschheit nicht abschließend abgegrenzt.**
@@ -2545,6 +2808,14 @@ Vermutung, im Original „unwahre aber verifizierbare Aussage“. **Bestand; Ung
 
 **XY-Ergänzung (30.11.2026):** Autor 30.11. bestätigt zusätzliche, gegenüber der alten Formulierung bevorzugte Definition: Für möglich oder wahrscheinlich gehaltener Sachverhalt, dessen Zutreffen für die betreffende Person nicht hinreichend geklärt ist. XY: prinzipiell verifizierbar, noch nicht verifiziert. Vermutung kann wahr sein; nicht mit Falschheit gleichsetzen. Die ursprüngliche Definition oben bleibt als historische Alternative erhalten, gilt aber nicht als Voraussetzung von Vermutung. (Vokabeln, Z. 191–194)
 
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 312. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**5. Weitere offene semantische Fragen**
+
+- `¬~Wahrheit` umfasst im Original Vermutung und „unwahre aber verifizierbare Aussage“. Falschheit, Ungewissheit und ungeprüfte Wahrheit sind verschiedene Sachverhalte. Prüfen, wie sich diese Lesarten eindeutig abgrenzen lassen.
+
 ### Meinung (Altstand 30.11.2026)
 
 Ansicht, Glaube; konkret formulierbare/verifizierbare Meinung. **Bestand.**
@@ -2554,6 +2825,16 @@ Ansicht, Glaube; konkret formulierbare/verifizierbare Meinung. **Bestand.**
 - C: kein belegtes Beispiel.
 
 **XY-Ergänzung (30.11.2026):** XY: subjektive Ansicht, Überzeugung oder Bewertung; historisch als nicht verifizierbar beschrieben. Die objektive Überprüfbarkeit des Inhalts ist jedoch nicht notwendiges Abgrenzungsmerkmal. `Ich_Meinung:Du` – Meinung über dich (Prüfbeispiel). Gefühl als eigene Perspektive erhalten. (Vokabeln, Z. 196–202)
+
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 99. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**2. Wortfamilien, morphologische Ökonomie und Lautsystem**
+
+**2.2 Semantische Deutung von `~`**
+
+- Meinung: konkret formulierbare, überprüfbare Stellungnahme → Gefühl als diffuser, vager psychischer Bewertungszustand. Die Überprüfbarkeit des Vorliegens bzw. Inhalts einer Meinung bedeutet nicht, dass ihr Inhalt objektiv wahr ist.
 
 ### Gefühl (Original: `~Meinung`) (Altstand 30.11.2026)
 
@@ -2633,6 +2914,22 @@ Beschäftigung, Arbeit, Prozess, Handlung, etwas, das man tut. **Bestand.**
 |---|---|---|
 | Arzt / Lehrer / Verkäufer / Arbeiter | Personen mit charakteristischer zugewiesener oder gewöhnlicher Tätigkeit bzw. Rolle. | Personen-/Lebendigkeit und Funktion/Tätigkeit/Information usw. prüfen; keine mechanisch definierte biologische Art. |
 
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 284–292. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**4. Weitere Inhalte des Notizbuchs, die im Work-Paket fehlen**
+
+**4.5 Selbsttätige Akteure und Objekte (S. 19–21)**
+
+**Arbeiter (S. 19):** Originalkategorie teleonomisch, belebt/aktiv. Allgemeine Idee: „Jmd, der dafür sorgt, dass …“; der handschriftliche Entwurf verwendet `Jemand`, Rückbezug, `..Tätigkeit` und `Situation_Richtung:X` (Anordnung mit Korrektur teilweise unsicher).
+
+- `X = Jmd_Wachheit` → Aufwecker.
+- `Jmd <..Tätigkeit` → Arbeiter.
+- „Jmd ist ein selbsttätiges Subjekt, kann auch Tier oder Maschine sein.“ Das belegt einen funktionalen Akteursbegriff, der biologisches Leben nicht voraussetzt.
+- `X = Etwas_Flüssigkeit` bzw. `Etwas_Inneres:Flüssigkeit` → Bewässerer.
+- `X = Jmd_Meinung` → Überzeuger, Missionar.
+
 ### Zustand (Original: `¬Tätigkeit`) (Altstand 30.11.2026)
 
 Zustand, Ergehen, wie es um etwas/jemanden steht. **Bestand.**
@@ -2675,6 +2972,16 @@ Werkzeug, Mittel, Art der Realisierung, womit/wie etwas getan wird; Benutzung. *
 |---|---|---|
 | Bremse (P) | Funktionsbauteil, dessen Bestimmung darin besteht, eine Bewegung zu verlangsamen oder zu halten. | Fahrrad-/Autobremse, Feststellbremse, mechanische Bremse. Der Vorgang Bremsen ist bereits über Folge und Geschwindigkeit Minus ausdrückbar; hier nur konkreter Bauteiltyp. Eigenständigkeit gegenüber typbestimmendem Mittel besonders prüfen. |
 
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 100. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**2. Wortfamilien, morphologische Ökonomie und Lautsystem**
+
+**2.2 Semantische Deutung von `~`**
+
+- Tätigkeit: bestimmtes dynamisches Tun, Zustand als statische Gegenperspektive; `~Tätigkeit` als Mittel, durch das eine Tätigkeit realisiert wird. `Ich_Mittel:Gitarre` bedeutet tatsächliches Benutzen/Spielen, nicht nur Besitz. Handlung/Prozess als alternative Paarung wurde wegen zu großer Überlappung verworfen. Forschungsfrage: Wie lässt sich die Beziehung zwischen Handlung und Mittel mit derselben allgemeinen Regel wie Punkt/Bereich erfassen? Eine Tätigkeit hat eine Realisierung; ein separat benennbares Instrument ist nicht zwingend erforderlich.
+
 ### Funktion (Altstand 30.11.2026)
 
 Zweck, vorgesehene oder zugeordnete Rolle eines Gegenstands, Organismus oder Systems; alternative breitere Lesart: Fähigkeit, die Rolle zu erfüllen, Funktionsfähigkeit. Zweck und tatsächliche Verwendung sind verschieden. Autorbeispiele: `Auto_Funktion` – Das Auto ist intakt; `Auto_Funktion:Transport` – Das Auto dient dem Transport; `Mensch_Funktion` – Der Mensch lebt (letzte Lesart zu prüfen, z. B. intaktes Auto ausgeschaltet / lebender schwer kranker Mensch). Funktion allein als Funktionsfähigkeit, spezifiziert als Zweck ist eine plausible Unterspezifikation, noch kein endgültiger Kern. **Kandidat.**
@@ -2684,6 +2991,16 @@ Quelle: Vokabeln Z. 283–295; Autor 30.11..
 - A: Funktion_Zustand:Unzulänglichkeit – eine Funktion ist beeinträchtigt (Prüfung: Funktionszustand, nicht Zweck).
 - B: Die drei Autorbeispiele oben; `Hammer_Funktion:Schlag` – Hammer dient dem Schlagen (Schlag als konkrete Tätigkeit).
 - C: Auto_Zustand:Funktion – Auto in funktionsfähigem Zustand (Prüfung: mögliche Redundanz).
+
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 575–577. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**9. Autorpräzisierungen und XY-Quellen – 30.11.2026**
+
+**9.5 Funktion, Lebendigkeit und Informationsaufnahme**
+
+**Autorbeispiele für Kandidat Funktion:** `Auto_Funktion` = intakt; `Auto_Funktion:Transport` = Zweck Transport; `Mensch_Funktion` = lebt (breite Verwendung als Prüfidee). Gemeinsamer Kandidatenkern: Eignung eines Systems zur Realisierung einer ihm zugeordneten oder für es charakteristischen Leistung. Spezifikation benennt die Leistung. Alternative: Rolle/Zweck als Kern, Funktionsfähigkeit als unspezifizierte skalare Lesart. Gegenbeispiele: Ein kaputtes Auto hat weiterhin den vorgesehenen Zweck Transport; ein ausgeschaltetes intaktes Auto erfüllt aktuell keine Transportfunktion; ein lebender kranker Mensch kann bestimmte Funktionen verloren haben. Daher eignet sich „Mensch_Funktion“ für allgemeine Funktionsfähigkeit, impliziert aber noch nicht eindeutig biologisches Leben. Lebendigkeit als organisierte, fortdauernde bzw. sich selbst erhaltende Aktivität ist eine alternative breite Lesart; Funktion (Disposition), Tätigkeit (aktuelle Realisierung), Lebendigkeit und Erfolg (eingetretenes Gelingen) nicht voreilig gleichsetzen. Im Lexikon sind beide Definitionen als Alternativen bewahrt. Tod = Verlust zuvor vorhandener Lebendigkeit, nicht gleich nie belebt.
 
 ### Fähigkeit (Altstand 30.11.2026)
 
@@ -2724,6 +3041,29 @@ Potential, Energie, Geld, Chance, Gelegenheit, Fähigkeit, Möglichkeit. **Besta
 #### Ergänzungen aus demselben Altstand
 
 - **Möglichkeit:** historisches Potential, Energie, Geld, Gelegenheit, Chance, Fähigkeit (Z. 222–225). Prüfkern Realisierungspotential im gegebenen Bezugsrahmen; Geld und Energie sind mögliche Voraussetzungen/Ressourcen, nicht in jedem Fall synonym mit Möglichkeit. Vorhandene Lesarten und Kandidat Fähigkeit bleiben erhalten.
+
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 558–573. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**9. Autorpräzisierungen und XY-Quellen – 30.11.2026**
+
+**9.4 Modalität durch Verursachung und Negation**
+
+Autor bestätigt das Entwicklungsziel: „können“ bedeutet, dass nichts die Realisierung der **konkret gemeinten** Handlung verhindert; „müssen“ bedeutet, dass etwas ihre Unterlassung unmöglich macht (oder die Handlung unter den geltenden Bedingungen erzwungen ist). Mangelnde Kompetenz ist ebenso ein mögliches Hindernis wie äußere Umstände. Können behauptet keine tatsächliche Ausführung und keine gute Qualität. Wenn nur eine gute Ausführung verhindert wird, ist genau diese Spezifikation Gegenstand der Negation. „Ich kann nicht Klavier spielen“ soll nicht als Ersatz für „Ich will nicht“ oder „Ich spiele schlecht“ verwendet werden.
+
+Historische Viereridee (Vokabeln Z. 150–153, 428–433), logisch präzisiert. Sei P die hinreichend spezifizierte Handlung/Situation; K der nichtleere Raum relevanter realisierbarer Alternativen (einschließlich interner/externer Bedingungen). Die folgenden Ausdrücke sind Metasprache, keine freigegebene neue Grammatik:
+
+| Modalität | Logische Bedingung | Historische kausale Umschreibung |
+|---|---|---|
+| können P | ∃ k∈K: P(k) | Nichts verhindert P im Sinne: P ist insgesamt realisierbar. |
+| nicht können P | ¬∃ k∈K: P(k) | Die Bedingungen schließen P aus. |
+| müssen P | ∀ k∈K: P(k) = ¬∃ k∈K: ¬P(k) | Die Bedingungen schließen Nicht-P aus. |
+| nicht müssen P | ∃ k∈K: ¬P(k) | Nicht-P ist möglich. |
+
+Die kausale Glosse „etwas verursacht P“ ist nur dann gleichbedeutend mit Müssen, wenn die Verursachung Nicht-P unter K ausschließt; zufällige tatsächliche Ursache reicht nicht. Ebenso muss nicht zwingend ein einzelnes Hindernis existieren: Zwei einzeln überwindbare Hindernisse können gemeinsam P unmöglich machen. „Nichts verhindert“ meint die Gesamtheit der Bedingungen, nicht lediglich Abwesenheit eines äußerlich handelnden Verhinderers. Ein verpflichtender Vertrag lässt physische Nichtbefolgung zu; rechtliches Müssen verwendet K als Menge regelkonformer Alternativen. Spezifikation z. B. durch Recht, körperliche Fähigkeit, Mittel, Zeitpunkt oder Wunsch, nicht durch obligatorische neue Modalwortarten. Dieselbe logische Struktur lässt unterschiedliche Bezugsbedingungen zu. Keine getrennten Primitive für alle Modaltypen nur aufgrund deutscher Glossen.
+
+Beispiele: Klavier ohne Unterricht – die Handlung „Tasten drücken“ ist möglich, das Spielen eines bestimmten Stücks in bestimmter Qualität eventuell nicht. Ohne Instrument im erreichbaren Umfeld – Spielen unter diesen Bedingungen unmöglich, Fähigkeit kann dennoch bestehen. Mit Instrument und Fähigkeit, aber ohne Wunsch – möglich, nicht gewünscht. Verpflichtung zum Üben – normativ erforderlich, physisch möglicherweise unterlassbar. „Wenn kein Wasser, dann Tod“ ist eine notwendige Bedingung für dauerhaftes Leben, behauptet aber nicht, dass Wasser allein hinreicht. Aus Nicht-Müssen folgt nicht Nicht-Können; Können und Müssen können zugleich zutreffen. Bei unbestimmtem Wissen ist Vermutung zu verwenden, nicht objektive Unmöglichkeit behaupten.
 
 ### Intelligenz (Altstand 30.11.2026)
 
@@ -2813,6 +3153,22 @@ Länge, Strecke, Distanz, Intervall, Bereich, Gebiet, Fläche, Volumen, Höhe/Br
 
 **XY-Ergänzung (30.11.2026):** XY: Strecke, Gebiet, Länge/Distanz; Maßeinheiten als spezifizierte Teile eines Raumbereichs (Teil allein definiert keinen Meter). Physikalische Geschwindigkeit über Weg pro Dauer bzw. Ortsänderung pro Zeit; Richtung, momentane vs. mittlere Geschwindigkeit bei Bedarf. (Vokabeln, Z. 227–231, 266–271, 476–477, 499, 507–508)
 
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 193, 648. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**4. Weitere Inhalte des Notizbuchs, die im Work-Paket fehlen**
+
+**4.1 Noch nicht als selbständige Work-Primitive geführte Ansätze (S. 11–12)**
+
+- S. 8: Die Originalnotiz zu `~Ort` unterscheidet bei Höhe/Breite/Tiefe eine diskrete und eine kontinuierliche Form; genauere Zuordnung fehlt. Die allgemeine Abdeckung von Raummaßen ist bereits im Work-Lexikon enthalten.
+
+**12. Autorpräzisierungen nach Vergleich des neueren historischen Entwurfs (30.11.2026, 13:31)**
+
+**12.1 Entwicklungsregeln (Autor)**
+
+- Raumachsen für Position/Ausdehnung (Silbenwörter Z. 188–192): bevorzugt durch Zahlen oder feste Komposita untersuchen. Nicht durch zusätzliche morphologische Lautvariationen kodieren, um Freiheitsgrade für die spätere Wortfamilienbildung zu erhalten.
+
 ### Zeitpunkt (Original: `¬Ort`) (Altstand 30.11.2026)
 
 Zeitpunkt, Moment, Augenblick. **Bestand.**
@@ -2843,6 +3199,20 @@ Herkunft, Ursprung, Richtung, aus der man kommt; gerichtete Bewegung. **Bestand.
 
 **XY-Ergänzung (30.11.2026):** XY: Richtung, aus der etwas kommt; Anti-Richtung im räumlichen Gebrauch. Gemeinsame Herkunft als Baustein von Verwandtschaft prüfen (gleicher Ursprung allein reicht nicht für alle Verwandtschaftsarten). (Vokabeln, Z. 109–118, 505–506)
 
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 101, 313. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**2. Wortfamilien, morphologische Ökonomie und Lautsystem**
+
+**2.2 Semantische Deutung von `~`**
+
+- Beginn und Ort sind auf mögliche Verwandtschaft zu untersuchen. Folge und Ort sind ausdrücklich verschieden: kausales Hervorbringen gegenüber räumlicher Koinzidenz.
+
+**5. Weitere offene semantische Fragen**
+
+- `~Beginn` und `¬~Folge` teilen Herkunft/Ursprung; räumlich-zeitliche gegenüber kausaler Perspektive prüfen. `Ort` und `Folge` selbst bleiben verschieden.
+
 ### Zielrichtung (Original: `¬~Beginn`) (Altstand 30.11.2026)
 
 Richtung, in die man guckt/geht, Ausrichtung, Zielrichtung; keine Absicht erforderlich. **Bestand.**
@@ -2852,6 +3222,26 @@ Richtung, in die man guckt/geht, Ausrichtung, Zielrichtung; keine Absicht erford
 - C: kein belegtes Beispiel.
 
 **XY-Ergänzung (30.11.2026):** XY: Ziel einer Bewegung ohne notwendige Absicht; tatsächliches Erreichen nicht behauptet. (Vokabeln, Z. 109–118)
+
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 178, 603. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**3. Erweiterte Grammatik außerhalb des ersten Work-Durchlaufs**
+
+**3.3 Weitere bestätigte Autorbeispiele**
+
+| Konstruktion (ursprüngliche Notation) | Bedeutung / Anmerkung |
+|---|---|
+| `Ich_¬~Beginn:Schule Dies_Mittel:Beine` | Ich gehe zu Fuß zur Schule. Dies verweist auf die Bewegungs-Konstruktion. Die Richtung muss nicht intentional sein. |
+
+**9. Autorpräzisierungen und XY-Quellen – 30.11.2026**
+
+**9.6 Gleichrangige Gruppen, Ziffern und Kontinua (Prüfidee, keine Festlegung)**
+
+| Bereich | Einfacher Ausdruck (Illustration) | Nutzen / Grenze |
+|---|---|---|
+| Orientierung | `Auto_Zielrichtung:90 Grad` | Zyklische Skala mit Bezugssystem, z. B. Azimut. 0 und 360 Grad identisch. Links/rechts relativ zu Orientierung, keine absoluten Kategorien. |
 
 ### Geschwindigkeit (Altstand 30.11.2026)
 
@@ -3005,6 +3395,22 @@ Eigenschaft, wie etwas ist; im Original außerdem Sorte, Farbe, Version, Option,
 
 - **Eigenschaft / Sorte:** historische Sorte, Art, Version, Farbe, Geschlecht, Option, Auswahl, Alternative, oder (Z. 259–261). Sorte als alternative Bezeichnung bzw. Klassifikationskern bei Eigenschaft prüfen; die vorhandenen Kandidaten Geschlecht und Alternative nicht streichen. Kein separater Sorte-Eintrag nötig, solange die Alternative hier getestet wird.
 
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 311, 604. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**5. Weitere offene semantische Fragen**
+
+- `¬~Tätigkeit` bezeichnet S. 7 eine Eigenschaft, S. 10 auch Sorte, Version, Option, Geschlecht, Auswahlmöglichkeit, Alternative (sowie Farbe). Vereinbarkeit der Lesarten prüfen.
+
+**9. Autorpräzisierungen und XY-Quellen – 30.11.2026**
+
+**9.6 Gleichrangige Gruppen, Ziffern und Kontinua (Prüfidee, keine Festlegung)**
+
+| Bereich | Einfacher Ausdruck (Illustration) | Nutzen / Grenze |
+|---|---|---|
+| Eigenschaft/Sorte | `Auto_Eigenschaft:5` | Nur bei vorher bestimmter Klassifikation verständlich; Ziffer ohne Bezugsdimension sagt nichts über konkreten Typ. |
+
 ### Alternative (Altstand 30.11.2026)
 
 Weitere mögliche Realisierung, Option oder Auswahlmöglichkeit relativ zu einer betrachteten Möglichkeit. Oder/noch/nur/außer als historische Gebrauchsweisen; inklusive/exklusive Disjunktion nicht automatisch gleich. Konkurrierende Lesart von Eigenschaft, noch keine endgültige Trennung. **Kandidat.**
@@ -3016,6 +3422,16 @@ Quelle: Vokabeln Z. 469–473.
 - C: Bahn_Funktion:Alternative – Bahn dient als Ausweichoption.
 
 ## Quantität, Teil und Ordnung
+
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 189–191. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**4. Weitere Inhalte des Notizbuchs, die im Work-Paket fehlen**
+
+**4.1 Noch nicht als selbständige Work-Primitive geführte Ansätze (S. 11–12)**
+
+- S. 11, rechts: mathematische Wortfamilie: Plus/und (auch Komparativ), Minus/ohne (auch Komparativ), Mal, geteilt durch. Im Original ist Minus mit `¬`, Mal mit `~`, geteilt durch mit `¬~` markiert. Daneben Hoch/Potenz, Wurzel, Klammer auf/zu (Zeichen unsicher), Punkt/Komma, Ziffern. Eine vollständig definierte Zahlengrammatik ist noch nicht vorhanden.
 
 ### Anzahl (Altstand 30.11.2026)
 
@@ -3093,6 +3509,18 @@ Quelle: Vokabeln Z. 95–96, 390–395; XY-Deutsch Z. 53–61.
 | ----------- | ----------------------------------------------------------------- | ------------------------- |
 | Rhythmus    | Regelmäßigkeit bzw. zeitliches Muster                             | Erweiterung               |
 
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 147–149. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**3. Erweiterte Grammatik außerhalb des ersten Work-Durchlaufs**
+
+**3.1 Weitere Grundformen und Originalregeln**
+
+**Speziell oder allgemein**
+
+**Offene Autorfrage:** Drückt `Ich_Tätigkeit:Musik` das momentane Musizieren oder eine allgemeine/häufige Tätigkeit aus? Beides muss unterscheidbar sein. Zu entscheiden ist, ob dafür ein Primitiv (Häufigkeit, Regelmäßigkeit o. Ä.) genügt oder eine eigene grammatische Markierung notwendig wird. `A..B` ist ein historischer Entwurf, keine abschließend festgelegte Lösung. Episodizität, Habitualität, Generizität und Iterativität unterscheiden; auch Zustände und Beziehungen können allgemein oder speziell ausgesagt werden. Die zeitliche Interpretation unmarkierter Aussagen bleibt offen.
+
 ### Vorgänger (Altstand 30.11.2026)
 
 Element, Zustand oder Ereignis, das in einer relevanten Ordnung vor einem anderen liegt; nicht notwendigerweise unmittelbar, falls nicht spezifiziert. Vorläufer, frühere Instanz; für Ordinalzahlen Zahl der Vorgänger in geordneter Menge. Nicht mit kausalem Ursprung gleichsetzen. **Kandidat.**
@@ -3133,6 +3561,18 @@ Juristisch relevanter Besitz, Besitzrecht, Anrecht; nicht bloß faktisches Haben
 | ------------------- | -------------------------------------------------------- | ------------------------ |
 | Vermögen            | Eigentum + Wert; alternativ Fähigkeit im Register Können | Kompositum/Bestand       |
 | Eigentumsgegenstand | Etwas, das jemand besitzt                                | Satzkonstruktion         |
+
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 179. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**3. Erweiterte Grammatik außerhalb des ersten Work-Durchlaufs**
+
+**3.3 Weitere bestätigte Autorbeispiele**
+
+| Konstruktion (ursprüngliche Notation) | Bedeutung / Anmerkung |
+|---|---|
+| `Ich_Folge_Eigentümer:Ring` = `Ich_Folge:Ich_Eigentümer:Ring` | Ich erlange Eigentum am Ring (Autorglosse: „ich kaufe einen Ring“). Ein eigenes Primitiv für Kauf ist nach Autorauffassung unnötig. Offene Abgrenzung: Auch Schenkung oder Erbschaft können denselben Eigentumswechsel bewirken; eine etwaige Gegenleistung ist noch auszudrücken. |
 
 ### Recht (Altstand 30.11.2026)
 
@@ -4178,6 +4618,24 @@ Die frühere Autorformulierung „etc.“ ist nicht einzeln aufgelöst. Am 07.12
 | Schale/Hülle – Kappe/Haube – Kruste – Schuppe – Manschette/Hülse | Schale als allgemeine äußere Begrenzung; Kappe als aufgesetzte Endhülle, Kruste als feste Oberflächenschicht, Schuppe als überlappende Einzeleinheit; Manschette/Hülse als abschnittsweise Umfassung. Prüfen, welche Unterschiede durch Teil, Ort, Material und Konfiguration hinreichend spezifizierbar sind. |
 | Gefäß – Becken – Kammer – Fassung – Gussform | Gemeinsam Aufnahmebereich mit begrenzender Struktur; Kammer als Teilraum, Fassung als lagebestimmende Aufnahme eines Gegenstücks, Gussform als gestaltgebende Aufnahme. Gefäß allein deckt den jeweils charakteristischen Zweck nicht ausdrücklich ab. |
 
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 295–303. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**4. Weitere Inhalte des Notizbuchs, die im Work-Paket fehlen**
+
+**4.5 Selbsttätige Akteure und Objekte (S. 19–21)**
+
+**Objekte (S. 20):** Originalkategorie natürlich, unbelebt/passiv; „etwas, das nicht durch seinen Zweck definiert ist“.
+
+| Originalkonstruktion | Glosse |
+|---|---|
+| `Etwas <_Inneres:Wissen` | Informationsspeicher, Buch, Festplatte, Gedächtnis (Inneres kann eventuell weggelassen werden). |
+| `Etwas <_Inneres` | Behältnis, Gefäß, Flasche, Haus, Hülle. |
+| `Etwas <_¬Inneres` | Kern, Innerei. |
+
+Diese Seiten enthalten wertvolle Beispiele für funktionale und strukturelle Definitionen, für wiederverwendbare Konstruktionsmuster und spätere Abkürzungen. Die Zuordnung zu den alten Kategorien ist vorläufig. Beispielsweise kann ein Buch über seine Funktion als Werkzeug oder über seinen Inhalt als Objekt beschrieben werden. Körperliche Speicher und Gedächtnis können funktional zusammengefasst werden. Die genaue Abgrenzung von Inhalt, Behälter, Hülle und Kern bleibt zu prüfen.
+
 ### Öffnung (Altstand 30.11.2026)
 
 Unregelmäßigkeit in geschlossener Hülle, Fehlen von Fläche, Loch, Körperöffnung, Fenster, Tür. **Bestand; Fenster als Öffnung oder Verschluss je nach Lesart.**
@@ -4253,6 +4711,19 @@ Autorbeispiel: Fenster als Öffnung in einer Wand oder als Verschluss; Browserfe
 | Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
 |---|---|---|
 | Fenster | Gebäudefenster | Bereits prototypisch; Bildschirmfenster ist eine allgemeinere analoge Anwendung. |
+
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 174–177, 180–181. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**3. Erweiterte Grammatik außerhalb des ersten Work-Durchlaufs**
+
+**3.3 Weitere bestätigte Autorbeispiele**
+
+| Konstruktion (ursprüngliche Notation) | Bedeutung / Anmerkung |
+|---|---|
+| `Fenster = Öffnung Wand_<<` | Fenster als Öffnung in einer Wand (Originalnotation des Autors, Rückbezug noch offen). |
+| `Fenster = ¬Öffnung` | Fenster aus der Perspektive des Verschlusses. |
 
 ### Schale (Altstand 30.11.2026)
 
@@ -4362,6 +4833,57 @@ Quelle: Vokabeln Z. 450–453.
 | Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
 |---|---|---|
 | Trommel (P) | Drehbarer oder schwingungsfähiger rundlicher Körper mit einem ausgeprägten Umfang oder einer bespannten Stirnfläche; die beiden gebräuchlichen Typen getrennt spezifizieren. | Kabeltrommel, Waschtrommel, Musiktrommel. Ersterer Kern Walze/Gefäß, letzterer Membran/Resonanzkörper. Kein eigener allgemeiner Typ ohne Nachweis eines einheitlichen Kerns. |
+
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 239–282. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**4. Weitere Inhalte des Notizbuchs, die im Work-Paket fehlen**
+
+**4.4 Systematische Bezeichnung von Werkzeugen (S. 17–18)**
+
+Originalkategorie: Konkretum, teleonomisch, unbelebt. Übergeordnetes Muster (Lesung der Anordnung vorbehaltlich):
+
+```text
+Etwas Jemand..Werkzeug : <<<
+Situation_Richtung : X
+```
+
+Glosse: „etwas, das jmd verwendet um …“. X bezeichnet im Entwurf die Ziel-/Funktionsbeschreibung; kein eigenständig festgelegtes Wort. Die folgenden Beispiele illustrieren, wie verschiedene deutsche Bezeichnungen aus einer Funktion abgeleitet werden könnten.
+
+| Zielbeschreibung X | Deutsche Glosse im Original |
+|---|---|
+| `Jemand_Wachheit` | Aufweckmittel |
+| `Jmd_Wachheit <_Größe` | Aufputschmittel |
+| `Jmd_Wachheit </Größe` | Beruhigungsmittel/Tranquilizer |
+| `Jmd_/Wachheit` | Schlafmittel |
+| `Wissen/Richtung/Existenz` | Wissensbewahrer, Buch |
+| `Wissen` | Wissenserzeuger, Stift/Schreibutensil |
+| `Jmd_Optik` | Kleidung, Verkleidung |
+| `Etwas_Optik` | Dekoration |
+| `Jmd_Wissen:Optik` | Schild, Monitor, Fernseher, Bildschirm |
+| `Jmd/¬Tät.:¬Qualität` | Schutz i. A. |
+| `Jmd/¬Inneres:Flüssigkeit` | Regenschirm, Regencape/-jacke, Badekappe usw. |
+| `Etwas_Geschmack` | Aroma, Gewürze |
+| `Licht` | Lampe, Kerze |
+| `Etwas_Licht` | Beleuchtung, Tusche |
+| `Temperatur` | Wärmequelle |
+| `Situation/Richtung:Temperatur` oder `Etwas/Temperatur` | Kühlung |
+| `Jmd_~Meinung:Qualität` | Unterhaltungsmedium, Spielzeug, etwas, das Spaß macht, Happypill |
+| `Etwas_Ort:Unterschied` | Transportmittel für Dinge, Tasche, Rucksack, Lastwagen |
+| `Etwas/Verunreinigung` | Reinigungsmittel |
+
+Weitere Entwürfe auf S. 18:
+
+```text
+Etwas <_Folge : Jmd..Möglichkeit_Ort : Unterschied
+≙ X_Ort : Unterschied
+
+Dieses_Folge : Jmd..Mögl._Ort : Unterschied
+≙ Y_Ort : Unterschied
+```
+
+Glossen: Transportmittel; „Dies ist ein Transportmittel“. Die Abgrenzung von X und Y, die Abkürzungen und die Rolle von Möglichkeit sind noch nicht endgültig definiert.
 
 ### Hammer (Altstand 30.11.2026)
 
@@ -4776,6 +5298,16 @@ Ansammlung kleinster Schwebepartikel (Original S. 21); Wolke, Staubwolke, Rauchw
 | Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
 |---|---|---|
 | Wolke | Wetterwolke | Wassertröpfchen-/Eiskristallwolke; Staub- oder Rauchwolke weiter. |
+
+#### Sprache – Ergänzende Festlegungen und Forschungsregister
+
+Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 57. Originalstatus und Abschnittsverweise: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+**1. Langfristiges Sprachkonzept**
+
+**1.2 Konkreta und Generalisierung**
+
+**Original S. 21:** Wolke allgemein = Ansammlung kleinster Schwebepartikel; speziell = Wolke aus Wasserdampf am Himmel (Wortlaut des Notizbuchs; physikalische Formulierung gegebenenfalls später präzisieren). Die Unterscheidung zwischen allgemeinem Kern und spezieller Realisierung ist wesentlich.
 
 ### Erhebung / Höcker (Kandidat; Stand 07.12.2026)
 
