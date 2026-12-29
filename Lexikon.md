@@ -324,6 +324,12 @@ Resultat, Ergebnis einer Handlung/eines Prozesses, Hervorgebrachtes; kausales He
 |---|---|---|
 | Spiegel / Spiegelung | Struktur oder Vorgang, der eine empfangene Erscheinung unter Erhaltung wesentlicher Merkmale zurückgibt. Konkrete Speziallesart: spiegelnde Fläche. | Badezimmerspiegel, Rückspiegel, Reflektor, Spiegelbild, Schallecho, Radarecho. Bloße Reaktion ohne entsprechende Rückgabe ist keine Spiegelung; Resonanz gesondert prüfen. Erweiterung autorbestätigt 06.12.2026. |
 
+#### Quellenstand 05.12.2026 – Lexikon_Konkreta(1).md
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
+|---|---|---|
+| Spiegel | Fläche, die einfallende Strahlung gerichtet zurückwirft und dadurch ein Bild oder eine Umlenkung ermöglicht. | Badezimmerspiegel, Rückspiegel, Reflektor, mirror. Beliebige diffuse Reflexion reicht nicht; mathematische Spiegelung abgeleitete Beziehung. |
+
 ## Austausch und wirtschaftliche Größen
 
 ### Gegenseitigkeit, Austausch, Ersetzung (P)
@@ -659,6 +665,12 @@ Arbeitsstand 07.12.2026. Auf Autorauftrag erneut geprüft; zur Aufnahme als Arbe
 **Stimme / Ausdruck / Präsenz / Einfluss**
 
 **Autorbewertung 11.12.2026 – Fokus und Alltagszurufe**
+
+#### Konkreta – Quellenstand 05.12.2026
+
+Quelle: `Sammlung/Lexikon_Konkreta(1).md`.
+
+**Arbeitsstand 05.12.2026.** Eigenständiges Arbeitslexikon. Ein Eintrag beschreibt einen intuitiv identifizierbaren Gegenstandstyp, Stoff oder eine konkrete Struktur. Die Alltagsinstanz dient als Ausgangspunkt; die Definition erfasst den gemeinsamen typbestimmenden Kern. Beispiele sind deutsche und englische Gebrauchsweisen oder gekennzeichnete analoge Anwendungen, keine zusätzlichen Primitive. Ein Gegenstand behält seinen Typ bei Defekt oder sachfremder Verwendung. Eine bloße zufällige Eigenschaft einer Instanz definiert keinen Typ.
 
 ## Modell, Referenz und Zuordnung
 
@@ -1170,6 +1182,12 @@ Lokalisierte Verknüpfung mehrerer Elemente; Knoten, Knotenpunkt. **Kandidat.**
 |---|---|---|
 | Knoten | Örtlich konzentrierte Verknüpfungs- oder Verzweigungsstelle von Strängen, Wegen oder funktionalen Verbindungen. | Seilknoten (Speziallesart), Netzknoten, Verkehrsknoten, elektrischer Knoten, Anschluss- und funktionale Kontaktstelle. Bloße Berührung ohne Verknüpfungsfunktion reicht nicht; ein Schwellknoten fällt eher unter Verdickung. |
 
+#### Quellenstand 05.12.2026 – Lexikon_Konkreta(1).md
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Knoten | Örtlich konzentrierte Verknüpfungs- oder Verzweigungsstelle von Strängen oder Verbindungen. | Seilknoten; Netzknoten, Verkehrsknoten, graph node. Ein Schwellknoten ohne Verknüpfung fällt eher unter Verdickung. |
+
 ### Brücke / Überbrückung (E; als eigener Kandidat beibehalten)
 
 **Kern:** Struktur, die einen Übergang zwischen getrennten Bereichen unter Überwindung oder Umgehung einer dazwischenliegenden Trennung ermöglicht. Konkrete Alltagsinstanz: Flussbrücke, Steg, Überführung; auch Zahnbrücke, elektrische Überbrückung eines Widerstands, Adapter zwischen inkompatiblen Systemen, Zwischenfinanzierung über einen Liquiditätsengpass, mathematische Hilfskonstruktion zur Überwindung einer Schwierigkeit. Die Lage oberhalb eines Hindernisses ist konkrete Speziallesart, keine zwingende Eigenschaft aller Register. Kopplung/Verbindung (bereits experimentell dokumentiert) setzt keinen zu überwindenden Zwischenbereich voraus; daher Brücke nicht vorschnell darin auflösen. Tunnel/Kanal können einen durch einen Bereich hindurch führenden Weg bereitstellen; mögliche gemeinsame Generalisierung als Hindernisüberwindung bleibt offen. Oberes/Unteres und räumliche Spezifikation für Über-/Unterführung; keine neue Lagegrammatik.
@@ -1316,6 +1334,12 @@ Länglicher, begrenzter Raum zur Weiterleitung; Kanal, Leitung, Rinne. **Kandida
 #### Quellenstand 09.12.2026 – Lexikon_Konkreta.md
 
 Kanal bezeichnet eine abgegrenzte Durchleitung, die baulich oder funktional realisiert sein kann.
+
+#### Quellenstand 05.12.2026 – Lexikon_Konkreta(1).md
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
+|---|---|---|
+| Kanal | Länglicher räumlicher Durchleitungsbereich mit seitlicher Begrenzung. | Wasserkanal; Rohrleitung, Rinne, Gehörgang, cable channel. Informationskanal als funktionale Analogie; keine tatsächliche Passage vorausgesetzt. |
 
 ### Fahrzeug / Träger (Querverweis)
 
@@ -1595,6 +1619,14 @@ Flüssiger Zustand, Wasser; alleinstehend Wasser, sonst ggf. Zustand. **Bestand.
 | Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
 |---|---|---|
 | Flüssigkeit | Wasser | **Autorbestätigt.** Alltagswasser als Speziallesart; chemisches H₂O phasenunabhängig separat kodieren. Die separate N-Kandidatur Wasser in §8 ist damit als Speziallesart einzuordnen; keine zusätzliche unabhängige Wurzel. |
+
+### Wasser (Quellenstand 05.12.2026)
+
+Quelle: `Sammlung/Lexikon_Konkreta(1).md`, Z. 295.
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Wasser | Stoff H₂O in seinen gewöhnlichen Erscheinungsformen; im Alltagsgebrauch auch wasserreiche Flüssigkeiten mit gelösten Bestandteilen. | Trinkwasser, Meerwasser, Wasserdampf, Eis. Flüssigkeit ist ein Zustand, Wasser eine Stoffart. In der Plansprache bereits häufig als Referenzwort benutzt; Eigenständigkeit gegenüber der historischen Flüssigkeit/Wasser-Paarung prüfen. |
 
 ### Festigkeit (Altstand 30.11.2026)
 
@@ -1989,6 +2021,12 @@ Rückstand bezeichnet den nach einer Operation verbleibenden Teil, etwa einen St
 | Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
 |---|---|---|
 | Salz | Kochsalz | Allgemeine Stofffamilie → typischer Alltagsstoff NaCl; chemischer Code gesondert. |
+
+#### Quellenstand 05.12.2026 – Lexikon_Konkreta(1).md
+
+| Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
+|---|---|---|
+| Salz | Stoff aus ionisch verbundenen Bestandteilen; Alltagsprototyp Natriumchlorid. | Kochsalz, Streusalz, Mineralsalz, Düngesalz. Zucker ist trotz ähnlicher Kristallform kein Salz; Salzigkeit ist Geschmack. Ob die engere Kochsalzlesart häufiger eigens nötig ist, bleibt zu prüfen. |
 
 ### Zucker (Kandidat; Stand 07.12.2026)
 
@@ -3479,6 +3517,12 @@ Die frühere Autorformulierung „etc.“ ist nicht einzeln aufgelöst. Am 07.12
 | Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
 |---|---|---|
 | Mund / Mündung | End- oder Randbereich eines Körpers oder Kanals, an dem Stoffe, Energie oder Information ein- oder austreten können. | Menschenmund (Speziallesart), Flussmündung, Rohrmündung, Flaschenmund. Erweiterung auf funktionale Ein-/Ausgangsstellen als Prüflesart; eine Elektrode ist nicht zwingend eine Öffnung oder ein Endstück. Ein beliebiges Loch ist allgemeiner. |
+
+#### Quellenstand 05.12.2026 – Lexikon_Konkreta(1).md
+
+| Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
+|---|---|---|
+| Mund / Mündung | Öffnung am Ende eines Körpers oder Kanals, über die Stoffe ein- oder austreten. | Menschenmund; Flussmündung, Höhlenmund, Rohrmündung, mouth of a bottle. Ein beliebiges Loch ist allgemeiner. Eigenständigkeit gegenüber Öffnung/Zielrichtung prüfen. |
 
 ### Lippe (Kandidat; Stand 07.12.2026)
 

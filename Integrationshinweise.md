@@ -818,3 +818,8 @@ Ergänzt wurden 13 historische Status-, Vorlagen- und Regelzeilen, vier Vorbemer
 Nachweistypen: 3.132 vollständige Originalzeilen; 173 umformatierte Überschriften; 16 Vorkommen bekannter Satzaufteilungen; 22 umgegliederte Tabellenzeilen. Alle 3.343 Quellstellen wurden aus den gespeicherten Zielfundstellen erneut zeichengetreu rekonstruiert. Leerzeilen und Zeilenenden sind ausgenommen. Die Kontextprüfung beschränkt sich auf die neuen Ergänzungen und bekannten Umgliederungen; keine umfassende semantische oder fachliche Validierung.
 
 Maschinenlesbarer Nachweis mit Quell-/Zielstellen und Prüfsummen: `Pruefung/Bearbeitet_nachher.json`; Ausgangsstand: `Pruefung/Bearbeitet_vorher.json`; wiederholbare Prüfung: `Pruefung/Pruefe-Bearbeitet.ps1`.
+## Integration Lexikon_Konkreta(1).md – Arbeitsstand 05.12.2026
+
+Quelle: `Sammlung/Lexikon_Konkreta(1).md`. Sechs vollständige Eintragsfassungen (Kanal, Knoten, Mund/Mündung, Spiegel, Wasser, Salz) und die Vorbemerkung wortgetreu im Lexikon ergänzt. Frühere und spätere Fassungen bleiben getrennt erhalten; Wasser steht als eigener Quelleintrag bei den Stoffzuständen. Keine neuen Übernahmen in Regeln.md oder Überlegungen.md nötig.
+
+Alle 425 nichtleeren Quellzeilen (406 unterschiedliche) nachgewiesen und aus den Zielfundstellen erneut exakt rekonstruiert: 395 direkt, 21 über Überschriftenformat, zwei über bekannte Absatzaufteilungen, sieben über wortgleiche Tabellenfelder mit ergänzten Querverweisen im Eintragsnamen. Leerzeilen und Zeilenenden ausgenommen. Quelle und bisherige Lexikonzeilen unverändert erhalten. Lokaler Nachweis: `Pruefung/Konkreta_05_nachher.json`; Ausgangsstand: `Pruefung/Konkreta_05_vorher.json`.
