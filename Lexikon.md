@@ -2,6 +2,16 @@
 
 **Arbeitsstand 07.12.2026.** Autor hat die beiden breiten Definitionskandidaten positiv bewertet und ihre Aufnahme mit dem gesamten erarbeiteten Bedeutungsspektrum beauftragt. Status: positiv bewertete Kandidaten (N); keine abschließende Unzerlegbarkeitsprüfung, keine neue Grammatik. Bei Integration als Abschnitt „Autorbewertung – Familie und Volk (Punkt 6)“ vor Punkt 5 einfügen. Ältere engere Register Familie/Haushalt und Schwarm/Herde bleiben als Vorgeschichte bzw. Prüfregister erhalten; keine automatische Streichung. Die folgenden Referenzsprachbefunde werden aus der vorangegangenen Untersuchung übernommen und wurden für diesen Nachtrag nicht einzeln erneut verifiziert.
 
+#### Eingefügtes Markdown.md (undatiert)
+
+**6. Menschliche Gemeinschaften**
+
+Französisch *famille* und Deutsch *Familie* besitzen biologische, gesellschaftliche und klassifikatorische Bedeutungen. Arabisch *qawm* umfasst Volk, Gemeinschaft und Verwandtschaftsgruppe; der letztgenannte Beleg stammt aus einem historischen Wörterbuch.&#x20;
+
+Portail lexical+1
+
+Daneben sollten wir Schwarm/Herde zu einem allgemeineren Gemeinschaftskern erweitern, ohne jede beliebige Ansammlung einzuschließen.
+
 ### Familie / Verwandtschaft / Geschlecht (N)
 
 **Allgemeiner Kern:** Gesamtheit eigenständiger Elemente mit gemeinsamer identitätsprägender Herkunft, Grundstruktur oder Erzeugungsgrundlage.
@@ -34,6 +44,16 @@ Prototyp: menschliche Familie; Sippe, Abstammungslinie, Dynastie, Geschlecht. Da
 
 **Familie** braucht eine Lesart, die auch sozial begründete Familienbindung erfasst.
 
+#### Eingefügtes Markdown.md (undatiert)
+
+**6. Menschliche Gemeinschaften**
+
+| Begriff     | Lösung                                                 | Einordnung             |
+| ----------- | ------------------------------------------------------ | ---------------------- |
+| Familie     | Sippe, Verwandtschaftsgruppe, Familie verwandter Typen | Neuer Kandidat         |
+
+**Familie** könnte eine Gruppe eng zusammengehöriger oder verwandter Einheiten bezeichnen: Menschenfamilie, Wortfamilie, Pflanzenfamilie, Produktfamilie.
+
 ### Volk / Kollektiv / Verband (N)
 
 **Allgemeiner Kern:** Gesamtheit eigenständiger Elemente, die durch ihre Beziehungen zueinander eine übergeordnete zusammengehörige Einheit bilden.
@@ -63,6 +83,22 @@ Prototypen: Menschenvolk, Bienenvolk. Die Gesamtheit besteht über die Einzelins
 | Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
 |---|---|---|
 | Schwarm/Herde | Vogelschwarm bzw. Viehherde | Mehrere konkurrierende Alltagsprototypen; keine einheitliche Spezialinstanz vorab. |
+
+#### Eingefügtes Markdown.md (undatiert)
+
+**6. Menschliche Gemeinschaften**
+
+| Begriff     | Lösung                                                 | Einordnung             |
+| ----------- | ------------------------------------------------------ | ---------------------- |
+| Volk        | Menschliche Gemeinschaft                               | Erweiterung/Kompositum |
+| Bevölkerung | Menschen eines Raumbereichs                            | Satzkonstruktion       |
+| Gemeinde    | Gemeinschaft + Ort                                     | Kompositum             |
+
+**8. Spiel und Sport**
+
+| Begriff     | Lösung                   | Einordnung    |
+| ----------- | ------------------------ | ------------- |
+| Mannschaft  | Gemeinschaft + Tätigkeit | Kompositum    |
 
 ### Gemeinsame Informationen – Unabhängigkeit und Gegenproben
 
@@ -108,6 +144,14 @@ Auftrag: Baumanalogie weiter abstrahieren, gegen vorhandene Kerne prüfen und in
 | Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
 |---|---|---|
 | Stamm | Baumstamm | Zentraler Tragkörper → pflanzlicher Stamm; andere Stammlesarten getrennt. |
+
+#### Eingefügtes Markdown.md (undatiert)
+
+**6. Menschliche Gemeinschaften**
+
+| Begriff     | Lösung                                                 | Einordnung             |
+| ----------- | ------------------------------------------------------ | ---------------------- |
+| Stamm       | Stamm, Herkunftslinie, Volksstamm                      | Bestand                |
 
 ### Ast / Spross / Ableger / Nachkomme (E)
 
@@ -308,6 +352,28 @@ Resultat, Ergebnis einer Handlung/eines Prozesses, Hervorgebrachtes; kausales He
 |---|---|---|
 | Frucht / Ertrag | Essbare Baum-/Pflanzenfrucht | Erzeugnis bzw. erlangter Ertrag als allgemeiner Arbeitskern; siehe Autorentscheidung Ernährung. |
 
+#### Eingefügtes Markdown.md (undatiert)
+
+**3. Ernährung und Landwirtschaft**
+
+| Begriff  | Lösung                                   | Einordnung               |
+| -------- | ---------------------------------------- | ------------------------ |
+| Ernte    | Frucht, Ertrag, Ergebnis einer Tätigkeit | Erweiterung              |
+
+Ich würde **Frucht** um Ertrag erweitern: Baumfrucht, Arbeitsertrag, Früchte einer Investition.
+
+### Widerhall (Kandidat; undatierte Quelle)
+
+#### Eingefügtes Markdown.md (undatiert)
+
+**1. Musik und Akustik**
+
+| Begriff     | Lösung                                                            | Einordnung                |
+| ----------- | ----------------------------------------------------------------- | ------------------------- |
+| Echo        | Widerhall, Rückkopie, Resonanz                                    | Neuer Kandidat: Widerhall |
+
+**Widerhall** wäre als allgemeiner Kandidat interessant: Eine auf eine ursprüngliche Einwirkung zurückgehende, in ihrer Gestalt oder ihrem Inhalt entsprechende Rückwirkung. Beispiele: akustisches Echo, Radarecho, gesellschaftlicher Widerhall. Abgrenzung zu Folge und Spiegelung bleibt offen.
+
 ### Resonanz / Mitschwingen (Abstrakter Prüfkandidat; Stand 07.12.2026)
 
 | Kern / Status | Allgemeiner Kern und intuitive Speziallesarten | Grenzen |
@@ -332,11 +398,25 @@ Resultat, Ergebnis einer Handlung/eines Prozesses, Hervorgebrachtes; kausales He
 
 ## Austausch und wirtschaftliche Größen
 
+#### Eingefügtes Markdown.md (undatiert)
+
+**7. Wirtschaft und Handel**
+
+Austausch und Wert müssen als abstrakte Kerne noch abschließend geklärt werden.
+
 ### Gegenseitigkeit, Austausch, Ersetzung (P)
 
 Wechselseitige Beziehung zwischen zwei Einheiten, als zwei gerichtete Instanzen derselben Relation beschreibbar. Keine neue Wurzel Austausch oder Gegenseitigkeit ohne nachgewiesenen Restgehalt; Grammatik zunächst prüfen. Anwendungen: Tauschhandel, Austausch von Spielern oder Positionen, Datenaustausch, Wärmeaustausch (kann im Alltag auch gerichteten Transfer bezeichnen), gegenseitige Anziehung, Wahrnehmung, Abhängigkeit, Hilfe, Reziprozität, beidseitige Relation in Mathematik/Logik. Symmetrie als Eigenschaft einer ganzen Relation von beidseitigem Vorliegen bei einem konkreten Paar unterscheiden. Ersetzung eines defekten Bauteils ist Neubelegung einer Rolle, auch ohne Gegentransfer; nicht mit Tausch verschmelzen.
 
 Beispiel `Ich_Wahrnehmung:Du Du_Wahrnehmung:Ich` (beidseitige Wahrnehmung, experimentelle C-Rolle). Zwei Eigentumsänderungen allein sind kein Handel; sie können unabhängige Geschenke sein. Handel benötigt verknüpfte Leistungen und die relevanten Eigentums-/Nutzungsrechte; Geber, Empfänger, Gegenstände und Zeitpunkt müssen eindeutig bleiben. Übertragung im experimentellen Bestand bezeichnet bislang inhaltserhaltende Weitergabe, nicht automatisch Rechtsübertragung. Keine neue Rollenlesart stillschweigend hinzufügen.
+
+#### Eingefügtes Markdown.md (undatiert)
+
+**7. Wirtschaft und Handel**
+
+| Begriff             | Lösung                                                   | Einordnung               |
+| ------------------- | -------------------------------------------------------- | ------------------------ |
+| Ware                | Körper + Austausch                                       | Kompositum               |
 
 ### Aufwand, Preis, Kosten, Wert, Ressource (P; keine zusätzlichen Wurzeln vorläufig)
 
@@ -365,6 +445,14 @@ Bestehenden Eintrag Geld/Zahlungsmittel erweitern, ohne Geld mit abstraktem Wert
 | Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
 |---|---|---|
 | Geld/Zahlungsmittel | Geld im Alltag | Geldform (Münze, Schein, digital) muss nicht durch unterschiedliche Wurzeln unterschieden werden. |
+
+#### Eingefügtes Markdown.md (undatiert)
+
+**7. Wirtschaft und Handel**
+
+| Begriff             | Lösung                                                   | Einordnung               |
+| ------------------- | -------------------------------------------------------- | ------------------------ |
+| Währung             | Geld + Konfiguration                                     | Kompositum               |
 
 ### Gemeinsame Entscheidung für die weitere Arbeit
 
@@ -672,6 +760,29 @@ Quelle: `Sammlung/Lexikon_Konkreta(1).md`.
 
 **Arbeitsstand 05.12.2026.** Eigenständiges Arbeitslexikon. Ein Eintrag beschreibt einen intuitiv identifizierbaren Gegenstandstyp, Stoff oder eine konkrete Struktur. Die Alltagsinstanz dient als Ausgangspunkt; die Definition erfasst den gemeinsamen typbestimmenden Kern. Beispiele sind deutsche und englische Gebrauchsweisen oder gekennzeichnete analoge Anwendungen, keine zusätzlichen Primitive. Ein Gegenstand behält seinen Typ bei Defekt oder sachfremder Verwendung. Eine bloße zufällige Eigenschaft einer Instanz definiert keinen Typ.
 
+#### Eingefügtes Markdown.md – gemeinsamer Quellenkontext
+
+Quelle: `Sammlung/Eingefügtes Markdown.md` (undatiert). Die Originaleinordnungen und Originalbezüge gelten für diesen Quellenstand.
+
+Ich unterscheide im Folgenden zwischen **Bestand**, **Erweiterung**, **neuem Kandidaten**, **Kompositum** und **Satzkonstruktion**. Bestand umfasst auch bereits dokumentierte Kandidaten. Das Pluszeichen bezeichnet hier nur die Bestandteile eines möglichen Kompositums.
+
+**Ergebnis**
+
+Von den 53 unterschiedlichen untersuchten Begriffen sehe ich insbesondere bei folgenden Kernen Potenzial:
+
+| Kern          | Allgemeinere Bedeutungen            | Maßnahme               |
+| ------------- | ----------------------------------- | ---------------------- |
+| **Wunde**     | Schadstelle, Kratzer, Beschädigung  | Neu                    |
+| **Familie**   | Sippe, Verwandtschaft, Typenfamilie | Neu                    |
+| **Widerhall** | Echo, Rückwirkung, Resonanz         | Neu, abstrakt          |
+| Gemeinschaft  | Schwarm, Herde, Mannschaft, Volk    | Erweiterung            |
+| Frucht        | Ertrag, Ergebnis, Produkt           | Erweiterung            |
+| Zeichen/Spur  | Signal, Narbe, Hinweis, Markierung  | Zusammenführung prüfen |
+| Klang         | Ton, Stimme, Geräusch               | Erweiterung            |
+| Korn          | Getreide, Sandkorn, Granulat        | Erweiterung            |
+
+Die übrigen Begriffe lassen sich zumindest semantisch auf vorhandene Kerne oder mögliche Komposita zurückführen. Einige Bestandteile sind noch Kandidaten, und die Satzkonstruktionen sind bislang nicht vollständig grammatisch validiert.
+
 ## Modell, Referenz und Zuordnung
 
 #### Gemeinsame Angaben – Konkreta, Stand 07.12.2026
@@ -703,6 +814,16 @@ Quelle: `Sammlung/Lexikon_Konkreta(1).md`.
 **Kern:** Durch eine Zuordnungsregel oder Festlegung bestimmte Beziehung zwischen Einheiten, unabhängig von Ähnlichkeit oder Kausalität. Namensschild und Schließfach, Punktevergabe im Spiel, Schlüssel und zugehöriges Schloss (bei festgelegter Zuordnung), Sitzplatzreservierung, Buchungskonto, Preiszuordnung, Kodierung, mathematische Abbildung, Rollenverteilung. `A_Zuordnung:B` als experimentelle Rollenprobe (A wird B zugeordnet); z. B. `Anna_Zuordnung:Platz 12` (Anna ist Platz 12 zugewiesen; Platz 12 als konkrete Kennung). `Zuordnung_Thema:Anzahl` als A-Probe nur bei tatsächlichem Bezug auf Anzahlen. Nicht Identität, bloßer Themenbezug oder kausale Folge. „Ein Treffer zählt drei Punkte“ bezeichnet festgelegte Zuordnung, nicht notwendig Verursachung. Die Zuordnungsrichtung und Bindung allgemeiner Regeln bleiben zu klären. Regelwerk: normative Zulässigkeit (Recht/Möglichkeit), kausale Zusammenhänge (Folge), definitorische Festlegungen (Zuordnung) auseinanderhalten.
 
 ## Wettbewerb, Spiel und Erprobung
+
+#### Eingefügtes Markdown.md (undatiert)
+
+**8. Spiel und Sport**
+
+| Begriff     | Lösung                   | Einordnung    |
+| ----------- | ------------------------ | ------------- |
+| Spielfigur  | Körper + Spiel           | Kompositum    |
+
+Spiel selbst verdient noch eine Untersuchung: Kinderspiel, Wettspiel, Schauspiel, Instrumentalspiel, mechanisches Spiel und Lichtspiel.
 
 ### Widerstreit / Konkurrenz / Kampf (N)
 
@@ -778,6 +899,26 @@ Alle neuen Rollenlesarten sind Testmaterial, nicht verbindliche Grammatik. Die g
 
 **Spur** ist im erweiterten Zeichenkern als hinterlassener Hinweis erfassbar, sofern die Einwirkung bei Bedarf spezifizierbar bleibt.
 
+#### Eingefügtes Markdown.md (undatiert)
+
+**4. Medizin und biologische Veränderungen**
+
+| Begriff  | Lösung                                         | Einordnung             |
+| -------- | ---------------------------------------------- | ---------------------- |
+| Narbe    | Spur einer früheren Verletzung                 | Speziallesart von Spur |
+
+**9. Kommunikation und Medien**
+
+| Begriff      | Lösung                                    | Einordnung               |
+| ------------ | ----------------------------------------- | ------------------------ |
+| Signal       | Zeichen, Merkmal, Hinweis                 | Erweiterung              |
+
+Spanisch *señal* ist besonders ergiebig: Zeichen, Signal, Markierung, Narbe, Spur, Hinweis und Geste.&#x20;
+
+RAE - ASALE
+
+Hier könnte eine Zusammenführung von Zeichen und Spur sinnvoll sein: **wahrnehmbares Merkmal, das auf einen anderen Sachverhalt verweist.**
+
 ### Dokument / Aufzeichnung / Inschrift (E)
 
 **Kern:** Festhaltung eines Inhalts in einer dauerhaft oder wiederholt zugänglichen Form. Alltagsinstanzen: Einkaufszettel, Foto, Tonaufnahme, Urkunde, Notiz, Zeichnung; Technik: Messprotokoll, Datenaufzeichnung, Programmcode; Wirtschaft: Buchung, Beleg; Biologie: gespeicherte genetische Information als Prüfanwendung. Dokument betont den festgehaltenen Inhalt bzw. die abgegrenzte Aufzeichnung, Speicher dessen zeitliche Verfügbarkeit, Datei die technische Handhabbarkeit. Wahrheit und amtliche Geltung sind nicht vorausgesetzt. Vorhandenes Dokument erweitern, keine neue Wurzel Aufzeichnung. Māori *tuhi* (schreiben, zeichnen, aufzeichnen), chinesisch *wén* (Muster, Schrift, Literatur; historische Register unterscheiden). Sanskrit *sūtra* (Faden, Lehrsatz, Lehrtext) als Strukturvergleich, kein Fusionsbeweis.
@@ -793,6 +934,14 @@ Alle neuen Rollenlesarten sind Testmaterial, nicht verbindliche Grammatik. Die g
 | Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
 |---|---|---|
 | Dokument | Abgrenzbare, dauerhaft oder wiederholt zugängliche Zusammenstellung aufgezeichneter Information mit bestimmbarer Einheit. | Schriftstück, digitales Dokument, Urkunde, Aufnahme. Buch ist ein geordnetes Mehrseitenformat; Datenspeicher hält Information allgemein. Ein Dokument muss nicht wahr oder amtlich sein. |
+
+#### Eingefügtes Markdown.md (undatiert)
+
+**9. Kommunikation und Medien**
+
+| Begriff      | Lösung                                    | Einordnung               |
+| ------------ | ----------------------------------------- | ------------------------ |
+| Aufzeichnung | Dokument beziehungsweise dessen Erzeugung | Bestand/Satzkonstruktion |
 
 ### Schrift / Schreiben / Text (E/P)
 
@@ -813,6 +962,14 @@ Alle neuen Rollenlesarten sind Testmaterial, nicht verbindliche Grammatik. Die g
 | Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
 |---|---|---|
 | Schrift | Handschrift | Schrift ist breiter als ihre manuelle Erzeugung. Kandidat, kein zwingender Default. |
+
+#### Eingefügtes Markdown.md (undatiert)
+
+**9. Kommunikation und Medien**
+
+| Begriff      | Lösung                                    | Einordnung               |
+| ------------ | ----------------------------------------- | ------------------------ |
+| Text         | Schrift als zusammenhängende Information  | Erweiterung              |
 
 ### Datei / Dateneinheit (Kandidat; Stand 07.12.2026)
 
@@ -884,6 +1041,14 @@ Information, Aussage, Tatsache, Zusammenhang, Fakt, Sachverhalt, Wissen; Menge/Z
 
 - **Information:** historische Lesarten Aussage, Fakt, Sachverhalt, Wissen (Z. 149–153). Prüfen: Information als Inhalt unabhängig vom Zutreffen; Wissen in strenger Lesart wahrheitsgebunden, Vermutung ungeklärt. Keine neue verbindliche Aufteilung.
 
+#### Eingefügtes Markdown.md (undatiert)
+
+**9. Kommunikation und Medien**
+
+| Begriff      | Lösung                                    | Einordnung               |
+| ------------ | ----------------------------------------- | ------------------------ |
+| Nachricht    | Information + Übertragung                 | Kompositum               |
+
 ### Übertragung (Bestand, Querverweis)
 
 Keine neue Definition: Sprache_Lexikon_neu.md führt den experimentellen Kandidaten bereits als **quellabhängige Weitergabe eines spezifizierten Inhalts durch einen Träger unter Erhalt der für diesen Inhalt relevanten Identität bzw. unterscheidbaren Merkmale**. `A_Übertragung:C`: A ist Träger, C Inhalt; B bezeichnet die Übertragungsinstanz. Keine automatische erfolgreiche Wahrnehmung, Wahrheit oder Eigentumsübertragung. A `Übertragung_Dauer:5 Sekunden`; B `Kabel_Übertragung:Information`, `Licht_Übertragung:Optik`; C `Ich_Mittel:Übertragung`. `Kabel_Fähigkeit:Kabel_Übertragung:Information` bezeichnet Eignung, nicht aktuelle Weitergabe. `Glas_Fähigkeit:Glas_Übertragung:Optik` als experimentelle Kurzform für Durchsichtigkeit; vollständiger Materialtest verlangt Weg, Grenzen und stofflichen Einschluss. Bloßer Lichtdurchgang genügt nicht für erkennbare optische Merkmale. Durchlässigkeit bleibt als eigenständige Wurzel abgelehnt; Fähigkeit/Möglichkeit plus Passage/Übertragung nach bisherigem Arbeitsstand. Leeres Loch, mattes Glas, unabhängig erzeugte Kopie und ungenutztes Kabel als Gegenproben. Frühere Definition und offene Fragen beibehalten; keine neue Grammatik.
@@ -899,6 +1064,20 @@ Stimme bereits unter Punkt 1 als Kandidat definiert: einem Individuum oder einer
 | Kern / Status | Allgemeiner Kern und intuitive Speziallesarten | Grenzen |
 |---|---|---|
 | Stimme / Ausdruck (N) | Einem Individuum oder einer eigenständigen Quelle zuordenbarer wahrnehmbarer Ausdruck bzw. Beitrag. Sprechstimme, Tierruf, Meinungsäußerung, Wahlstimme, musikalische Stimme. | Stimme nicht mit Klang gleichsetzen; eine heisere Stimme enthält keine Meinung, schriftliche Wahlstimmen sind nicht akustisch. Individueller Ausdruck und Beitrag als gemeinsame Kernhypothese prüfen. Vorherige Sprachbelege: engl. voice, span. voz, jap. koe (声); Vorkommenshäufigkeit der einzelnen übertragenen Lesarten noch ungeprüft. |
+
+#### Eingefügtes Markdown.md (undatiert)
+
+**1. Musik und Akustik**
+
+| Begriff     | Lösung                                                            | Einordnung                |
+| ----------- | ----------------------------------------------------------------- | ------------------------- |
+| Stimme      | Klang in seiner biologischen Speziallesart                        | Erweiterung               |
+
+**9. Kommunikation und Medien**
+
+| Begriff      | Lösung                                    | Einordnung               |
+| ------------ | ----------------------------------------- | ------------------------ |
+| Stimme       | Klang                                     | Erweiterung              |
 
 ### Ausdruck (P)
 
@@ -1110,6 +1289,15 @@ Die Lesart folgt aus dem Kontext, keine zusätzliche allgemeine Aussage über Wa
 |---|---|---|
 | Weg / Bahn (experimenteller Bestand) | Gerichteter, zusammenhängender räumlicher Verlauf einer konkreten Fortbewegung oder Weitergabe. | Durchlaufene Strecke, Flugbahn. Der bisherige experimentelle Kern meint realisierten Verlauf. Fußweg und Fahrbahn als physische Strukturen sowie geplante Routen sind mögliche Erweiterungen, keine bereits bestätigte Lesart. |
 
+#### Eingefügtes Markdown.md (undatiert)
+
+**10. Verkehr und Infrastruktur**
+
+| Begriff       | Lösung               | Einordnung    |
+| ------------- | -------------------- | ------------- |
+| Strecke       | Raumbereich bzw. Weg | Bestand       |
+| Bahn          | Weg, Schiene         | Bestand       |
+
 ### Schiene / Führung / Lenkung (E; positiv bewertet)
 
 **Kern:** Einwirkung oder Struktur, die den Verlauf eines anderen Vorgangs auf bestimmte Möglichkeiten ausrichtet. Schiene, Schubladenführung, Wegführung, Anleitung, Erziehung, Leitung von Menschen, Unternehmensführung, Programmsteuerung, Wellenführung, magnetischer Einschluss, Ausrichtung eines Lösungsverfahrens durch Nebenbedingungen. Führung setzt keine vollständige Kontrolle voraus; statische Führungsschiene kann unbenutzt sein. Māori *arataki* als Vergleichshinweis für führen, leiten, anleiten. A `Führung_Qualität` – die Führung ist gut; B `Schiene_Führung:Rad` – die Schiene führt das Rad; `Ich_Führung:Du` – ich leite dich; C `Ich_Wunsch:Führung` – ich wünsche Führung. Die direkten Rollenlesarten sind Prüfproben; tatsächliche Lenkung und bereitgestellte Führungsstruktur unterscheiden. Folge zur Herbeiführung nutzen.
@@ -1150,6 +1338,21 @@ Die Lesart folgt aus dem Kontext, keine zusätzliche allgemeine Aussage über Wa
 |---|---|---|
 | Station | Örtlich zugeordnete Funktionsstelle innerhalb eines größeren Transport-, Arbeits- oder Versorgungssystems. | Bahnstation, Ladestation, Messstation, Pflegestation. Der Ort kann vorübergehend unbenutzt sein. Kein beliebiger Ort ist Station; Knotenpunkt nur bei struktureller Vernetzung. |
 
+#### Eingefügtes Markdown.md (undatiert)
+
+**1. Musik und Akustik**
+
+| Begriff     | Lösung                                                            | Einordnung                |
+| ----------- | ----------------------------------------------------------------- | ------------------------- |
+| Takt        | Glied/Abschnitt in einem zeitlichen Muster; bei Taktschlag Impuls | Bestand                   |
+
+**10. Verkehr und Infrastruktur**
+
+| Begriff       | Lösung               | Einordnung    |
+| ------------- | -------------------- | ------------- |
+| Haltestelle   | Station              | Speziallesart |
+| Umschlagplatz | Station + Ware       | Kompositum    |
+
 ### Knoten / Gliederungsstelle (Bestand/E)
 
 Verknüpfungs- oder Verzweigungsstelle von Gliedern, Strängen, Wegen oder funktionalen Verbindungen. Seilknoten, Gelenk-/Abschnittsgrenze, Netzknoten, Verkehrsknoten, elektrischer Knoten, Anschluss, Graphenknoten. Nicht jedes Glied ist eine Verknüpfungsstelle; ein Knoten kann auch zwei Glieder verbinden, ohne Verzweigung. Gegen Glied/Station und Hafen abgrenzen. Keine zusätzliche Wurzel für Verkehrsknoten oder Haltestelle.
@@ -1187,6 +1390,15 @@ Lokalisierte Verknüpfung mehrerer Elemente; Knoten, Knotenpunkt. **Kandidat.**
 | Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
 |---|---|---|
 | Knoten | Örtlich konzentrierte Verknüpfungs- oder Verzweigungsstelle von Strängen oder Verbindungen. | Seilknoten; Netzknoten, Verkehrsknoten, graph node. Ein Schwellknoten ohne Verknüpfung fällt eher unter Verdickung. |
+
+#### Eingefügtes Markdown.md (undatiert)
+
+**2. Elektrizität und Energie**
+
+| Begriff       | Lösung                                                     | Einordnung       |
+| ------------- | ---------------------------------------------------------- | ---------------- |
+| Elektrode     | Anschlussglied + elektrische Ladung                        | Kompositum       |
+| Kontaktstelle | Berührungsstelle bzw. gemeinsamer Ort zweier Oberflächen   | Satzkonstruktion |
 
 ### Brücke / Überbrückung (E; als eigener Kandidat beibehalten)
 
@@ -1359,6 +1571,14 @@ Kanal bezeichnet eine abgegrenzte Durchleitung, die baulich oder funktional real
 |---|---|---|
 | Fahrzeug/Träger | Auto | Naheliegende Alltagsspezialisierung, aber Prototyp kulturell und kontextuell abhängig. Fahrrad/Boot/Flugzeug ggf. Komposita. |
 
+#### Eingefügtes Markdown.md (undatiert)
+
+**10. Verkehr und Infrastruktur**
+
+| Begriff       | Lösung               | Einordnung    |
+| ------------- | -------------------- | ------------- |
+| Fahrspur      | Fahrzeug + Streifen  | Kompositum    |
+
 ### Kopplung / Verbindung (Querverweis)
 
 - Kopplung/Verbindung bleibt als vorhandener experimenteller Kandidat für Erreichbarkeit/Wechselwirkung; Brücke und Hafen nicht automatisch synonym.
@@ -1476,6 +1696,19 @@ Klang (Original ohne weitere Definition). **Bestand.**
 |---|---|---|
 | Donner | Dröhnen, Getöse, donnernder Klang, engl. thunder auch lautes Getöse. | P: Klang mit großer Intensität bzw. kurzer Schallimpuls. |
 
+#### Eingefügtes Markdown.md (undatiert)
+
+**1. Musik und Akustik**
+
+| Begriff     | Lösung                                                            | Einordnung                |
+| ----------- | ----------------------------------------------------------------- | ------------------------- |
+| Ton         | Klang                                                             | Bestand                   |
+| Klangkörper | Körper + Klang                                                    | Kompositum                |
+
+Ungarisch *hang* umfasst Klang, Stimme und Ton. Das spricht dafür, Klang wesentlich breiter zu verwenden. Französisch *écho* bezeichnet sowohl reflektierte Wellen als auch die Resonanz eines Ereignisses in der Öffentlichkeit.&#x20;
+
+Online Angol Tanszék+1
+
 ### Geruch (Altstand 30.11.2026)
 
 Geruch (Original ohne weitere Definition). **Bestand.**
@@ -1547,6 +1780,16 @@ Sichtbares Farbspektrum, im Original als Zahl 0–9 vorgesehen. **Bestand; keine
 | Schlamm/Brei – Teig – Knetmasse – Creme | Zusammenhängende leicht verformbare Masse zwischen frei fließender Flüssigkeit und formstabilem Festkörper; stoffliche Zusammensetzung und Formhaltigkeit variieren. Statt vier sehr ähnlicher allgemeiner Konsistenzkerne zunächst eine breite Massendefinition und spezifizierte stoffliche/zweckbezogene Lesarten prüfen. |
 | Sand/Korn – Staub – Flocke – Splitter | Diskrete Stoffeinheiten, unterschieden durch Größe, Form und Herkunft. Korn kann generischer Einzelkörper einer Schüttung bleiben; Flocke und Splitter enthalten zusätzliche Geometrie bzw. Abtrennungsherkunft. |
 
+#### Eingefügtes Markdown.md (undatiert)
+
+**5. Stoffliche Beschaffenheit**
+
+Spanisch *polvo* und Englisch *powder/dust* stützen die gemeinsame Familie aus Staub, Pulver und feinsten Stoffteilchen.&#x20;
+
+RAE - ASALE
+
+Keine zusätzliche Wurzel erforderlich.
+
 ### Material (Altstand 30.11.2026)
 
 **Kandidat; möglicher semantischer Partner von Thema.** Stoff, der zur physischen Zusammensetzung eines Gegenstands oder Systems beiträgt. Die alternative Kernlesart von Thema ist inhaltlicher bzw. informationeller Bezug (abstrakt); Material ist stoffliche Konstitution (konkret). Die bisherige breite Definition von Thema einschließlich stofflicher Lesart bleibt als historische Alternative erhalten, soll aber gegen diese Trennung getestet werden. Kein festes morphologisches Verhältnis vorgegeben.
@@ -1561,6 +1804,15 @@ Sichtbares Farbspektrum, im Original als Zahl 0–9 vorgesehen. **Bestand; keine
 | Bestehender Kern | Konkretum bzw. bisherige Beispiele | Status / Abgrenzung |
 |---|---|---|
 | Material | Stoff, aus dem etwas besteht | Bestand; Relation bzw. Stoffbezug, keine eigenständige konkrete Stoffart. |
+
+#### Eingefügtes Markdown.md (undatiert)
+
+**2. Elektrizität und Energie**
+
+| Begriff       | Lösung                                                     | Einordnung       |
+| ------------- | ---------------------------------------------------------- | ---------------- |
+| Leiter        | Material, das den Durchgang elektrischer Ladung ermöglicht | Satzkonstruktion |
+| Isolator      | Material, das einen bestimmten Durchgang verhindert        | Satzkonstruktion |
 
 ### Gewicht (Altstand 30.11.2026)
 
@@ -1676,6 +1928,12 @@ Autor: Temperaturintervall. Die Bedeutung der unspezifizierten Konstruktion mit 
 |---|---|---|
 | Elektrizität / Blitz (N, abstrakter Querverweis) | Elektrische Erscheinungen im Zusammenhang mit elektrischen Ladungen; Gewitterblitz als intuitive natürliche Speziallesart. | Tamil [miṉ மின்](https://agarathi.com/word/%E0%AE%AE%E0%AE%BF%E0%AE%A9%E0%AF%8D): Blitz, Glanz; elektrische Wortbildungen. Historisches Register und moderne technische Erweiterung unterscheiden; allgemeine Beleuchtung, Energie, Ladung, Strom und Impuls bleiben unterscheidbar. Nicht jeder Lichtblitz ist elektrisch. Keine doppelte Wurzel für denselben Kern. |
 
+#### Eingefügtes Markdown.md (undatiert)
+
+**2. Elektrizität und Energie**
+
+Hier sehe ich keinen zwingenden neuen Konkretum-Kern. Elektrische Ladung ist allerdings als abstrakter Größenkandidat weiter zu prüfen.
+
 ### Impuls (Bestand, abstrakter Querverweis; Stand 07.12.2026)
 
 | Kern / Status | Allgemeiner Kern und intuitive Speziallesarten | Grenzen |
@@ -1711,6 +1969,14 @@ Autor: Temperaturintervall. Die Bedeutung der unspezifizierten Konstruktion mit 
 | Rückstand / Rest | Anteil eines Ausgangsganzen, der nach einer Veränderung, Nutzung, Entnahme oder Operation verbleibt. Materielle und abstrakte Reste. | Rest, Überbleibsel, Rückstände, Asche, Bodensatz, Rückstände eines chemischen Vorgangs, Produktionsrest, sterbliche Überreste; spanisch residuo (verbleibender Anteil und Produkt der Zersetzung). Ein nutzbarer Rest ist ebenfalls Rückstand; Schmutz/Abfall sind nur kontextuell Reststoffe. Rückstand im Wettbewerb als übertragene Distanzlesart nicht automatisch eingeschlossen. |
 
 Rückstand bezeichnet den nach einer Operation verbleibenden Teil, etwa einen Stoffrest oder einen Divisionsrest.
+
+#### Eingefügtes Markdown.md (undatiert)
+
+**5. Stoffliche Beschaffenheit**
+
+| Begriff  | Lösung                             | Einordnung    |
+| -------- | ---------------------------------- | ------------- |
+| Schlacke | Rückstand + Temperatur             | Kompositum    |
 
 ### Klumpen / Knolle (Kandidat; Stand 07.12.2026)
 
@@ -1754,6 +2020,14 @@ Rückstand bezeichnet den nach einer Operation verbleibenden Teil, etwa einen St
 |---|---|---|
 | Französisch glaire | Historisch rohes Eiweiß, eiweißhaltiger Überzug für Buchbindungen, zäher Körperschleim. | Schleim/Gel als konsistenzbezogener Stoffkern: viskoses, häufig fadenziehendes oder gelartiges Medium. Ein klebriger Schleim ist nicht automatisch ein Klebstoff; der Unterschied zwischen Konsistenz und Bindefunktion bleibt. |
 | Japanisch nebari 粘り | Klebrigkeit, Zähflüssigkeit und Beharrlichkeit. | Abstrakter Kern Zähigkeit/Beharrlichkeit als Erweiterung prüfen; Schleim, Harz, Klebstoff bleiben stoffliche Spezialbereiche. Haftung an anderer Oberfläche ist nicht dasselbe wie Viskosität im Stoffinneren. |
+
+#### Eingefügtes Markdown.md (undatiert)
+
+**5. Stoffliche Beschaffenheit**
+
+| Begriff  | Lösung                             | Einordnung    |
+| -------- | ---------------------------------- | ------------- |
+| Gel      | Schleim/Gel                        | Bestand       |
 
 ### Stein (Kandidat; Stand 07.12.2026)
 
@@ -1825,6 +2099,20 @@ Rückstand bezeichnet den nach einer Operation verbleibenden Teil, etwa einen St
 |---|---|---|
 | Sand / Korn | Kleine, einzeln abgrenzbare Einheiten eines Stoffes oder einer Ansammlung; kontextuell auch die entsprechende lose Stoffmenge. | Getreidekorn, Sandkorn, Salzkorn, Granulat, Perle, Kies, Schotter; Kleinstteil und geringe Menge als übertragene Register. Sand als typische mineralische Mengenlesart. Sehr feine lose Feststoffmenge: Mehl/Pulver/Staub. Entwicklungsrolle gehört zu Keim/Samen. Nicht jede abstrakte Einheit ohne kontextuellen Bezug ist ein Korn. |
 
+#### Eingefügtes Markdown.md (undatiert)
+
+**3. Ernährung und Landwirtschaft**
+
+| Begriff  | Lösung                                   | Einordnung               |
+| -------- | ---------------------------------------- | ------------------------ |
+| Getreide | Korn; Pflanzenart: Gras + Korn           | Speziallesart/Kompositum |
+
+**5. Stoffliche Beschaffenheit**
+
+| Begriff  | Lösung                             | Einordnung    |
+| -------- | ---------------------------------- | ------------- |
+| Schotter | Korn + Stein                       | Kompositum    |
+
 ### Tropfen (Kandidat; Stand 07.12.2026)
 
 | Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
@@ -1854,6 +2142,14 @@ Rückstand bezeichnet den nach einer Operation verbleibenden Teil, etwa einen St
 | Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
 |---|---|---|
 | Schaum | Verbund zahlreicher Gasblasen in einer flüssigen oder festen Trägersubstanz. | Badeschaum, Bierschaum, Schaumstoff, foam. Wolke enthält schwebende Partikel; Schaum geschlossene/offene Gaszellen im Träger. |
+
+#### Eingefügtes Markdown.md (undatiert)
+
+**5. Stoffliche Beschaffenheit**
+
+| Begriff  | Lösung                             | Einordnung    |
+| -------- | ---------------------------------- | ------------- |
+| Schaum   | Schaum, Schaumstoff, Blasenverband | Bestand       |
 
 ### Feuer (Kandidat; Stand 07.12.2026)
 
@@ -1912,6 +2208,21 @@ Rückstand bezeichnet den nach einer Operation verbleibenden Teil, etwa einen St
 | Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
 |---|---|---|
 | Mehl / Pulver / Staub | Lose Stoffmenge aus sehr feinen Feststoffteilchen, unabhängig von ihrer Entstehungsart. | Getreidemehl als intuitive Speziallesart, Holz-/Knochen-/Gesteinsmehl, Hausstaub, Mineralpulver. Wolke bezeichnet die schwebende Anordnung; Korn die abgrenzbare Einzeleinheit. Feine Zerteilung, Fragmentierung und Auflösung eines größeren Zusammenhangs als mögliche übertragene Lesarten, keine pauschale Gleichsetzung mit Niederlage. Siehe Autorentscheidung Ernährung. |
+
+#### Eingefügtes Markdown.md (undatiert)
+
+**3. Ernährung und Landwirtschaft**
+
+| Begriff  | Lösung                                   | Einordnung               |
+| -------- | ---------------------------------------- | ------------------------ |
+| Mehl     | Staub + Korn                             | Kompositum               |
+
+**5. Stoffliche Beschaffenheit**
+
+| Begriff  | Lösung                             | Einordnung    |
+| -------- | ---------------------------------- | ------------- |
+| Pulver   | Staub, feinkörniger Stoff          | Erweiterung   |
+| Ruß      | Staub + Feuer                      | Kompositum    |
 
 ### Schlamm / Brei (Kandidat; Stand 07.12.2026)
 
@@ -2011,6 +2322,14 @@ Rückstand bezeichnet den nach einer Operation verbleibenden Teil, etwa einen St
 | Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
 |---|---|---|
 | Öl / Fett | Stofffamilie überwiegend wasserabweisender, typischerweise lipider oder ölartig kohlenwasserstoffbasierter Substanzen. | Speiseöl, Schmieröl, Körperfett, Maschinenfett, Schmiere, Mineralöl. Flüssigkeit/halbfeste Konsistenz unterscheiden; Schmierung und Reichhaltigkeit als weitere Prüfregister (Punkt 5). Wasserabweisung allein reicht nicht. Chemische Abgrenzung von Fett und Mineralöl offen. |
+
+#### Eingefügtes Markdown.md (undatiert)
+
+**5. Stoffliche Beschaffenheit**
+
+| Begriff  | Lösung                             | Einordnung    |
+| -------- | ---------------------------------- | ------------- |
+| Schmiere | Öl/Fett beziehungsweise Brei       | Speziallesart |
 
 ### Salz (Kandidat; Stand 07.12.2026)
 
@@ -2442,6 +2761,18 @@ Schlechtheit, Unzulänglichkeit; `Fahrrad_Zustand:Unzulänglichkeit` defekt. **B
 |---|---|---|
 | Speicher | Gedächtnis / Datenspeicher | Konkurrierende stoffliche, energetische, biologische und technische Spezialformen. Batterie als Speicher+Energie bevorzugt prüfen. |
 
+#### Eingefügtes Markdown.md (undatiert)
+
+**7. Wirtschaft und Handel**
+
+| Begriff             | Lösung                                                   | Einordnung               |
+| ------------------- | -------------------------------------------------------- | ------------------------ |
+| Vorrat              | Gespeicherter, später verfügbarer Inhalt                 | Erweiterung von Speicher |
+
+Englisch *stock* umfasst Vorrat, Warenbestand und Viehbestand.&#x20;
+
+English meaning - Cambridge Dictionary
+
 ## Raum, Zeit, Richtung und Bewegung
 
 ### Ort (Altstand 30.11.2026)
@@ -2736,6 +3067,14 @@ Quelle: Vokabeln Z. 95–96, 390–395; XY-Deutsch Z. 53–61.
 - B: Ich_Regelmäßigkeit:Klavierspiel – Ich spiele gewöhnlich Klavier (Prüfung der habitualen Lesart).
 - C: Klavierspiel_Eigenschaft:Regelmäßigkeit – regelmäßiges Klavierspiel.
 
+#### Eingefügtes Markdown.md (undatiert)
+
+**1. Musik und Akustik**
+
+| Begriff     | Lösung                                                            | Einordnung                |
+| ----------- | ----------------------------------------------------------------- | ------------------------- |
+| Rhythmus    | Regelmäßigkeit bzw. zeitliches Muster                             | Erweiterung               |
+
 ### Vorgänger (Altstand 30.11.2026)
 
 Element, Zustand oder Ereignis, das in einer relevanten Ordnung vor einem anderen liegt; nicht notwendigerweise unmittelbar, falls nicht spezifiziert. Vorläufer, frühere Instanz; für Ordinalzahlen Zahl der Vorgänger in geordneter Menge. Nicht mit kausalem Ursprung gleichsetzen. **Kandidat.**
@@ -2767,6 +3106,15 @@ Juristisch relevanter Besitz, Besitzrecht, Anrecht; nicht bloß faktisches Haben
 - C: kein belegtes Beispiel.
 
 **XY-Ergänzung (30.11.2026):** XY: rechtlicher Besitz, über bloße Zuordnung/faktisches Haben hinaus. (Vokabeln, Z. 478–480; XY-Deutsch, Z. 89–90)
+
+#### Eingefügtes Markdown.md (undatiert)
+
+**7. Wirtschaft und Handel**
+
+| Begriff             | Lösung                                                   | Einordnung               |
+| ------------------- | -------------------------------------------------------- | ------------------------ |
+| Vermögen            | Eigentum + Wert; alternativ Fähigkeit im Register Können | Kompositum/Bestand       |
+| Eigentumsgegenstand | Etwas, das jemand besitzt                                | Satzkonstruktion         |
 
 ### Recht (Altstand 30.11.2026)
 
@@ -2866,6 +3214,22 @@ Die Ergebnisse des Einzelvergleichs und der anschließenden Diskussion werden au
 
 **Beziehungstest:** Mutualismus (+/+), Kommensalismus (+/0), Parasitismus (+/−), Konkurrenz (−/−), Amensalismus (0/−); Zeichen hier nur wissenschaftliche Metanotation. Die Auswirkungen sind biologisch/ökonomisch, nicht zwingend moralisch. `A_Mittel:B`, `A_Nahrung:B`, `A_Folge:B/Funktion` als experimentelle Teilbeschreibungen: Nutzung bzw. Erhaltung von A und Beeinträchtigung von B. Der gemeinsame Bezug auf dieselbe Nutzung, Graduierung der Beeinträchtigung und Rollenbindung sind noch offen. Nahrung allein erfasst etwa Brutparasitismus nicht. Gast/Wirt muss gegen bloße Nutzung, Beute, Diebstahl und allgemeine Abhängigkeit geprüft werden. Keine endgültige Kompositafestlegung.
 
+#### Eingefügtes Markdown.md (undatiert)
+
+**4. Medizin und biologische Veränderungen**
+
+| Begriff  | Lösung                                         | Einordnung             |
+| -------- | ---------------------------------------------- | ---------------------- |
+| Wunde    | Schadstelle, Verletzung, Beschädigung, Kratzer | Neuer Kandidat         |
+| Geschwür | Wunde + Gewebe                                 | Kompositum             |
+| Erreger  | Keim + Krankheit                               | Kompositum             |
+
+Japanisch *kizu* (傷) umfasst Wunde, Kratzer, Riss, Materialbeschädigung und seelische Verletzung.&#x20;
+
+TKG Japanese-English Learner's Dictionary+1
+
+**Wunde/Schadstelle** wäre damit ein sehr guter allgemeiner Kern: eine durch Schädigung entstandene örtliche Beeinträchtigung einer Struktur.
+
 ## Autorentscheidung und vertiefte Prüfung – Ernährung, 07.12.2026
 
 **Autorbewertung 07.12.2026:** Die Ergebnisse der vertieften Untersuchung sind positiv bewertet und zur Aufnahme in den Arbeitsbestand freigegeben. Die erweiterten Kerne unten und in den Bestandszeilen gelten als Arbeitsdefinitionen. Honig/Sirup und Gewürz/Würze bleiben Kandidaten; die genaue Fusion von Korn/Samen/Ei und Frucht/Ernte sowie ihre Rollenbindung bleiben ausdrücklich prüfbar. Die bestätigten biologischen Gruppen behalten Status S. Die Spezialinstanz Bienenhonig ist durch ihre biologische Herstellung bestimmt; die allgemeinere Wurzel umfasst auch andere konzentrierte süße Stoffe. Getreidemehl, Pulver und Staub werden vorläufig unter demselben Kern geführt. Die hier dokumentierten Erweiterungen haben Vorrang vor älteren engeren Definitionen.
@@ -2882,6 +3246,19 @@ Die Ergebnisse des Einzelvergleichs und der anschließenden Diskussion werden au
 | Frucht / Ertrag / Ernte (E/P) | Aus einer Entwicklung/Tätigkeit hervorgegangenes, als Ergebnis erfassbares Gut bzw. Resultat. Frucht als Erzeugnis, Ernte als erlangter Ertrag; Rollen ausdrücklich spezifizieren, wenn nötig. | [Māori hua](https://maoridictionary.co.nz/search?keywords=hua): Frucht, Ei, Nachwuchs, Ergebnis, Gewinn, auch negative Resultate im Beleg 1907; [Sanskrit phala](https://sanskritdictionary.com/?q=phala): Frucht, Ertrag, Folge, Belohnung/Bestrafung, Zins. [Chinesisch shōuhuò](https://dict.revised.moe.edu.tw/dictView.jsp?ID=129940&la=1&powerMode=0): Ernte, erlangtes Ergebnis, Erkenntnis, Leistung (historische Han-/Tang-Belege). [Klassisch-arabisch ḥaṣada](https://www.arabic-english-dictionary.com/content/06_h/109_hsd): ernten, Folgen des eigenen Handelns erfahren (Sprichwort). [Biblisch-hebräisch qāṣar](https://seethebible.org/bible/deuteronomy/24/19): ernten, bildlich Folgen von gutem/schlechtem Handeln. Letztere sind bildliche Textbelege, keine Häufigkeitsmessung. Ergebnis weder zwingend positiv noch selbst erzeugt; auch fremde Frucht kann geerntet werden. Folge bezeichnet die Kausalrelation, Erfolg Zielerreichung, Eigentum Besitzverhältnis. Erntevorgang (Einsammeln) und Ergebnis unterscheiden; erst Ausdrucksmöglichkeiten prüfen, keine zweite Wurzel beschlossen. |
 
 **Prüfbeispiele (experimentell):** `Arbeit_Frucht:Geld` (Arbeit bringt Geld als Ertrag hervor); `Ich_Ernte:Geld` (ich erlange Geld als Ertrag; nur bei akzeptierter Rollenlesart, keine festgesetzte Grammatik). Vergleich: `Ich_Folge:Geld` drückt Verursachung aus; `Ich_Eigentum:Geld` Eigentum. Kein allgemeines Erhaltens- oder Aufnahmeprimitiv aus diesen Beispielen ableiten. Ernte als eigenständige Wurzel nur dann, wenn die Empfängerperspektive mit vorhandenen Mitteln nicht sinnvoll spezifiziert werden kann.
+
+#### Eingefügtes Markdown.md (undatiert)
+
+**3. Ernährung und Landwirtschaft**
+
+| Begriff  | Lösung                                   | Einordnung               |
+| -------- | ---------------------------------------- | ------------------------ |
+| Honig    | Zucker + Flüssigkeit                     | Erweiterung/Kompositum   |
+| Gewürz   | Nahrung + Geschmack                      | Kompositum               |
+
+Spanisch *grano* umfasst Getreidekorn, Sandkorn, kleine Stoffteilchen und sogar Hautpickel. *Miel* bezeichnet neben Bienenhonig auch bestimmte Zuckersirupe. *Cosecha* umfasst die Ernte und allgemein die Ergebnisse einer Tätigkeit.&#x20;
+
+RAE - ASALE+2
 
 ## Körper und Versorgung
 
@@ -3136,6 +3513,14 @@ Die frühere Autorformulierung „etc.“ ist nicht einzeln aufgelöst. Am 07.12
 |---|---|---|
 | Pilz (S; siehe Lebensgruppen oben) | Organismus der biologischen Gruppe Fungi. | Hutpilz als intuitive Speziallesart; Schimmel, Hefe und Myzelorganismus gehören zur allgemeinen Gruppe. Bloße Pilzform eines Bauteils genügt nicht. |
 
+#### Eingefügtes Markdown.md (undatiert)
+
+**3. Ernährung und Landwirtschaft**
+
+| Begriff  | Lösung                                   | Einordnung               |
+| -------- | ---------------------------------------- | ------------------------ |
+| Pilz     | Pilz einschließlich Schimmel und Hefe    | Vorhandener Kandidat     |
+
 ### Säugetier (S; Autorpräzisierung 07.12.2026)
 
 #### Bisher integrierte Konkreta-Fassung – Arbeitsstand 06.12.2026
@@ -3315,6 +3700,14 @@ Die frühere Autorformulierung „etc.“ ist nicht einzeln aufgelöst. Am 07.12
 | Lebensgruppe / Lebensform | Intuitiver Arbeitskern | Status |
 |---|---|---|
 | Parasit | Lebensweise eines Organismus, der in enger Wirtsbeziehung auf dessen Kosten profitiert; keine taxonomische Gruppe. | Prüfregister P: Eigenständigkeit zurückgestellt; Gast/Wirt + Nutzen/Schaden bzw. Kompositum prüfen. Siehe Punkt 4. |
+
+#### Eingefügtes Markdown.md (undatiert)
+
+**4. Medizin und biologische Veränderungen**
+
+| Begriff  | Lösung                                         | Einordnung             |
+| -------- | ---------------------------------------------- | ---------------------- |
+| Parasit  | Lebewesen, das auf Kosten eines anderen lebt   | Vorhandener Kandidat   |
 
 ### Kraut (Kandidat; Stand 07.12.2026)
 
@@ -4562,6 +4955,14 @@ Ansammlung kleinster Schwebepartikel (Original S. 21); Wolke, Staubwolke, Rauchw
 |---|---|---|
 | Quelle | Wasserquelle | Allgemeine Quelle → natürlicher Wasseraustritt. Informationsquelle bleibt allgemein verfügbar. |
 
+#### Eingefügtes Markdown.md (undatiert)
+
+**2. Elektrizität und Energie**
+
+| Begriff       | Lösung                                                     | Einordnung       |
+| ------------- | ---------------------------------------------------------- | ---------------- |
+| Energiequelle | Quelle + Energie                                           | Kompositum       |
+
 ### Senke (Kandidat; Stand 07.12.2026)
 
 | Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Anwendungen / Grenze |
@@ -4574,6 +4975,14 @@ Ansammlung kleinster Schwebepartikel (Original S. 21); Wolke, Staubwolke, Rauchw
 |---|---|---|
 | Feld | Räumlich abgegrenzte zusammenhängende Zone, die durch gleichartige Belegung, einen gemeinsamen Nutzungszweck oder einen dort verteilten Einfluss bestimmt ist. | Ackerfeld, Spielfeld, Tabellenfeld, Magnetfeld. Die physikalische Feldlesart erfordert eine verteilte Größe; eine reine Begrenzung ist bereits Raumbereich. Eigenständigkeit und Breite besonders prüfen. |
 | Beet (P) | Abgegrenztes Bett aus einem tragenden oder aufnehmenden Medium, in dem gezielt gleichartige Elemente angeordnet sind oder wachsen. | Blumenbeet, Pflanzbeet, filter bed als Analogie. Nutzungsgebundener Spezialfall von Feld/Bett; nicht jeder Garten ist ein Beet. |
+
+#### Eingefügtes Markdown.md (undatiert)
+
+**8. Spiel und Sport**
+
+| Begriff     | Lösung                   | Einordnung    |
+| ----------- | ------------------------ | ------------- |
+| Spielfeld   | Feld                     | Speziallesart |
 
 ### Wald (Kandidat; Stand 07.12.2026)
 
@@ -4829,11 +5238,27 @@ Ansammlung kleinster Schwebepartikel (Original S. 21); Wolke, Staubwolke, Rauchw
 |---|---|---|
 | Kugel | Körper mit annähernd gleichem Abstand seiner Oberfläche vom Mittelpunkt in allen Richtungen. | Ball, Globus, Kugellagerkugel, sphere. Formbegriff; eine Hohlkugel kann Schale sein. |
 
+#### Eingefügtes Markdown.md (undatiert)
+
+**8. Spiel und Sport**
+
+| Begriff     | Lösung                   | Einordnung    |
+| ----------- | ------------------------ | ------------- |
+| Ball        | Kugel                    | Speziallesart |
+
 ### Scheibe (Kandidat; Stand 07.12.2026)
 
 | Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
 |---|---|---|
 | Scheibe | Flacher, annähernd runder Körper mit deutlich geringerer Dicke als Durchmesser. | Holzscheibe, Bremsscheibe, Datenscheibe, disk. Platte ist nicht notwendig rund. |
+
+#### Eingefügtes Markdown.md (undatiert)
+
+**8. Spiel und Sport**
+
+| Begriff     | Lösung                   | Einordnung    |
+| ----------- | ------------------------ | ------------- |
+| Zielscheibe | Scheibe + Zielrichtung   | Kompositum    |
 
 ### Walze / Rolle (Kandidat; Stand 07.12.2026)
 

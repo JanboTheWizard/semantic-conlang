@@ -115,3 +115,9 @@ Definition und deutsche Referenzlesarten. **Kandidat.**
 - C: Konstruktion — deutsche Bedeutung.
 
 Verwende in den Beispielen bereits definierte Primitive. Konkrete Referenten, Namen, Zahlen und Einheiten dürfen zur Spezifikation dienen; keine undefinierten allgemeinen Begriffe als heimliche Primitive einführen. Wenn eine Position nicht sinnvoll oder eindeutig belegt werden kann, vermerke die Lücke.
+
+## Langfristiges Prüfkriterium – Eingefügtes Markdown.md
+
+Quelle: `Sammlung/Eingefügtes Markdown.md` (undatiert), Z. 186.
+
+**Langfristiges Prüfkriterium:** Jede relevante Bedeutung eines deutschen Wortes muss durch ein Primitiv, ein lexikalisiertes Kompositum oder eine eindeutige Satzkonstruktion ausdrückbar sein.
