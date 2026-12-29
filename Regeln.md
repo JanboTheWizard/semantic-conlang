@@ -777,3 +777,909 @@ Es_Temperatur:3 Grad
 ```
 
 Defektes Fahrrad; es ist heiß; es hat drei Grad. Bei graduierbaren Dimensionen kann `A_B` eine wertende bzw. hohe Ausprägung und `A_B:C` eine neutrale Spezifikation ausdrücken.
+
+## Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 17–39, 220–240.
+
+~~~~text
+# GRAMMATIK
+
+<!-- PDF-Seite 2 -->
+
+| Ausdruck | Bedeutung | |
+|---|---|---|
+| `A_B` | A hat B | |
+| `A_B : C` | A hat folgendes B: C | |
+| `A_B_C` | `A_B : A_C` | |
+| `¬A`, `Ā` | anti-A | |
+| `A/B` | A hat nicht B | |
+| `A?B` | A hat vielleicht B | |
+| `A..B` | A hat gewöhnlich B | |
+| `~A` | A, kontinuierliche Version | |
+| `A_B &_C` | `A_B A_C` | (auch `<<` statt `&`) |
+| `A_B C_&` | `A_B C_B` | (〃) |
+| `A_B <_C` | `A_B B_C` | |
+
+<!-- PDF-Seite 3 -->
+
+- `A_B₁`
+- `A_B₂ : C` ≙ `A_B₂ <_Thema : C`
+- `A_B₃ : C_D`
+
+<!-- PDF-Seite 13, rechts -->
+
+**Jeder**
+
+„Jeder ist hier“
+
+`¬etwas/Ort : Ich`
+
+(niemand ist nicht hier, es gibt keinen, der nicht hier ist)
+
+„Ich liebe alle“
+
+`Ich_Meinung : ¬etwas/Qualität`
+
+**Überall**
+
+„Überall sind Blumen“
+
+`Blume/Ort </Existenz`
+
+(es gibt keinen Ort, an dem keine Blumen sind)
+~~~~
+
+Quellen: 0 Z. 485, 491 (Transkriptionsanmerkungen).
+
+~~~~text
+3. **Bedeutungsbereich von `_` und `:` (S. 2–3).** Die Kette `A_B_C` ist als `A_B : A_C` definiert. In Konstruktionen wie `Ich_Folge_Ort` (S. 15) ergibt dies einen gut nachvollziehbaren resultierenden Zustand. Bei längeren Ketten, mehreren Doppelpunkten und gemischten Operatoren ist die genaue Klammerung nicht vollständig definiert (z. B. `Ich_Folge : Du_¬Tät. : ¬Qualität`, S. 14).
+
+9. **Allquantifizierung (S. 6, 13).** „Jeder ist hier“ als „niemand ist nicht hier“ und „Überall sind Blumen“ als „es gibt keinen Ort, an dem keine Blumen sind“ sind bei festgelegtem Bezugsbereich logisch nachvollziehbar. Offen bleibt, wie die Menge der gemeinten Personen/Orte beschränkt wird und wie die Negation über den gesamten Ausdruck bindet. „Ich liebe alle“ mit `¬etwas/Qualität` setzt außerdem voraus, dass die positive Bewertung aller Gegenstände dem gemeinten Lieben entspricht; die Stärke des Gefühls ist nicht explizit.
+~~~~
+
+Quellen: 0 Z. 501–503 (Nachträgliche Erläuterung des Autors).
+
+~~~~text
+## Erläuterung des Autors (nachträglich)
+
+Anmerkung: du siehst, dass hier Vokabeln ein sehr breites Bedeutungsspektrum haben. Das liegt daran, dass sie oft allgemeinere Bedeutungen darstellen, als das in der deutschen Sprache bspw der Fall ist, wodurch wir mehrere deutsche Wörter brauchen um das Bedeutungsspektrums einer einzigen Vokabel zu umschreiben. für eine eindeutige Übersetzung einer dieser Vokabeln ist also der Kontext notwendig. Vokabeln haben hier nicht so eine klare Bedeutung, sondern sind eher Funktionen in einem Satz, die in ihrem Zusammenspiel Aussagen erzeugen. Dafür ist es geplant, jede dieser Vokabeln über eine kurze Silbe zu repräsentieren, weil man wahrscheinlich oft mehrere dieser Vokabeln modular kombinieren muss um ein deutsches Wort zu erhalten.
+~~~~
+
+Quellen: 1 Z. 34–52, 85–101, 109–116, 126–131, 149–153, 184–195, 212–216, 260–286, 309–322, 332–334, 358–371, 408–415, 489–490, 502–507, 528–530, 536–540.
+
+~~~~text
+=== Seite 3 ===
+
+Entwicklung einer Plansprache
+gebaut aus möglichst wenig Wörtern,
+praktisch ohne Grammatik und mit
+einfachen logischen Regeln ohne
+Ausnahmen
+zum möglichst leichten Erlernen für
+jeden Muttersprachler
+Wörter sind entlehnt aus Proto-Indo-Europ.
+um intuitiven Klang zu garantieren
+Wörter sind einsilbig und werden zu
+komplexeren Wörtern kombiniert
+Phonauswahl so, dass Wörter möglichst
+leicht unterscheidbar sind
+Gebraucht: Liste der in der Sprache
+    vorkommenden Vokabeln, Übersetzung
+    einer normalen Sprache in diese Sprache,
+    allgemeine Regeln zum Satzbau/Wörterbau
+
+=== Seite 5 ===
+
+Ich - Etwas, dieses Etwas verursacht, dass
+    diese Info existiert
+    Ein dass-Satz ist ein vollständiger Satz
+    und wird als eine eigenständige Informations-
+    einheit behandelt, auf die sich der vorher-
+    gehende Satz bezieht
+Der Mann, der dort steht, raucht -
+    Mann steht dort und raucht
+    und verknüpft Elemente (Wörter/Sätze),
+    die die gleiche Funktion/Position im Satz
+    haben
+    Dort - in jenem Ort
+    Stehen - Sich (ruhend) (gestreckt auf den
+        Füßen) befinden
+    Mann - Etwas von/mit Männlichkeit/Menschlichkeit
+
+=== Seite 7 ===
+
+Wortposition im Satz kann Bedeutung verändern
+
+1. Subjekt
+2.a Objekt + dass
+2.b Objekt + Doppelpunkt
+3. Alleinstehend
+
+Abkürzung: A_B Dieses-C Dieses-D → A_B C_D
+
+Bsp: Ich habe genug Geld um mir ein Auto zu kaufen
+    → Ich-Geld Dieses-Menge an [„an“ klein geschrieben; Lesart unsicher] Diese-Folge: Ich-Möglichkeit_Auto
+    ⇒ Ich-Geld Menge-Folge: Ich-Möglichkeit_Auto
+        Abkürzung für: Ich-Mögl.: Ich-Auto
+
+I wonder what she does when she wakes up
+(Ich Wunsch Information): [([(Sie Tätigkeit):(Was)] Zeit):(Sie Richtung Wachheit)]
+Lange Version: Ich habe den Wunsch, dass ich habe folgende Information:
+(Sie hat folgende Tätigkeit: Welche?) hat folgenden Zeitpunkt: Sie hat die
+    Richtung, dass sie hat Wachheit.
+
+Ich laufe → Ich tue/praktiziere Laufen
+
+Wann läufst du? → In welcher Zeit (diskret) läufst du?
+    → Du läufst in welcher Zeit/zu welchem Zeitpunkt?
+Wie lange/schnell läufst du? → Du läufst mit welcher Zeit (kontinuierlich):
+    (typischerweise)                   ↑ kontinuierlich
+                                      ↑
+Wie schnell/lange läufst du gerade eben?   ersetzen durch diskret
+
+Sein + Zeit/Ort: (= stattfinden/sich befinden)
+Ich laufe morgen → Ich tue Laufen. Diese Tätigkeit ist/findet statt morgen
+Ich laufe im Parke →       "       .   "     "     befindet sich im Parke
+
+Fragen: Regnet es? → Ich will wissen,,
+                        ob es regnet
+                    /sag mir, ob es regnet
+    Antwort: Das hat Wahrheit/Anti-Wahrheit ≙ Ja/Nein
+Die Wahrheit → Etwas, das Wahrheit hat
+
+=== Seite 14 ===
+
+Wenn: Korrelation (Gleichzeitigkeit) versus Kausalität
+
+1) Ich weine, wenn es regnet → Kausalität
+    Es regnet, deshalb weine ich
+    Eine kontinuierliche Form des diskreten weil
+    → Ich weine (regelmäßig/immer wieder), weil es regnet
+Du hast (immer) geweint, wenn es regnete
+→ Du weinst (kontinuierlich) in Vergangenheit, weil es regnet
+
+2) Du bist nicht da, wenn ich komme → Gleichzeitigkeit, unabhängig
+    → Du bist nicht da in dem Moment, in dem ich komme
+    → " da (in dem Moment). Ich komme in diesem Moment
+    → Du bist nicht da in dem Moment, (dass) ich komme
+        [dass ich komme: zusammenhängende Informationseinheit]
+Moment wird durch dass-Satz näher spezifiziert
+
+Wenn + kontinuierlich = Solange wie/während
+Ich spiele Tennis, solange wie die Sonne scheint
+⇒ Ich spiele Tennis in dem Moment dass die Sonne scheint
+    [Zusatz zu „scheint“: kontinuierlich]
+    Ein kontinuierlich (= Verlaufsform) reicht pro Satz
+In diskret wäre es: Ich spiele immer dann Tennis, wenn die Sonne scheint
+Ich spiele Tennis bis es regnet → Ich spiele Tennis in dem Moment
+    dass es nicht regnet kontinuierlich/Regen nicht fällt kontinuierlich
+→ Ich beende Tennis spielen in dem Moment Regen fallen beginnt
+
+=== Seite 16 ===
+
+Attribute: (mit und)
+
+Der alte Mann trägt einen Hut
+→ Mann hat Alter. Mann trägt Hut
+→ Mann hat Alter und trägt Hut
+und verbindet zwei gleichwertige Elemente einer Aufzählung
+und nach Subjekt ⇒ es folgt ein weiteres Subjekt.
+    auf beide Subjekt bezieht sich das
+    folgende Prädikat
+    Bsp: Mann und Frau tragen Hut
+und nach Prädikat ⇒ beide Tätigkeiten werden vom vorangegangenen
+    Subjekt ausgeführt (Bsp s. oben)
+
+Folgt auf Wörter wie Absicht, Ursache, Information, etc.
+    ein dass-Satz, so gilt dieser als Spezifikation des vorangegangenen
+    Wortes
+
+Die Unterschiede zwischen den Zeiten werden mit
+Beiwörtern geklärt (Ich will, dass du jetzt Fahrrad fährst)
+In der Vergangenheit (= vor dieser Zeit)/in dieser Zeit/nach
+    dieser Zeit (in der Zukunft) backe ich Kuchen.
+Angaben wie vor/in/nach sind räumlich wie zeitlich.
+Vollendung: Ich habe einen Kuchen gebacken ≙ In der
+    Vergangenheit vollende ich das Backen eines Kuchens
+
+=== Seite 18 ===
+
+Angaben zur Zeit werden nur gemacht wenn nötig,
+    wenn möglich wird spezifiziert (in der Vergangenheit
+    → gestern). Wenn Angabe unnötig, wird sie weggelassen.
+Das Verb wird nie konjugiert,
+
+=== Seite 20 ===
+
+Zahlen werden aus den Ziffern 0-9 zusammengesetzt,
+zB. 1 3 4 = eins, drei, vier statt hundertvierunddreißig
+Zur Unterscheidung wird bei Aufzählung von Zahlen
+    (z.B. bei einer Telefonnr.) ein und beigefügt.
+Größere Zahlen werden als 10er Potenzen angegeben
+    (z.B. eine Millionen = 10⁶)
+
+klein → nicht groß
+Eigenschaftsworte/Adjektive sind immer wertend
+
+Dass gibt an, dass das Folgende eine
+Informationseinheit darstellt, die die position
+eines Subjektes im Satz einnimmt.
+
+Alternativ: Ich mag die Wärme → Ich mag wie warm
+    solcher Ort ist
+
+Seien + Adjektiv → haben + substantiviertes Adjektiv = Eigenschaft
+    Ich bin blau → Ich habe Bläue
+Seien + Ort → sich befinden → die Position/den Ort X haben
+
+Seien + Personenbezeichnung → praktizieren als
+    Ich bin Bauarbeiter → Ich praktiziere (diskret) Bauarbeiten
+                       = Ich bauarbeite (diskret)
+    also tue ich dies regelmäßig/einige Male, statt dass
+    ich gerade dabei war
+~~~~
+
+Quellen: 2 Abs. 115–145, 162–177, 190–193, 264–288, 310–329, 330–354, 360–374, 443, 449–450, 451–469, 471–479, 480–497, 500–501, 522–525, 539–542, 567–571.
+
+~~~~text
+Vorlagenseite 6
+Satzbau: Subjekt Prädikat Objekt
+Für Relationsätze auch manchmal: O P S
+    Dann mit Anti hinter Prädikat.
+
+Ich habe dir ein Eis gegeben →
+    Ich bin Ursache/habe Folge dass du hast ein Eis
+
+Ich gebe dir ein Eis →
+    Ich habe Ziel (unintentional) dass du hast ein Eis
+
+Ich will dass du ein Eis hast →
+    Ich habe Absicht dass du hast ein Eis
+
+Ich will dir ein Eis geben →
+    Ich habe Absicht dass ich habe Ziel/Folge dass du hast ein Eis
+
+Jeweils kombinierbar mit „in Vergangenheit“ = hat Nachfolger:
+        diese Zeit
+
+SPO → OPS (Satzumkehr)              (dass)
+                                                ↓
+Bsp: Ich esse Eis hat Nachfolger: diese Zeit
+     oder: Nachfolger: diese Zeit hat anti Ich esse Eis
+
+passivkonstruktion:
+    Ich soll lernen → Man will dass ich lerne
+    → man hat Absicht dass ich lerne
+    → Absicht dass ich lerne hat anti (man)
+    man ist allgemeines Subjekt/Objekt, kann auch
+    weggelassen werden
+
+Auslassungen/Abkürzungen und Bezüge:
+- Und nach Subjekt → weiteres S wird folgen
+      „Ich und du gehen ins Kino“
+- Und nach Objekt → weiteres O wird folgen
+      „Ich sehe Vögel und Bäume“
+- Ellipse E₁ (nach Objekt) → weiterer Satz mit gleichem S folgt
+      E₁ steht also für das Subjekt des letzten Satzes
+     Der Mann, der dort steht, isst ein Brot
+    → Mann steht dort, E₁ isst Brot
+- Ellipse E₂ → steht für Objekt des letzten Satzes
+     Ich sehe einen Baum, der gefällt wurde
+    → Ich sehe Baum, E₂ wurde gefällt
+Vorlagenseite 8
+- Ellipse E₃ → bezieht sich auf die vorangegangene Handlung
+    Ich fahre schnell Auto → Ich fahre Auto mit
+    Schnelligkeit → Ich fahre Auto, E₃ hat Schnelligkeit
+
+Vorlagenseite 9
+Eigenschaftswörter können neutral sein oder mit sehr viel/viel/
+    wenig = anti viel/sehr wenig = anti sehr viel verknüpft werden
+    sehr viel = viel viel, sehr wenig = anti viel viel
+
+Auslassungen (Ellipsen):
+1) ..., dass X hat Y, dass X hat Z, ...
+  → ..., dass X hat Y, E1 Z, ...
+    E1 steht für „dass X hat“ oder allgemein für
+    für Subjekt & Prädikat des vorherigen Satzes plus eventuelles „dass“
+                also für alles außer das Objekt
+
+2) Ich bin schlau, ich bin schön → Ich bin schlau & schön
+    → Ich bin schlau und schön → Ich habe Schläue und Schönheit
+    „und“, verknüpft zwei gleichwertige Wörter zu
+    einem einzigen Subjekt, Prädikat oder Objekt
+
+3) Ich fahre schnell Auto → Ich fahre Auto, dieser Prozess hat
+    Schnelligkeit bzw. Ich fahre ein schnelles Auto →
+   Ich fahre Auto, dieses Substantiv hat Schnelligkeit
+                         E2
+   E2 = „dieses X hat“, X ist Objekt des letzten Satzes
+
+4) Objekt auslassen: Ich sehe etwas → Ich sehe
+   Subjekt auslassen: Ich werde gesehen → Man sieht
+      mich → mich sieht man → ich sehen ⇐
+   (Satzreihenfolge wird durch ⇐ von SPO zu OPS. Das letzte
+   Glied kann weggelassen werden, wenn irrelevant)
+
+5) „dass“ auslassen
+
+Regen?
+Weiß ich bescheid?
+Ich weiß, dass es regnet/Ich weiß, ob es regnet
+✓ / ?
+✓ / ✓
+Ich weiß nicht, dass es regnet/Ich weiß nicht, ob es regnet
+✓ / ?
+X / X
+Ich weiß, dass es nicht regnet/Ich weiß, ob es nicht regnet
+X / ?
+✓ / ✓
+Ich weiß nicht, dass es nicht regnet/Ich weiß nicht, ob es nicht regnet
+X / ?
+X / X
+
+Ich weiß, ob es regnet ⇒ Ich weiß die Antwort auf die Frage, ob es regnet
+
+Ich vermute, ob es regnet = Ich rate/mache eine Vermutung, ob es regnet
+
+Ich finde, ob du nett bist = Ich habe eine Meinung über die Frage, ob du nett bist
+
+Vorlagenseite 13
+Adverb:
+
+Ich fahre schnell Auto → Ich fahre Auto, dieser Prozess hat Schnelligkeit
+                                          eventuell Kurzform hierfür
+
+Ich bin so groß wie du → Ich habe Größe, diese Größe ist gleich Größe, diese
+                          Größe (anti) hat du
+                       → Ich habe Größe X gleich Größe X anti du
+                          X sind Auslassungen, oder werden durch ein Bezugswort ersetzt
+
+Ich bin größer als du → Ich habe Größe, diese Größe ist größer als Größe, diese Gr. hat du
+
+Das Haus, das du siehst, ist groß → Du siehst Haus, dieses Haus hat Größe
+                                                            Auslassen
+
+Das Haus, das dort steht, ist groß → Haus hat Größe und Position: diese Ort
+                                                       ↓
+                              ist Auslassung für „Haus hat“, also Subjekt & Prädikat
+
+Verben für   „entspricht/ist gleich“, ist anders = nicht entsprechen
+              ist gleich = hat Gleichheit/Übereinstimmung mit ...
+                                                         ←  = in Bezug auf/bzgl.
+              „ist mehr/größer als“, ist weniger = nicht ist mehr
+              ist mehr als = hat Überlegenheit bzgl. ...
+
+Ich habe gegessen → Ich esse diskret
+
+Ich esse (gerade eben/jeden Tag/etc) → Ich esse kontinuierlich
+
+Oder: Ich habe gegessen → Ich esse, dieser Prozess/Vorgang/Handlung
+                            ist abgeschlossen/fertig/beendet
+           → Prozess: (dass) Ich esse ist abgeschlossen/hat (erfolgreiches) Ende
+
+        Absicht/Ziel versus (erfolgreiches) Ende
+
+Frage: Regnet es → Ich will wissen, ob es regnet
+                Kurzform: Ob es regnet
+
+Imperativ: Spring hoch → Ich will, dass du hoch springst
+             Kurzform: Dass du hoch springst
+
+Hilfswörter (Partikel): Anti, m, w,
+
+Anti ist Gegensatz von etwas, m/w gibt zwei verschiedene, gleich-
+       wertige Ausprägungen an
+
+Vorlagenseite 18
+Möglicher Satzbau:
+
+(A hat B) ≙ (A B)
+
+(A hat B): C ≙ A hat folgendes B: C
+                                   ↙ möglicherweise unsinnig bzw.
+                                      nicht wohl definiert
+(A hat B):/,dass (A hat C)           ⟦Bild⟧ möglicherweise gleichbedeutend
+
+(A hat B): (C hat B)
+
+(A hat B): (C hat D) ≙ E = Satzgebilde/komplexerer Satz
+
+(A hat E)
+
+(E hat A) ⇒ E (Diese (Information) hat A)
+
+(E hat E′)
+
+Vorlagenseite 19
+Keiner ist da → (Nicht Subjekt Ort)
+
+Keiner außer mir ist da → Nur ich bin da → (Nicht S. und Ich Ort)
+    Und entspricht plus, nicht und/Antiund = Minus
+Jeder ist da → Keiner ist nicht da → (Nicht S. Nicht Ort)
+                   Dies ist keine Negierung des Ortes, sondern des Verbs “haben“
+
+Alle außer mir sind da → (Nicht S und Ich Nicht Ort)
+
+Vorlagenseite 20
+Elemente vom Typ (A B) ≙ A hat B
+    oder auch (A ← B) ≙ B hat A oder A des Bs
+Werden in der Sprache gekennzeichnet durch eine stimmlose Silbe A
+           gesprochenen
+und stimmhafte Silben B, C, etc, sowie einer Betonung auf A
+mit einem Abfall auf B, also:
+                                              ⟦Bild⟧
+                                              (A B C)
+Ein Element nach einem Doppelpunkt hat die Betonung
+  (also wie eine Frage), da es für den Doppelpunkt kein    ⟦Bild⟧
+   Wort gibt                                              (A B C)
+
+Bsp:   ⟦Bild⟧
+       (Ich Richtung): (Ort ← Haus)     sl: stimmlose Silbe
+        sl      sh        sl n sh       sh: stimmhafte Silbe
+                                       n: Nasallaut (keine sl/sh-
+                                           unterscheidung), da Partikelwort
+
+Ich werde das tun = (Ich Tätigkeit Diese Erfolg) vorläufer
+                                                  (also in Zukunft)
+
+Eigennamen z.B. Pizza, Auto, Deuterium, etc. werden in der
+           Sprache des Erfinders angegeben, oder es wird der
+           Zweck umschrieben, wenn man in einem weniger
+           wissenschaftlichen Kontext ist.
+
+Wörter haben andere Bedeutung, je nachdem ob sie auf Position A oder B
+stehen. Bsp: A = Flüssigkeit = etwas, dass die Eigenschaft der
+                   Flüssigkeit hat
+             B = die Eigenschaft der Flüssigkeit
+
+Ich esse jetzt ein Eis → (Ich Richtung Inneres): Eis (Situation Zeit): Meine
+    ODER Zeit: Meine/Meine Zeit (Diese Situation): (Ich R. I.): Eis
+Bei dir steht ein Baum → (Baum Ort): Du bzw. Baum (Objekt Ort): Du
+                                                                  Dieser/
+         ODER: (Dein Ort/Ort: Dein (Dieser Objekt): Baum
+~~~~
+
+Quellen: 3 Z. 37–68, 70–134, 151–219.
+
+~~~~text
+⟦Seite 2⟧
+
+Nur ich bin hier → (Ich Ort): Mein Ort    (Weiterer nicht diesen Ort)
+
+Du bist hier &
+Ich bin auch hier → (Du Ort): Mein (Ich Identität)
+                                     ↑
+                      Ich bin genauso/Auf mich trifft das
+                                         selbe zu
+
+Alternative: (Ich Ort): Mein Ort      (Null Subjekt Identität)
+                                 Langform: (Null Subjekt Ort) (Dieser Identität)
+
+Alle außer John essen Eis: (John nicht Richtung dass er hat Inneres): Eis
+                           (Null Subjekt Identität)
+
+Nur der Erstgeborene kann König werden:
+
+Erstgeborener: [(Subjekt Richtung Lebendigkeit) Ursache]: Subjekt (Situation nicht Vorläufer)
+    Kurzform: (Subjekt Richtung Lebendigkeit) (Situation nicht Vorläufer)
+              = der erste, der lebendig wurde
+
+(Subjekt Lebendigkeit) (Situation nicht Vorläufer) (Dieser Möglichkeit dass dieser Richtung):
+    König. (Null Subjekt Identität)
+
+                     unzählbar
+             (zeitlich ausgedehnt, einmalig)         (punktuell, mehrfach, zählbar)
+Verben sind automatisch kontinuierlich. Ein partikel kann sie diskret machen
+
+Ich esse Pizza = Ich bin gerade am Pizza essen, Ich esse Pizza diskret = Ich esse regelmäßig/normalerweise Pizza
+
+(Du kommst (diskret)) hat Zeit: Ich esse Pizza = Ich war gerade Pizza essen, als du eintrafst bzw. Du trafst ein, als ich gerade Pizza aß
+
+⟦Seite 3⟧
+
+Verb kontinuierlich: zeitlich ausgedehnt, einmalig, unzählbar
+                     Standartfall
+Verb diskret: zeitlich punktuell, mehrmalig, normalerweise,
+              regelmäßig, zählbar
+              fordert speziellen Partikel
+
+    Folge optional
+       ↓
+(Ich Richtung Inneres): Pizza = Ich bin dabei eine Pizza zu essen
+                                      (Standardfall) (Imperfekt)
+     optional
+       ⏞
+(Ich Folge Inneres): Pizza = Ich habe eine Pizza gegessen (Perfekt)
+
+             Folge optional
+             ↓
+(Ich diskret Richtung Inneres): Pizza = Ich bin regelmäßig am Pizza essen (mitten drin)
+              optional
+                 ⏞
+(Ich diskret Folge Inneres): Pizza = Ich habe oft eine Pizza gegessen (schon fertig)
+
+Folge ist hier optional und gibt an, dass man selbst der Täter ist
+                                                        Handelnde
+
+(Du Ort): Mein (... Zeit): (Ich Richtung Inneres): Pizza
+              /Du warst da, als ich die Pizza aß
+       = Du bist da /bleibst hier, solange Ich am Pizza essen bin
+
+(Du diskret Ort): Mein (... Zeit): (Ich R. I.): P.
+       = Du bist immer dann da, wenn ich am P. essen bin /kommst immer während ich P. esse
+
+(Du Ort): Mein (... Zeit): (Ich Inneres): Pizza
+       = Du warst hier, als ich die Pizza aufgegessen hatte
+            ⟦„warst“ steht als Einfügung unter der Zeile⟧
+
+(Du Ort): Mein (... Zeit): (Ich ? Inneres): Pizza     (Pizzaessen ist ungewiss): konjunktiv
+       = Wenn ich die Pizza esse/gegessen habe, wirst du da sein
+
+(Du Ort): Mein (... Ursache): (Ich ? Inneres): Pizza
+                                              (-n sollte)⟦Lesung des Anfangs unsicher⟧
+                                               ↓
+       = Falls ich die Pizza esse/gegessen habe, bist du hier
+
+(Du diskret Ort): Mein (... Ursache/Zeit): ((Ich ? Inneres): Pizza
+       = Immer wenn ich die Pizza gegessen habe, kommst du her
+
+(Du diskret Ort): Mein (... Zeit): (Ich Inneres): Pizza
+       = Immer als ich die P. gegessen hatte, bist du gekommen
+
+⟦Seite 4⟧
+
+(... Zeit) steht für (Information Zeit), bzw. (Diese Info Zeit),
+d.h. Diese besagte Situation hat/hatte folgende Tatzeit
+
+(Du ? Ort): Mein (... Zeit): (Ich Inneres): Pizza
+       =
+         Du bist vielleicht hier, wenn ich die Pizza gegessen habe
+         /wirst vllt hier sein
+
+(Du ? Ort): Mein (... Ursache): (Ich ? Inneres): Pizza
+                     /Zeit
+       = Falls ich die Pizza gegessen haben sollte, kommst du vielleicht
+         /wenn ich die Pizza esse
+
+⟦Seite 6⟧
+
+GRAMMATIK
+
+a) BasisWörter sind Einsilbig (mi: Ich, ko: ortspunkt, etc...)
+                                      po: Qualität
+b) Jedes Basiswort kann ein Gegenteil haben (mia: Du, Koa: Gebiet/Bereich)
+                                                        poa: Schlechtheit
+          A → Anti A
+   Auch eine Unterscheidung zw diskret u. kontinuierlich ist möglich
+c) Zwei Basiswörter können zu einem zweielementigen (Satz)/Aussage
+   verknüpft werden: (A B) → A hat B
+Mipo = (Mi po) → Ich habe Qualität/Ich bin gut (Im Moment)
+d) Es gibt Partikel, die diese Aussage variieren können
+   - (A B)₁ → A nicht hat B
+     (Mi po)₁ → Ich bin nicht gut
+   - (A B)₂ → A hat vielleicht B /A habe B /Ob A B hat/...
+              Eine Aussage mit ungewissem Wahrheitsgehalt
+   - (A B)₃ → B hat A, Reihenfolge umgekehrt
+   - (A B)₄ → A hat gewöhnlich B (⟦Lesung: Habitutiv⟧)
+     (Mi po)₄ → Ich bin für gewöhnlich gut /Ich bin ein guter Mensch
+       Etwas, das regelmäßig geschieht/gilt, aber nicht
+       unbedingt jetzt geschieht
+
+⟦Seite 7⟧
+
+e) Zwei oder mehr Basiswörter können zu einem
+   komplexen Wort zusammengefügt werden
+   (ku: zivilisiertheit, vi: Lebendigkeit
+     kumvi: Mensch)
+
+f) Aussagen können miteinander direkt verknüpft
+   werden über dass - Sätze
+   (Mi sa) → Ich habe Wissen
+   (Mia po) → Du bist gut
+   (Mi sa): (Mia po) → Ich weiß, dass du gut bist
+   Mit (..)₂ ergibt sich dann ein ob-Satz
+   Haben beide Aussagen das gleich Subjekt, so
+     lässt sich die Konstruktion abkürzen:
+     (Mi sa): (mi po) ⇒ (Mi sa po)
+   Damit können Aussagen mit mehreren Elementen entstehen
+
+⟦Seite 8⟧
+
+GRAMMATIK 2
+
+g) Es gibt Basiswörter/Partikel, die für
+   andere Basiswörter stehen.
+
+   - (A B) (A C) ⇒ (A B&C)
+
+   - (A B) (C B) ⇒ (A&C B)
+
+   - (A B) (B C) ⇒ (A B) (* C)
+      A (A B)    ⇒ A (* B)
+
+h) Es gibt Basiswörter/Partikel, die für ganze Aussagen stehen
+       ve: Wahrheit, X: Situation/Aussage/Tatsache
+   (Mi po) (X ve) ⇒ Es stimmt, dass ich gut bin
+   (Mi po) (Mia sa): (X ve) → Ich bin gut. Du weißt, dass es stimmt
+   (Die Sprache kennt also keine Rekursion)
+
+i) Basiswörter können verschiedene Bedeutungen haben,
+   je nachdem wo sie sich in der Aussage befinden
+     fi: Gefühl
+   (Mi fi) → Ich habe ein Gefühl
+   (Mi fi): Po → Ich fühle mich gut
+   (Mi fi): (Mia Po) → Ich glaube, du bist gut/dir geht’s gut
+   (Fi Po) → Das Gefühl ist gut/es ist ein gutes Gefühl
+~~~~
+
+Quellen: 4 Z. 30–47, 264–269, 339–350, 366–379, 381–411, 413–431, 445–472, 474–503, 505–515, 543–546, 551–566.
+
+~~~~text
+--- Seite 2 ---
+
+Makro :    Etwas (Dieses B) (Situation Allgemeinheit)
+           → (A* B)
+
+Beispiel:    Nacht → Etwas, das typischerweise Dunkelheit hat
+               oder Zeitspanne, die t…
+     oder: Etwas, (dieses hat Zeitpunkt):(Sonne nicht Ort): Himmel
+                                       oder (Sonne nicht ort): oben
+
+Zahlen stehen für sich genommen jeweils für diese Anzahl an Elementen.
+Beispiel:    (Zwei Ort): Hier → Hier sind zwei Personen/Dinge
+
+Schüler : Peter (Dieser Ort): Hier → Der Schüler Peter ist hier
+Schüler : Null (Diese ort): Hier → Kein Schüler ist hier
+
+Schüler (Diese Anzahl): Zwei (Und Ort): Hier → Zwei Schüler sind hier
+Schüler (Diese Anzahl): Null (Und nicht Ort): Hier → Alle Schüler sind hier
+
+Sein:
+      Das Auto ist dort drüben
+       = Das Auto befindet sich in diesem Ort ...
+      Das Auto ist grün
+       ≙ Das Auto hat Grünheit
+      Das Auto ist ein Jaguar
+
+--- Seite 17 ---
+
+Ich gehe in die Schule
+Jemand außer mir geht in die Schule
+       ≙ Nicht Ich gehen in Schule
+Ich gehe nicht in die Schule
+    ≙ Ich nicht gehen in Schule
+„Nicht“ ist überall verwendbar
+„mit“ und „von“ machen Adverbien/Attribute aus Nomen
+Verben sind im Normalfall nominative Verben
+Suffix macht aus Nomen Verben
+Es existieren also nur Nomen und einige wenige Spezialwörter
+
+Keine Pluralform, kein „und“, kein „sein“
+Keine Deklination: Nominativ und Akkusativ werden
+                   über Satzstellung geklärt
+                   Dativ und Genitiv über Präposition
+Frage wird durch Fragewort „?“ ausgedrückt
+    Beispiel:     Jemand? ist da ≙ Wer ist da ?
+             Jemand ist? da ≙ Ist da jemand?
+             Jemand ist da? ≙ Wo ist jemand ?
+
+Keine Artikel, Keine Konjugation
+Ersetze Verben wie schmelzen durch folgende Konstruktion,
+Ich schmelze Eis ≙ Ich sorge dafür, dass Eis schmilzt
+Ich teile dir die Antwort mit ≙
+      ≙ Ich sorge dafür, dass du die Antwort weißt
+
+--- Seite 19 ---
+
+Keine Adjektive, ersetze Attribute durch „von“-konstruktion:
+Das schnelle Auto ≙ Das Auto von Schnelligkeit
+Das Auto ist schnell ≙ Das Auto von Schnelligkeit
+Das schnelle Auto fährt ≙ Das Auto von schnelligkeit fährt
+Ersetze Adverbe durch „mit“-konstruktion.
+Das Auto fährt schnell ≙ Das Auto fährt mit Schnelligkeit
+Ersetze haben durch „von“:
+                                                ⟦Randnotiz:⟧ für eigenschaften
+                                                              und objekte
+   Ich habe grüne Haare ≙ Ich von Haaren von Grünheit
+Ersetze Dativ durch „mit“-konstruktion: (Instrumental)
+   Ich schlage mit dem Hammer ≙ Ich schlagen mit Hammer
+Ersetze Genitiv durch „von“-konstruktion / „Antivon“
+Mein Auto steht dort ≙ Das Auto antivon mir steht dort
+      oder ≙ Das Auto steht dort. Ich von diesem
+      oder ≙ Das Auto, ich von diesem, steht dort (nicht gut)
+
+Keine zeitformen. Falls nötig, nutze „post“ und „ante“ und „nunc“
+  Ich habe gestern gearbeitet ≙ Ich arbeiten gestern
+  Ich habe gearbeitet         ≙ Ich arbeiten post
+  Ich werde arbeiten         ≙ Ich arbeiten ante
+  Ich arbeite wenn du zahlst ≙ Du zahlst → Ich arbeite
+  Ich werde arbeiten, wenn du zahlst ≙ Du zahlst → Ich arbeite ante
+Du zahlst, dann werde ich arbeiten ≙ Du zahlst → ante Ich arbeite ante
+Bevor ich arbeite, zahlst du ≙ Du zahlst → post Ich arbeite
+Nutze Kausalitätswort „→“
+Ich arbeite, weil du gezahlt hast → Du zahlst post → ich arbeite
+
+Ich arbeite (nur) jetzt ≙ Ich arbeiten nunc
+
+--- Seite 20 ---
+
+⟦Linke Klammer um den Block⟧
+Verben sind automatisch zeitlich punktuell
+Nutze „Dauer“ für dauerhafte Tätigkeit
+Ich spiele Gitarre (gerade eben) ≙ Ich spiele mit Gitarre
+Ich spiele Gitarre (regelmäßig) ≙ Ich spielen Dauer mit Gitarre
+Ich arbeite, während du schläfst ≙ Du schlafen → Dauer ich arbeiten
+Ich habe auf den Bus gewartet ≙ Ich warten post auf Bus
+Ich habe auf dich gewartet (lange zeit) ≙ Ich warten Dauer post auf dich
+
+⟦Linke Klammer um den Block⟧
+zeitliche/Räumliche Position mit in/an, zu/bis, aus/seit
+  Ich gehe zur Schule ≙ Ich gehen zu der Schule
+  Ich warte bis morgen ≙ Ich warten zu morgen
+  Ich komme morgen ≙ Ich gehen zu dir in morgen
+  Ich bin in der Schule ≙ Ich in der Schule
+  Ich warte seit gestern ≙ Ich warten seit gestern
+  Ich komme von der Schule ≙ Ich gehen seit der Schule
+
+--- Seite 21 ---
+
+Wortzusatz „Nomen“ macht aus Verben Nomen
+    Ich esse Eis versus
+    Ich liebe Eis essen ≙ Ich liebe das essen Nomen Eis
+                oder   ≙ Ich liebe essen Eis
+                oder   ≙ Ich liebe, zu essen Eis
+
+Negation des Satzes durch „nicht“:
+    Niemand sieht das Pferd ≙ Jemand nicht sehen Pferd
+    Jemand sieht das Pferd nicht ≙ Jemand sehen nicht Pferd
+    Jemand sieht etwas, das kein Pferd ist ≙ Jemand sehen Pferd nicht
+    Jemand sieht dieses Pferd nicht ≙ Jemand sehen nicht dieses Pferd
+    Jemand sieht nicht dieses Pferd ≙ Jemand sehen dieses nicht Pferd
+    Das Auto ist gut ≙ Das Auto von Güte
+    Das Auto ist nicht gut ≙ Das Auto von nicht (ohne) Güte
+    Das Auto ist schlecht ≙ Das Auto von Güte nicht
+    Bist du nicht da ? ≙ Du sein nicht ? da
+
+Zeitliche & Räumliche Position
+da ≙ in diesem Ort
+dann ≙ in diesem Zeitpunkt
+Ich bin da, wo du bist ≙ Du in Ort. Ich in diesem Ort (auch)
+Ich arbeite dann, wenn du arbeitest ≙ Du arbeitest in zeitpunkt. Ich arbeite in diesem
+                                                                             zeitpunkt (auch)
+Ich lerne ab jetzt ≙ Ich lernen seit diesem Zeitpunkt
+Ab hier beginnt der Wald ≙ Wald seit diesem Ort
+Ich habe bis gestern gelernt ≙ Ich lernen Dauer (post) zu gestern
+
+--- Seite 22 ---
+
+Bezugswort dieses (Nominativ/Akkusativ)
+Bezug auf den Nominativ/Akkusativ des letzten Satzes
+Der Mann, der an der Ecke steht, ist alt ≙
+      ≙ Jemand von Männlichkeit, dieser (Nominativ) von viel Alter.
+            dieser (Nominativ) stehen in (Dauer) Ecke
+Der Postbote, den der Hund gebissen hat, ist nett ≙
+    ≙ Hund beissen (post) Postbote. Dieser (Akkusativ) von Nettigkeit
+Bei Aufzählung Bezug durch Nummerierung
+
+Wörter sind automatisch diskret. Bilde Kontinuum mit „Dauer“
+Ich bin im Haus ≙ Ich in Haus
+Ich bin am Haus ≙ Ich in „Dauer“ Haus
+Ich gehe zu dir ≙ Ich gehen zu „Dauer“ dir
+Ich stehe hinter dir ≙ Ich stehen zu dir
+Ich komme von dir ≙ Ich gehen seit „Dauer“ dir
+Ich stehe vor dir ≙ Ich stehen seit dir
+Ich esse vor Freitag ≙ Ich essen zu Freitag
+Ich esse bis Freitag ≙ Ich essen zu „Dauer“ Freitag
+Ich esse seit Freitag ≙ Ich essen seit „Dauer“ Freitag
+Ich esse nach Freitag ≙ Ich essen seit Freitag
+
+Bezug auf die Position des Sprechers mit dies:
+    heute ≙ in diesem Tag
+    jetzt ≙ in diesem Zeitpunkt
+    Zeitspanne ≙ Zeitpunkt „Dauer“
+    hier ≙ in diesem Ort
+    dort ≙ in diesem nicht Ort
+    wo ≙ in diesem ? Ort
+
+--- Seite 23 ---
+
+Ich arbeite noch = Ich arbeiten zu „Dauer“ diesem Zeitpunkt ⟦„Dauer“ über der Zeile ergänzt⟧
+Ich arbeite schon ≙ Ich arbeiten in diesem Zeitpunkt „Dauer“
+Ich arbeite noch bis Freitag ≙ Ich arbeiten nicht (ante) seit Freitag
+
+Dass-Satz hat Funktion des Akkusativs
+
+Allgemeines Nomen: Etwas/Jemand
+Allgemeines Verb: machen/tun
+
+
+Ich bin zur schule gegangen
+Subjekt, welches äußert, gehen (Vergangenheit)
+    zu Ort, in dieses Subjekt (verursache
+    zu) wissen,
+
+ in dem, an(zeitlich) = in
+ zu                  = zu
+in … hinein = zu in       ,
+aus … hinaus         = von in
+  von                = von
+
+  Ich                       =
+Relativpronomen             = welches (Vokalsilbe)
+Allgemeines Subjekt, man    = Subjekt
+
+und /Aufzählwort     = -    (Hintereinanderreihung
+                             grammatikalisch äquivalenter Wörter)
+
+Kennzeichnung von
+Silben als eigenständige Wörter
+zum Beispiel bei Namen
+~~~~
+
+Quellen: 5 Z. 11–15, 20–34, 37–45, 81–86, 109–114.
+
+~~~~text
+Ich bin zur schule gegangen
+Subjekt, welches äußert, gehen (Vergangenheit)
+           Ort
+  zu Schule/Gebäude, in dieses Subjekt (Verursacht
+  zu) wissen.
+
+in dem, an (zeitlich) = in
+zu                   = zu
+in ... hinein        = zu in       ,
+aus ... hinaus       = von in
+von                  = von
+Ich                  =
+Relativpronomen      = welches (Vokalsilbe)
+Allg Subjekt, man    = Subjekt
+
+und /Aufzählwort     = -      (Hintereinanderreihung
+                               grammatikalisch äquivalenter Wörter)
+
+Kennzeichnung von
+Silben als eigenst. Wörter
+z. B. bei Namen
+
+⟦Seite 2⟧
+
+Gestern schaute ich aus dem Fenster
+
+Subjekt schauen durch Fenster                  in Tag, welcher
+                                            1 Tag vor (zeitl.) dieser Tag
+
+Zeitwörter : (Vergangenheit)(Gegenwart)(Zukunft), (regelmäßig),
+             (Einmalig),
+
+A_B : C   ≙   C ; A_B   =   A hat folgendes B : C
+                        bzw    C ist A's B
+
+Ich_Folge : ...        Perfekt
+Ich_Richtung : ...     Verlaufsform
+Ich_Absicht : ...      Zukunft (ungewiss)
+~~~~
+
+Quellen: Z Z. 8–13, 16–25.
+
+~~~~text
+Als Beispiel nehmen wir Konjugation/Deklination/Endungen/etc. Analytische Sprachen brauchen sie nicht und sind damit simpler.
+Kasus/Numerus/Genus im Speziellen kann man weglassen. 
+Auch gibt es in Sprachen oft verschiedene Versionen einer sinntragenden Einheit, bspw. stark/Stärke. Man kann also das Adjektiv/Adverb weglassen und durch Konstruktionen ersetzen von dem Typ
+"Er ist stark = Er hat Stärke" und "Er schüttelt sich stark = er schüttelt sich mit Stärke".
+Es geht darum aus jeder Bedeutungsfamilie nur jeweils ein Wort zu haben und die anderen daraus herzuleiten. Und zwar nicht durch Endungen (die muss man auswendig lernen), 
+sondern durch logische Konstruktionen aus bereits vorhandenen Elementen/Wörtern.
+
+Es fällt also auf, dass der Ansatz sein muss, abstrakte Nomen einzuführen (wie Mittel in diesem Fall), die als atomare Einheiten der Sprache fungieren.
+Außerdem bilden wir kurze einfache Sätze (siehe "Er schüttelt sich. Diese Tätigkeit hat Mittel: Stärke") um damit komplexere grammatikalische Konstruktionen zu vermeiden.
+Dabei müssen wir in der Lage sein Bezüge herzustellen zu vorherigen Sätzen (Beispiel: "Diese Tätigkeit").
+An diesem Punkt wird klar, dass einige atomare Wörter (wie zB "diese", "haben", etc) sehr häufig in Sätzen auftreten werden. Es macht also Sinn hier Abkürzungen zu definieren. 
+Auch Verben sollte man durch abstrakte Nomen + das Verb "haben" ersetzen können. Somit würde man eine Sprache erhalten, die nur aus Nomen und dem Verb "haben" besteht.
+In den Minisätzen dieser Sprache könnte man dann das Verb "haben" komplett weglassen und es implizit annehmen.
+So würde der Satz "Ich habe Name: Paul" (wörtlich: "Ich habe den folgenden Namen: Paul") effektiv nur aus drei Wörtern bestehen "Ich", "Name" und "Paul". Übersetzt wäre es dann "Ich heiße Paul".
+Man könnte diese Sprache also intuitiv lernen, also erstmal zB "mi ná Paul" als "ich heiße Paul". Intuitiv würde man das als SPO Konstruktion wahrnehmen, obwohl es strenggenommen eine SSS Konstruktion ist.
+Das schöne ist jedoch, dass man das Wort "na", das man hier als Prädikat interpretiert hat, in anderen Sätzen auch als Subjekt verwenden kann. 
+Man muss nur die logischen Elemente der Sprache lernen und kann dann eigenständig Sätze bauen.
+~~~~

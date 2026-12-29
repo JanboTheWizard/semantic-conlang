@@ -896,3 +896,286 @@ Quellen: Kopie Z. 259–270, 272.
 - Teilbenchmarks: [Toki Pona](https://tokipona.org/), [Lojban](https://www.lojban.org/), [Ithkuil](https://ithkuil.net/).
 
 Quellenhinweis: Literaturangaben dienen als Ausgangspunkt für die weitere Arbeit. Die verlinkten öffentlichen Beschreibungen von CLICS, FrameNet, Lojban, Gradsemantik, Meaning–Text Theory, Generative Lexicon und Embeddings wurden für dieses Konzept recherchiert; keine vollständige Auswertung der jeweiligen Daten oder Monographien. Die übrigen Fachbegriffe und Benchmarks stammen aus der bisherigen Diskussion und sind noch vertieft zu prüfen.
+
+## Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 481–483, 486, 488 (Transkriptionsanmerkungen).
+
+~~~~text
+## Mögliche Widersprüche und offene Regeln
+
+1. **Rückbezug auf Begriff oder Aussage (S. 2–3, 15–16).** `A_B <_C` wird auf S. 2 ausdrücklich zu `A_B B_C` aufgelöst. `<` bezieht sich auf B. Auf S. 15 bezeichnet `A_B <_Folge` hingegen eine Folge der Tatsache, dass A_B gilt, und S. 16 verwendet dieselbe Struktur für deren Ursache. Möglicherweise zählt die gesamte Aussage als Referent, oder der Operator wird abhängig vom folgenden Begriff interpretiert. Diese Regel fehlt bisher. `<<` ist auf S. 2 als Alternative für `&` vorgesehen; im ersten Beispiel verweist es zwei Begriffe zurück, im zweiten ebenso. `<<<` auf S. 17 ist als weiter reichender Rückbezug auf Etwas gut erklärbar. Die genaue Zähleinheit bei verschachtelten Aussagen und die Bindungsregeln sind offen.
+
+4. **Negation versus Verringerung (S. 2, 15, 17–18).** `/` ist formal als „hat nicht“ definiert. In `Ich_~Folge/G` (bremsen) und `Jmd_Wachheit </Größe` (Beruhigungsmittel) wird eine Verringerung oder Entwicklung in Richtung eines negierten Zustands ausgedrückt. Beim Bremsen muss Geschwindigkeit nicht auf null fallen. Ähnlich ist „Kühlung“ keine vollständige Abwesenheit von Temperatur. Eventuell ist diese Abstufung ausdrücklich durch den Entwicklungskontext beabsichtigt; die Regel dafür fehlt noch.
+
+6. **Anti- und Kontinuitätsoperator (S. 2, 7–11).** Die Bedeutungen von `¬A` sind semantische Gegenstücke, z. B. Ursache/Folge, Du/Ich, Zeitpunkt/Ort. Das ist mit der Bezeichnung anti-A vereinbar; eine einheitliche logische Negation liegt nicht vor. `~` kann Intervalle, Richtung, Information, Gefühl oder Mittel bezeichnen. Eine allgemeine Ableitung aus der Grundbedeutung ist bisher nicht festgelegt. Die Reihenfolge der beiden Operatoren (`¬~A` gegenüber `~¬A`) ist möglicherweise relevant, insbesondere bei Anzahl/Teil. Eine Vertauschbarkeit oder Involution ist im Original nicht festgelegt.
+~~~~
+
+Quellen: 1 Z. 454–480.
+
+~~~~text
+=== Seite 22 ===
+
+[Phonetische Zeichen als Unicode angenähert. Das eingeklammerte Zeichen in der zentralen offenen Reihe ist nicht eindeutig: handschriftlich eine E-ähnliche Form; ɐ ist eine mögliche Lesart. Die Zuordnung wurde nicht als gesichert behandelt.]
+
+             Vorne              zentral             hinten
+
+geschl.      i/y                ɨ/ʉ                 ɯ/u
+                    ɪ/ʏ                    ʊ
+mittel       e/ø                ə/ɵ                 ɤ/o
+             ɛ/œ                ɜ/ɞ                 ʌ/ɔ
+offen        a/ɶ                (ɐ?)                ɑ/ɒ
+
+    i (+ə,ɔ)                  u (+ə,ɔ)
+   [e (+ə,ɔ)]                 o (+ə,ɔ)
+    ɛ (+j,ʊ)                  ɔ (+j,ʊ)
+    a (+j,ʊ)                 [ɒ (+j,ʊ)]
+
+vorne + ungerundet          hinten + gerundet
+    (mit möglichen Diphthongen), [ ] event. rausnehmen
+
+                 Labial                  Coronal       Dorsal
+             (bilabial/labiodental)     (alveolar)     (velar)
+Nasal             m                       n             ŋ
+Plosiv            p/b                     t/d           k/g
+Frikativ          f/v                     s/z           x/ɣ
+(Affrikate)       pf/bv                   ts/dz         kx/gɣ
+Approximanten     w                       l             j
+~~~~
+
+Quellen: 2 Abs. 33–64, 420–434.
+
+~~~~text
+Vorlagenseite 2
+Vokale:  = i e a o u ɒ
+                                                   
+Plosive:  /  = p t k / p t k (von links)
+           = pu to kɒ
+Frikative:  = f s x (von rechts)
+           = pfo pfe ksa
+Nasale:  /  = m n ŋ / m n ŋ (von links)
+           = mu no ŋi
+Diphthonge:     von rechts, oben für i e a, Unten für
+                                                                  u o ɒ
+           = pfuo uo mai
+Frikativ + Nasal ist verboten
+
+
+ = pfea   tsai   pxa
+ = i e æ a, u o ɔ ɒ
+ = pi ti ki,  = fɒ sɒ xɒ
+ = pu tu ku fu su xu
+Vorlagenseite 3
+i e (æ) a : 
+u o (ɔ) ɒ : 
+p/b t/d k/g :  (von links)
+pi ti ki : 
+pu tu ku : 
+f/v s/z x/r :  (von rechts)
+pfa pso prɒ : 
+ie eæ æa ai : 
+uo oɔ ɔɒ ɒu :  (von rechts)
+Stimmhafte Silbe:  (von links)
+pfai ɔɒ hæa : 
+bzo vu bɒu : 
+
+Vorlagenseite 17
+Hilfswörter beginnen mit Nasal, da Unterscheidung
+       zw. stimmhaft & stimmlos egal
+
+Konsonanten: p t k    s x sh    f l kh
+                                         ↑
+                                  stimmlos & stimmhaft möglich
+
+Mögliche Diphtonge: ps, pf (, sf)
+
+Nasale: m n ŋ
+
+Vokale: i e a    u o ɔ̃
+Mögliche Diphtong: ju, wi (nicht mit Doppelkonsonant)
+
+~~~~
+
+Quellen: 3 Z. 145–149, 252–300, 431–446.
+
+~~~~text
+Ein alter Einsiedler ist sehr mächtig,
+aber will sich nirgendwo mehr
+einmischen. Schließlich sieht er
+jedoch ein, dass die Welt ihn wieder
+braucht und er tritt auf den Plan
+
+⟦Seite 10⟧
+
+PHONETIK
+
+a) Vokale     : i e a o u
+   Nasale     : m n ŋ
+   Plosive    : p t k        (Konsonanten)
+   Frikative  : f s x        (Konsonanten)
+   Diphtonge  : Plosiv + Frikativ (Konsonanten)
+
+   Basiswörter bestehen aus Konsonant + Vokal (+ Frikativ/Nasal)
+   Spezielle BW bestehen aus Nasal + Vokal
+   Basiswörter werden mit Nasal zu komplexem Wort verbunden
+   Partikel bestehen nur aus Vokal
+b) Präfixe/Suffixe sind eventuell möglich bei Basiswörtern
+
+c) Betonung kann Bedeutungstragend sein
+
+                 ╲
+   (A B)   →   A B       Fallende Betonung (Einfache B.)
+
+                    ╱   ╲
+   (A B): (C D) → A B  C D
+          Erst Steigende B. (Frage), dann fallend
+                             klang
+
+⟦Seite 11⟧
+
+d) Ein Konsonant kann stimmhaft oder
+     stimmlos sein
+
+   Ein Vokal kann lang oder kurz sein
+
+   Ein Nasal hat keine Variationsmöglichkeit
+
+   Langer Vokal korreliert gut mit betonter Silbe
+     & vice versa
+
+e) Silben können zusammen oder auseinander
+   geschrieben werden
+   Es können Akzente und Satzzeichen verwendet
+     werden
+
+⟦Seite 12⟧
+
+Grundlegende Frage:
+
+Wie wird die Grammatik in
+gesprochene Sprache übersetzt ?
+
+⟦Seite 20⟧
+
+Bei Wörtern, die aus zwei Hauptwörtern zusammengesetzt
+  & über ein Nasal verbunden sind, gelten folgende Regeln.
+
+- Das zweite Wort kann kein Partikel sein (wegen dem Nasal)
+
+- Das zweite Wort muss mit einem Plosiv beginnen, da⟦übermalter Zeichenrest⟧
+  zB bei sansa immer ein t wie in santsa gesprochen wird.
+  Die beiden Versionen sind in der gesprochenen Sprache somit nicht
+  unterscheidbar
+
+- Partikel, die nur aus einem Vokal bestehen, dürfen nicht
+  zwischen dem Nasal und dem zweiten Hauptwort stehen, da
+  das Wort sonst dreisilbig wird und nicht definiert ist, welchen
+  Nasal man benutzen muss
+~~~~
+
+Quellen: 4 Z. 533–541.
+
+~~~~text
+--- Seite 24 ---
+
+                        k   p   t   x   f   s   ≟   ʃ  l̂  h
+                        g   b   d   r   v   z   ≟   j  l  ·
+   ɔ       o            ng   m   n          Nasal als Wort
+   ɔ̈       ö
+    ə     i                4 · 6 · 5 · 4 (·2) (·2)
+    ä     a
+    ü     u
+~~~~
+
+Quellen: 5 Z. 1–9, 119–156.
+
+~~~~text
+⟦Seite 1⟧
+
+             k   p   t   x   f   s ≟ ʃ   l̂   h
+             g   b   d   r   v   z ≟ j   l   ·
+ɔ    o       ng  m   n       Nasal als Wort
+ɔ̈    ö
+ə    i       4 · 6 · 5 · 4 (·2) (·2)
+ä    a
+ü    u
+
+⟦Seite 6⟧
+
+Silbenaufbau
+
+k/g       w/ɸ    ə   w   m   (p)
+t/d       j/ç  + a + j + n + (t)
+      +
+p/b       l/ł    i   l   ŋ   (k)
+s/z       r/x    u   -   -   (-)
+f/v       h/-
+h/-
+
+Diphtonge
+
+wu → wo / wɔ
+uw → ow / ɔw
+aw → ao
+ji → jɛ
+ij → ɛj
+aj → aɛ
+
+
+⟦Seite 7 · Beschriftungen der Zeichnung in ungefährer Anordnung⟧
+
+                           Chinesisch
+
+         Englisch            ʂ    ɕ           Deutsch
+                            (sh) (?)
+      θ ð       ɹ
+                            t d          ʁ
+   w           p b                 k g
+                                           h
+        ts         s z      ʃ ʒ
+  dz                               f v       x
+          pf        tʃ    dʒ
+                                        ç
+               m                  l
+  Russisch r           n      ŋ        j
+~~~~
+
+Quellen: Z Z. 1–7, 27–39, 44–54.
+
+~~~~text
+Ich wollte damals einen Fantasyroman schreiben. Um ihn in eine glaubwürdige Welt zu setzen, wollte ich die Welt vorher möglichst detailliert aufbauen.
+Dazu gehört natürlich auch eine Sprache zu erfinden, bzw viele verschiedene. 
+Da wir hier von einer Welt sprechen, die sich komplett unabhängig von unserer entwickelt hat, ist auch nicht davon auszugehen, dass die Sprachen in dieser Welt unseren ähneln.
+Ich musste also zunächst mal alle Besonderheiten bestehender Sprachen herausnehmen und so zum Kern der Sprache an sich als reines Kommunikationsmedium kommen, um nicht voreingenommen zu sein.
+Ich wollte eine Sprache als Basis entwickeln, die maximal fundamental/simple ist.
+Ich habe mir dafür einen Überblick über die Sprachen der Welt beschafft und erstmal geschaut, welche Elemente nur in manchen Sprachen vorkommen und in anderen nicht. 
+Scheinbar ist es also möglich diese Elemente wegzulassen und trotzdem eine funktionierende Sprache zu erhalten.
+
+Wenn alle atomaren Einheiten der Sprachen gefunden wurden, müsste man ihnen konkrete Wörter zuordnen. Ich habe in dem obigen Beispiel "Ich = mi" und "Name = na" verwendet, das ist aber willkürlich gewesen.
+Den ":" habe ich durch den Strich "´" über dem a in "ná" ausgedrückt. Das könnte ein Sprecher über eine Betonung machen und so die Silbe einsparen für den ":", der so häufig in dieser Sprache vorkommt.
+Da ein Satz gewissermaßen aus Definitionen aufgebaut ist, enthält er potentiell mehr atomare Einheiten, als ein Satz in einer Erdensprache Wörter hat und wird so ziemlich lang.
+Daher ist mein Ziel, alle atomaren Einheiten jeweils nur eine Silbe zuzuordnen, ähnlich wie im Chinesischen. 
+Dazu müsste das phonetische Repertoir der Sprache genug Auswahl haben, um alle atomaren Einheiten abzudecken. Die Phoneme sollten leicht aussprechbar und akustisch gut unterscheidbar sein.
+Außerdem wäre es schön, wenn sie eine Ordnung hätten wie "m/n/ng, p/t/k, b/d/g, etc". Schließlich die Zuordnung von Laut zu Bedeutung wäre vollkommen willkürlich.
+Hier ist die Frage, ob es Laute gibt, die man intuitiv mit Dingen assoziiert, zB "f" mit Luft. Die Frage ist, ob man sich an solchen Dingen bei der Zuordnung orientieren kann.
+
+Sag mir erstmal, ob du meine Ideen verstanden hast und ob sie logisch erscheinen. Gibt es hier Widersprüche?
+Dann gib mir einen Überblick darüber, wo andere Leute schon ähnliche Ansätze verfolgt haben. Ich weiß von Tolkien bzgl der intensiv ausgebauten Fantasysprache,
+sowie von Esperanto. Diese Sprachen sind mir aber nicht logisch genug.
+Meine Sprache soll zB nicht europäischen Sprachen entlehnt sein, sondern so allgemein aufgebaut sein, dass alle Menschen der Erde und sogar potentiell Außerirdische sie gleichschnell lernen könnten.
+Gib mir schließlich eine Einschätzung wie realistisch mein Projekt ist und ob es irgendjemanden interessieren könnte.
+
+Natural Semantic Metalanguage (NSM)
+Forscherin: Anna Wierzbicka
+Idee: Alle Sprachen basieren auf ca. 60 universellen Konzepten
+
+Toki Pona
+Minimalistische Sprache (~120 Wörter)
+Alles wird durch Kombinationen beschrieben
+
+Loglan / Lojban
+Logikbasierte Sprache
+Ziel: unmissverständlich, logisch korrekt
+~~~~

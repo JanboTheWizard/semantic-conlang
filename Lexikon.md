@@ -12,6 +12,16 @@ Portail lexical+1
 
 Daneben sollten wir Schwarm/Herde zu einem allgemeineren Gemeinschaftskern erweitern, ohne jede beliebige Ansammlung einzuschließen.
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 3 Z. 393.
+
+~~~~text
+Bürger = Mensch/Teil des Staates
+~~~~
+
 ### Familie / Verwandtschaft / Geschlecht (N)
 
 **Allgemeiner Kern:** Gesamtheit eigenständiger Elemente mit gemeinsamer identitätsprägender Herkunft, Grundstruktur oder Erzeugungsgrundlage.
@@ -295,6 +305,20 @@ Quellen: v5 Z. 195.
 | Begriff | Arbeitsdefinition |
 |---|---|
 | Keim | Ausgangsstruktur, aus der sich ein größeres Ganzes entwickelt |
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 4 Z. 239–243.
+
+~~~~text
+--- Seite 11 ---
+
+Etwas Dieses/Zeitspanne : Jemand junges/etwas neues
+
+Etwas Dieses/~Zeit Und_Zivilisiertheit → Kind
+~~~~
 
 ### Reife (skalare Wurzel; Autorpräzisierung 11.12.2026)
 
@@ -1112,6 +1136,141 @@ Quellen: Kopie Z. 13.
 
 - Konkrete Begriffe sollen möglichst allgemein definiert werden: Fenster als Öffnung in einer sonst geschlossenen Fläche oder als entsprechender Verschluss; Bein als allgemeines stützendes Element; Himmel als Überdeckung oberhalb eines Bezugsobjekts. Hausfenster, Tischbein, Betthimmel usw. sind Beispiele für Spezialisierungen.
 
+#### Originaltranskripte
+
+0 = `Sammlung/0 - UEBERSICHT_Transkript_korrigiert - Kopie.md`.
+1 = `Sammlung/1 - Plansprache_Transkript_nachgeprueft.txt`.
+2 = `Sammlung/2 - Plansprache_Transkript.docx`.
+3 = `Sammlung/3 - Korrelationen_Transkript.txt`.
+4 = `Sammlung/4 - Ulrat_Transkript.txt`.
+5 = `Sammlung/5 - Plansprache_Transkript(1).txt`.
+Z = `Sammlung/Zusammenfassung.txt`.
+
+Historische Quellenstände; Originaltext, Transkriptionsanmerkungen und spätere Autorhinweise bleiben unterscheidbar. Sie ersetzen keine späteren Festlegungen.
+
+Quelle 2: Nur Text übernommen; Bildinhalte und Schriftzeichen siehe [Original-DOCX](<Sammlung/2 - Plansprache_Transkript.docx>).
+
+Quellen: 0 Z. 1–15, 53–57, 218, 469–480.
+
+~~~~text
+# ÜBERSICHT
+
+<!-- PDF-Seite 1 -->
+
+- Wörter
+  - Konkreta
+    - natürlich
+      - unbelebt (knu)
+      - belebt (knb)
+    - teleonomisch
+      - unbelebt (ktu)
+      - belebt (ktb)
+  - Abstrakta
+    - physikalisch
+    - logisch
+
+# VOKABELN
+
+(Abstrakta)
+
+<!-- PDF-Seite 4 -->
+
+# KONSTRUKTIONEN
+
+---
+
+# Anmerkungen zur Transkription und zum System
+
+*Dieser Abschnitt stammt vom Transkribierenden. Er ist kein Teil des Originals. Die Seitenangaben beziehen sich auf die PDF. Die Originalkonstruktionen oben wurden nicht an diese Überlegungen angepasst.*
+
+## Konventionen der digitalen Wiedergabe
+
+- Die tief liegenden Verbindungsstriche werden als `_` dargestellt, das Anti-Zeichen als `¬`, die kontinuierliche Version als `~`. Die alternative Überstrich-Schreibweise ist auf Seite 2 als `Ā` erhalten. Tiefgestellte Zahlen sind als Unicode-Ziffern wiedergegeben. Das Zeichen mit Dach über dem Gleichheitszeichen ist als `≙` dargestellt.
+- Tabellenköpfe, Fettdruck, Listen und unsichtbare HTML-Seitenkommentare dienen der Strukturierung. Leere Tabellenzellen entsprechen fehlenden Einträgen. Die Seite 19 enthält eine Streichung, die wegen ihrer Bedeutung für die Position des Rückbezugs ausdrücklich erhalten wurde; übrige klar gestrichene Wörter sind ausgelassen. Zeilenumbrüche und Wortabstände sind an die digitale Darstellung angepasst.
+- Bei Seite 11 (Zeichen für Klammern), Seite 14 (Anzahl der `<` bei „interessant“) und Seite 19 (Anordnung der Korrektur vor `..Tätigkeit`) bleiben Lesungs- bzw. Layoutunsicherheiten. Die kleinen Verbindungszeichen sind stellenweise schwer von Trennstrichen zu unterscheiden. Die Lesung der Konstruktionen ist daher keine garantierte zeichengenaue Faksimile-Wiedergabe.
+
+~~~~
+
+Quellen: 0 Z. 493, 497–499 (Transkriptionsanmerkungen).
+
+~~~~text
+11. **Klassifikation nach Eigenschaften oder Zweck (S. 1, 17, 19–20).** Ein Buch wird sowohl als Werkzeug der Wissensbewahrung als auch als Objekt mit Wissen im Inneren geführt. Bei „natürlich“ im Sinn von „nicht durch seinen Zweck definiert“ ist dies vereinbar: Die Klassifikation kann die jeweilige Beschreibung betreffen. Ob die Kategorien exklusiv für reale Gegenstände oder nur für Begriffe gelten, ist offen. Die Klassifikation „belebt/aktiv“ erfasst auf S. 19 auch selbsttätige Maschinen; biologisches Leben und funktionale Selbsttätigkeit werden damit möglicherweise bewusst zusammengefasst.
+
+15. **Begriffliche Überlappungen.** Fenster und Tür erscheinen S. 9 sowohl bei Öffnung als auch Verschluss; beide Perspektiven sind plausibel. `~Beginn` und `¬~Folge` teilen Herkunft/Ursprung, unterscheiden sich gegebenenfalls durch konkret/abstrakt. Das ist keine zwingende Inkonsistenz, könnte aber bei der späteren Festlegung eindeutiger Wortbedeutungen relevant werden.
+
+Unbenannte, unvollständige und leere Einträge wurden absichtlich nicht ergänzt.
+~~~~
+
+Quellen: 2 Abs. 1–2.
+
+~~~~text
+Vorlagenseite 1
+⟦?⟧ steht für ein ungewisses Zeichen, ⟦…⟧ für eine ungewisse Zeichenfolge. ⟦Bild⟧ verweist auf einen Originalausschnitt auf derselben Seite. Eingefügte Ausschnitte geben auch mehrdeutige Schriftzeichen und übermalte Stellen direkt wieder.
+~~~~
+
+Quellen: 3 Z. 1, 302–320.
+
+~~~~text
+⟦Seitenangaben und Anmerkungen in Doppelklammern sind Zusätze zum Transkript. „Lesung“ bezeichnet eine unsichere Entzifferung. Klar Durchgestrichenes ist ausgelassen. Eindeutige Einfügungen und Zuordnungen aus Pfeilen stehen direkt an der zugehörigen Textstelle.⟧
+
+⟦Seite 13⟧
+
+4 Bereiche:
+
+1) Natur, belebt
+   Alle Subjekte
+
+2) Natur, unbelebt
+   alle Objekte, auch Körperteile von Subjekten, alles, was
+   ohne einen bestimmten Zweck existiert
+
+3) Abstrakta
+   Logik, auch Physikalisches
+
+4) Werkzeuge
+   Kultur, von Subjekten geschaffen/benutzt
+   mit einer Absicht. Ist nur über seinen Zweck definiert
+
+3) sind immer einsilbig, 4) setzt sich immer aus 3) zusammen
+~~~~
+
+Quellen: 4 Z. 1–3, 216–233, 298–306.
+
+~~~~text
+Transkript der 24 PDF-Seiten
+⟦…⟧ kennzeichnet Anmerkungen zum Schriftbild.
+≙ und ≟ geben ein Gleichheitszeichen mit Dach beziehungsweise Fragezeichen darüber wieder. >̂ gibt ein Größerzeichen mit Dach wieder.
+
+--- Seite 10 ---
+
+a) Grammatik wörter
+
+b) Einsilbige Wörter (Physikalisches versus menschliches/lebendiges)
+
+c) Werkzeuge: Vom Menschen/Subjekt für einen bestimmten Zweck
+                   geschaffenes
+              etwas, das in diesem Moment/Allgemein zu
+                  einem bestimmten Zweck verwendet wird
+
+d) Konkrete Bezeichnungen, die spezieller sind, als b) und c)
+      Namen, auch Komposita aus b)
+
+      Himmel = Luft, diese im Allgemeinen Ort: oben / im Allgemeinen Höhe
+      Erde/Boden = Feststoff, diese im Allgemeinen Ort: Unten / im Allgemeinen nicht Höhe
+
+e) Personen, die etwas tun
+
+--- Seite 15 ---
+
+Vokabelliste ⟦unterstrichen⟧
+
+Verben:
+wahrnehmen, fortbewegen, verursachen (zu)
+
+Weiteres: mit (Instrumental), von (Genitiv)
+    nicht
+~~~~
+
 ## Modell, Referenz und Zuordnung
 
 #### Gemeinsame Angaben – Konkreta, Stand 07.12.2026
@@ -1404,6 +1563,110 @@ Quellen: Kopie Z. 55; v3 Z. 63; v5 Z. 66.
 |---|---|---|
 | Information | Zusammenhang / Menge von Fakten | `~Wahrheit`; Umgang mit falscher Information offen |
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 47–51, 123, 328–332.
+
+~~~~text
+**Bsp Wissen:**
+
+1. Ich habe bestimmte Informationen
+2. Ich kenne C / Ich weiß etwas über C
+3. Ich weiß, dass C_D
+
+| `~Wahrheit` | Information, Aussage, Tatsache, Zusammenhang, Fakt, Sachverhalt, Wissen |
+
+<!-- PDF-Seite 15, links -->
+
+**über** – „Ich rede über dich“ (Perfekt)
+
+→ `Ich_Folge : Info <_Thema : Du`
+~~~~
+
+Quellen: 0 Z. 490 (Transkriptionsanmerkungen).
+
+~~~~text
+8. **Wahrheit und Information (S. 8).** `~Wahrheit` umfasst Information und Aussage ebenso wie Tatsache und Wissen. `¬~Wahrheit` umfasst Vermutung und „unwahre aber verifizierbare Aussage“. Eine Vermutung kann wahr sein, auch wenn ihre Wahrheit noch unbekannt ist. Die Unterscheidung von Falschheit, Ungewissheit und noch nicht erfolgter Prüfung wäre hier relevant.
+~~~~
+
+Quellen: 1 Z. 118–120.
+
+~~~~text
+Information:    1./3. Aussage/Tatsache
+                2.a Wissen
+                2.b. Kennen
+~~~~
+
+Quellen: 2 Abs. 255–262, 533–536.
+
+~~~~text
+Vorlagenseite 11
+Ich bin Ursache/habe Folge, dass du hast Wissen, dass es regnet
+  → Ich habe dir gesagt/mitgeteilt, dass es regnet     (Perfekt, abgeschlossen)
+Ich habe Folge, dass du hast Ziel, dass du hast Wissen, dass Regen fällt
+                                    auslassen
+  → Ich bin dabei dir zu erklären, dass es regnet      (Verlaufsform)
+Ich habe Folge, dass du hast Meinung, dass Regen ist schlecht
+    → Ich habe dich überzeugt, dass Regen schlecht ist
+
+Vorlagenseite 22
+Lass uns einander vorstellen. Ich will, dass wir darauf hinarbeiten
+einander zu kennen = (Ich Wunsch): (Ich und du Folge Richtung Wissen): (Ich und
+                                                                              Du)
+~~~~
+
+Quellen: 3 Z. 448–469.
+
+~~~~text
+⟦Seite 21⟧
+
+(Ich Wissen): Du
+
+   Ich kenne dich
+   Ich habe dich kennen gelernt
+   Ich habe dich erkannt/gesehen/gehört/wahrgenommen
+   Ich habe von dir erfahren
+
+(Ich Richtung Wissen): Du
+
+   Ich lerne dich kennen
+   Ich schaue dich an/höre dir zu
+   Ich erfahre von dir
+
+(Ich Richtung Wissen): Du (Situation Ende/Erfolg)
+
+   Ich habe dich bereits kennengelernt/erkannt/gehört/gesehen
+
+(Ich Wissen): Klang (Du Folge): Diesen
+
+   Ich habe gehört, was du gesagt hast
+~~~~
+
+Quellen: 4 Z. 166–169, 277–279, 548–549.
+
+~~~~text
+Was bedeutet das auf Deutsch ? →
+(Das Identität): Welche   (Wissen/Diese Sprache/Identität): Deutsch
+
+Was bedeutet das ? → (Das Folge): Welche
+
+Gruppe „Mitteilen“ ≙ „Verursachen Wahrzunehmen“
+vorspielen, zeigen, spürenlassen, mitteilen, erklären,
+jemandem schreiben
+
+Wissen = besitzen Information
+Äußern/Sagen/Erzählen = (verursachen zu) besitzen Information
+~~~~
+
+Quellen: 5 Z. 17–18.
+
+~~~~text
+Wissen = besitzen Information
+Äußern/Sagen/Erzählen = (Verursachen zu) besitzen Information
+~~~~
+
 ### Übertragung (Bestand, Querverweis)
 
 Keine neue Definition: Sprache_Lexikon_neu.md führt den experimentellen Kandidaten bereits als **quellabhängige Weitergabe eines spezifizierten Inhalts durch einen Träger unter Erhalt der für diesen Inhalt relevanten Identität bzw. unterscheidbaren Merkmale**. `A_Übertragung:C`: A ist Träger, C Inhalt; B bezeichnet die Übertragungsinstanz. Keine automatische erfolgreiche Wahrnehmung, Wahrheit oder Eigentumsübertragung. A `Übertragung_Dauer:5 Sekunden`; B `Kabel_Übertragung:Information`, `Licht_Übertragung:Optik`; C `Ich_Mittel:Übertragung`. `Kabel_Fähigkeit:Kabel_Übertragung:Information` bezeichnet Eignung, nicht aktuelle Weitergabe. `Glas_Fähigkeit:Glas_Übertragung:Optik` als experimentelle Kurzform für Durchsichtigkeit; vollständiger Materialtest verlangt Weg, Grenzen und stofflichen Einschluss. Bloßer Lichtdurchgang genügt nicht für erkennbare optische Merkmale. Durchlässigkeit bleibt als eigenständige Wurzel abgelehnt; Fähigkeit/Möglichkeit plus Passage/Übertragung nach bisherigem Arbeitsstand. Leeres Loch, mattes Glas, unabhängig erzeugte Kopie und ungenutztes Kabel als Gegenproben. Frühere Definition und offene Fragen beibehalten; keine neue Grammatik.
@@ -1513,6 +1776,63 @@ Historische Informationsstufen (XY-Deutsch Z. 126–133; Vokabeln Z. 161–180):
 
 Ergebnis: Vorhandene Sinneskerne und Information reichen für viele Spezifikationen; nur der Vorgang der Wahrnehmung hat eine erkennbare Lücke gegenüber Informationsbesitz und bloßer Entwicklung. Wahrnehmung als Kandidat aufnehmen; kein getrenntes Lexikon für sehen/hören/lesen/verstehen. Gedanke, Intelligenz, Gedächtnis, Thema und Erfolg in Beispielen weiter kombinieren. Keine externe Korpus- oder Lautanalyse durchgeführt.
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 1 Z. 162–174.
+
+~~~~text
+Erkennen/Wahrnehmen (Verstehen):
+Ich sehe dich → Ich erkenne dich (mit den Augen/
+    die Augen verwendend)/deine Optik
+Ich höre, was du sagst → Ich erkenne akustisch
+    Objekt du sagst dieses oder
+    Du sagst etwas ich erkenne akustisch dieses/seinen Klang
+Ich verstehe (inhaltlich) was du sagst →
+    Du sagst etwas ich erkenne seine Information/Absicht
+Information ist der Inhalt eines Satzes, Klang ist
+das Geräusch der Stimme und Absicht bezieht sich
+auf den Sinn des Gesagten ⇒ Drei Formen des Verstehens
+Ich verstehe das Buch → Ich erkenne Absicht des Buches
+    ✓
+~~~~
+
+Quellen: 2 Abs. 415–419.
+
+~~~~text
+(Ich Wissen): (Optik) (Du Diese) oder (Ich Wissen): (Optik ← Du)
+    = Ich habe dich gesehen
+Ich sehe dich = (Ich Richtung Wissen): (Optik ← Du)
+
+Hören analog nur mit Klang
+~~~~
+
+Quellen: 3 Z. 408–414.
+
+~~~~text
+⟦Seite 19⟧
+
+Sensor = Etwas/Werkzeug, dieses hat Folge/Möglichkeit,
+         dass ich/Anwender hat Information
+         ≙ Informationsbeschaffer
+
+Auge = Optischer Sensor, Ohr = Akustischer Sensor, etc.
+~~~~
+
+Quellen: 4 Z. 271–275, 336–337.
+
+~~~~text
+--- Seite 13 ---
+
+Gruppe „Wahrnehmung“:
+hören, sehen, schmecken, fühlen/spüren, riechen,
+lesen, erkennen, wahrnehmen, verstehen
+
+Sehen mit den Augen
+  ≙ Wahrnehmen optisch
+~~~~
+
 ### Qualität (Ergänzung: Kurzäußerung)
 
 #### Altstand 30.11.2026 – Qualität
@@ -1559,6 +1879,63 @@ Quellen: Kopie Z. 59; v3 Z. 67; v5 Z. 70.
 |---|---|---|
 | Qualität | neutrale Eigenschaftsdimension oder positive Bewertung je nach Konstruktion | `Fahrrad_Zustand:¬Qualität` |
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 163–167.
+
+~~~~text
+<!-- PDF-Seite 10, links -->
+
+| Begriff | Bedeutung |
+|---|---|
+| | Qualität, Güte, Schönheit, etw. passendes, etw. Richtiges (subjektiv) |
+~~~~
+
+Quellen: 2 Abs. 383–384.
+
+~~~~text
+Ich gratuliere dir zum Geburtstag → Es ist gut, dass du G. hast
+     (Du Geburtstag) (Dieses Qualität)
+~~~~
+
+Quellen: 4 Z. 72–81, 152–154, 516–531.
+
+~~~~text
+--- Seite 4 ---
+
+Beispiel 2 · Qualität/gutheit ⟦„Beispiel 2“ unterstrichen⟧
+
+(Ich Gutheit) (Diese Menge)              │ Ich bin super
+(Ich Gutheit)                            │ Ich bin gut
+(Ich Gutheit) (Diese nicht Menge)        │ Ich bin nicht sehr gut/nur ein bisschen gut
+(Ich nicht Gutheit) (Diese nicht Menge)  │ Ich bin leicht schlecht
+(Ich nicht Gutheit)                      │ Ich bin schlecht
+(Ich nicht Gutheit) (Diese Menge)        │ Ich bin grotten schlecht
+
+--- Seite 7 ---
+
+Qualität im Sinne von Fähigkeit/Wohlergehen/Charakter, et cetera
+
+Wörter pos/neg zur spezifikation der Qualität
+Beispiel   Ich bin so gut, wie du ≙ Du von Güte, Ich von dieser Güte
+      Ich bin gut ≙ Ich von Güte pos
+      Du bist schlecht ≙ Du von Güte neg
+
+sehr, sehr gut
+sehr gut
+  gut
+(ein wenig gut)
+(sehr wenig gut)
+(neutral gut)
+(sehr wenig schlecht)
+  (wenig schlecht)
+    schlecht
+    sehr schlecht
+    sehr, sehr schlecht
+~~~~
+
 ### Kopplung (Ergänzung: Kurzäußerung)
 
 Kontaktaufnahme, Verbindung herstellen
@@ -1579,6 +1956,16 @@ Ort/Zeitpunkt des Anfangs. **Bestand.**
 
 Los, auf geht's
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 102.
+
+~~~~text
+| Beginn (konkret) | Ort/Zeitpunkt des Anfangs |
+~~~~
+
 ### Ende (Ergänzung: Kurzäußerung)
 
 #### Altstand 30.11.2026 – Ende (Original: `¬Beginn`)
@@ -1596,6 +1983,16 @@ Ort/Zeitpunkt des Endes. **Bestand.**
 #### Bestätigte kontextuelle Kurzäußerung (A allein)
 
 Schluss, das war's
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 103.
+
+~~~~text
+| `¬Beginn` | Ort/Zeitpunkt des Endes |
+~~~~
 
 ### Wahrheit (Ergänzung: Kurzäußerung)
 
@@ -1629,6 +2026,29 @@ Quellen: Kopie Z. 54; v3 Z. 62; v5 Z. 65.
 |---|---|---|
 | Wahrheit | einzelner Fakt bzw. Wahrheitswert als Ausgangsidee | Wahrheit eines Sachverhalts von Behauptung unterscheiden |
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 117–121.
+
+~~~~text
+<!-- PDF-Seite 8, links -->
+
+| Begriff | Bedeutung |
+|---|---|
+| Wahrheit | Richtigkeit, Korrektheit, zutreffen einer Aussage |
+~~~~
+
+Quellen: 1 Z. 208–211.
+
+~~~~text
+Wahrheit = Eigenschaft der Wahrheit ≠ „Die Wahrheit“
+Wahrheit haben = wahr sein
+Anti-Wahrheit = Fälsche
+Anti-Wahrheit mit Absicht = Lüge
+~~~~
+
 ### Falschheit (Ergänzung: Kurzäußerung)
 
 #### Altstand 30.11.2026 – Falschheit (Original: `¬Wahrheit`)
@@ -1656,6 +2076,24 @@ Quelle: `Sammlung/Projektstand_Fakten_und_Ideen.md` (undatiert), Z. 50. Original
 **1.3 Negation und skalare Lesarten**
 
 Es gibt kein eigenständiges Primitiv Falschheit. Wahrheit wird durch `A_Wahrheit` bzw. `A/Wahrheit` ausgedrückt.
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 122.
+
+~~~~text
+| `¬Wahrheit` | Falschheit, Nicht-zutreffen |
+~~~~
+
+Quellen: 4 Z. 235–237.
+
+~~~~text
+      Beispiel: Lügner → Jemand (Dieser Folge): Antiwahrheit
+      Du bist ein Lügner → Du lügst (diskret oder kontinuierlich)
+      Oder: (Du Identität): Lügner
+~~~~
 
 ### Wunsch (Ergänzung: Kurzäußerung)
 
@@ -1691,6 +2129,52 @@ Ich_Wunsch:Regen
 
 Regen spezifiziert den Wunsch; tatsächlicher Regen wird dadurch nicht behauptet.
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 115, 302–312.
+
+~~~~text
+| Wunsch | Wille, Bitte, Hoffnung |
+
+**Interesse**
+
+„Ich habe Interesse an dir“
+
+→ `Ich_Wunsch_Du`
+
+„Das Buch ist interessant“
+
+→ `Ich_Meinung : Buch_Qualität`
+
+`Buch_Möglichkeit : Jmd_Wunsch_<<<` [Lesung der Anzahl der Rückbezugszeichen unsicher]
+~~~~
+
+Quellen: 2 Abs. 160, 527–531, 596–598.
+
+~~~~text
+Bitte sei leise → Ich habe Absicht dass du bist leise
+
+Hoffnung = Wunsch oder Vermutung
+Ich warte auf dich = (Ich Wunsch/Vermutung): {([(Du Ort):hier] Zeit):bald}
+Ich erwarte dich hier = Ich bleibe hier, bis du da bist
+                     = (((Ich Ort): hier) Ende): Zeitpunkt: [(Du Ort): hier]
+Ich warte seit du weg bist = (((Ich Ort): hier) Beginn): Zeitpunkt: [(Du nicht Ort): hier]
+
+(Paul Wunsch) → Paul hat einen Wunsch
+  oder: Paul’s Wunsch
+  oder: Der Wunsch des Pauls
+~~~~
+
+Quellen: 3 Z. 28–30.
+
+~~~~text
+(Paul Wunsch) → Paul hat einen Wunsch
+oder: Paul’s Wunsch
+oder: Der Wunsch des Pauls
+~~~~
+
 ### Erfolg (Ergänzung: Kurzäußerung)
 
 #### Altstand 30.11.2026 – Erfolg
@@ -1706,6 +2190,35 @@ Erfolg, Funktionieren, Fertigstellung, Vollendung einer Handlung. **Bestand; unb
 #### Bestätigte kontextuelle Kurzäußerung (A allein)
 
 Viel Erfolg, geschafft
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 170.
+
+~~~~text
+| | Erfolg, Funktionieren, Fertigstellung, Vollendung einer Handlung |
+~~~~
+
+Quellen: 1 Z. 343–356.
+
+~~~~text
+etw. vollenden: ich habe einen Kuchen gebacken
+    → ich habe das Backen eines Kuchens in der
+    Vergangenheit vollendet (terminativ)
+    vollendet = beendet mit Erfolg
+    Es wurde tatsächlich ein Kuchen erzeugt
+versus: Ich buke einen Kuchen/ich war am Kuchen backen
+    → ich bin Kuchenbackend in der Vergangenheit (durativ)
+        = Zustand, Verb wird adjektiviert
+
+Ich will, dass du Fahrrad fährst
+1) → entweder, will ich dass du im Zustand des Radfahrens bist
+2) → oder ich will, dass du radgefahren bist
+1) ist prozessorientiert, es kommt auf die Handlung an
+2) ist ergebnisorientiert, es kommt darauf an, die Kondition zu verbessern
+~~~~
 
 ### Gemeinsame Informationen und ausführliche Formeln
 
@@ -1745,6 +2258,17 @@ Die Lesart folgt aus dem Kontext, keine zusätzliche allgemeine Aussage über Wa
 | ------------- | -------------------- | ------------- |
 | Strecke       | Raumbereich bzw. Weg | Bestand       |
 | Bahn          | Weg, Schiene         | Bestand       |
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 3 Z. 499–500.
+
+~~~~text
+Weg:           (A Richtung) → Ermöglicht dem Anwender sich zu ⟦Lesung: entwickeln⟧
+               Weg nach Paris   (A Richtung): Paris
+~~~~
 
 ### Schiene / Führung / Lenkung (E; positiv bewertet)
 
@@ -2123,6 +2647,36 @@ Quellen: v5 Z. 185.
 | ------------- | -------------------- | ------------- |
 | Fahrspur      | Fahrzeug + Streifen  | Kompositum    |
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 278–284.
+
+~~~~text
+**fahren**
+
+„Ich fahre mit dem Auto“
+
+`Ich_Ort <_~Folge_Untersch. ~Wahrh._~Tät : Auto`
+
+oder: `Ich_Geschwindigkeit`
+~~~~
+
+Quellen: 3 Z. 481.
+
+~~~~text
+Fortbewegungsmittel: A’: (Ort Andersheit)
+~~~~
+
+Quellen: 4 Z. 88–90.
+
+~~~~text
+Fortbewegungsmittel:
+    Etwas/ (Dieser Funktion): (Etwas Ort) (Dieser Andersheit)
+    gegenstand
+~~~~
+
 ### Kopplung / Verbindung (Querverweis)
 
 - Kopplung/Verbindung bleibt als vorhandener experimenteller Kandidat für Erreichbarkeit/Wechselwirkung; Brücke und Hafen nicht automatisch synonym.
@@ -2193,6 +2747,18 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 601. Originalstatus un
 |---|---|---|
 | Geschlecht | `Mensch_Geschlecht:männlich` oder Zahlencode | Nominale gleichrangige Ausprägungen; 0/1 sind konventionelle Etiketten, nicht Mengen oder Wertungen. Weitere Spezifikation bei Bedarf; nicht auf alle biologischen Fälle eine erzwungene binäre Klassifikation anwenden. |
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 2 Abs. 448, 558.
+
+~~~~text
+Geschlecht, Anti-Geschlecht: ungeschlechtlich, m-G. = Männlichkeit, w-G.: Weibl.
+
+Geschlecht + m = männlich, + w = weiblich
+~~~~
+
 ### Gemeinsame Informationen
 
 #### Prüfungen und Grenzen
@@ -2246,6 +2812,16 @@ Ansehen, optische Erscheinung. **Bestand.**
 
 **XY-Ergänzung (30.11.2026):** XY: Aussehen, sichtbare Erscheinung, Gegenstand des Sehens. Nicht mit Helligkeit gleichsetzen: Ein dunkler Gegenstand hat eine Optik. Wahrnehmung der Optik eines Gegenstands ist eine mögliche Konstruktion für Sehen. (Vokabeln, Z. 327–330)
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 62.
+
+~~~~text
+| Optik | Ansehen |
+~~~~
+
 ### Klang (Altstand 30.11.2026)
 
 Klang (Original ohne weitere Definition). **Bestand.**
@@ -2279,6 +2855,24 @@ Ungarisch *hang* umfasst Klang, Stimme und Ton. Das spricht dafür, Klang wesent
 
 Online Angol Tanszék+1
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 63.
+
+~~~~text
+| Klang | |
+~~~~
+
+Quellen: 1 Z. 514–516.
+
+~~~~text
+Ich bin laut → Ich habe (die Eigenschaft der) Lautstärke
+Ich rede laut → ich rede mit (der Eigenschaft der) L.
+Ich mag deine Lautstärke → Ich mag deine (Eigenschaft der) L.
+~~~~
+
 ### Geruch (Altstand 30.11.2026)
 
 Geruch (Original ohne weitere Definition). **Bestand.**
@@ -2288,6 +2882,16 @@ Geruch (Original ohne weitere Definition). **Bestand.**
 - C: kein belegtes Beispiel.
 
 **XY-Ergänzung (30.11.2026):** XY: Sinnesbereich des Riechens; die wahrnehmbare olfaktorische Erscheinung, nicht notwendig der Vorgang des Riechens. (Hauptwörter; Vokabeln, Z. 332)
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 64.
+
+~~~~text
+| Geruch | |
+~~~~
 
 ### Geschmack (Altstand 30.11.2026)
 
@@ -2299,6 +2903,16 @@ Geschmack (Original ohne weitere Definition). **Bestand.**
 
 **XY-Ergänzung (30.11.2026):** XY: Sinnesbereich des Schmeckens; mögliche übertragene Lesart Sorte/Geschmacksrichtung bei Eigenschaft/Farbe, nicht automatisch gleichsetzen. (Vokabeln, Z. 334, 463–465)
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 65.
+
+~~~~text
+| Geschmack | |
+~~~~
+
 ### Sensorik (Altstand 30.11.2026)
 
 Wie sich etwas anfühlt. **Bestand.**
@@ -2308,6 +2922,28 @@ Wie sich etwas anfühlt. **Bestand.**
 - C: kein belegtes Beispiel.
 
 **XY-Ergänzung (30.11.2026):** XY: Tastsinn, körperliches Spüren, nicht Emotion. (Vokabeln, Z. 336–338)
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 66.
+
+~~~~text
+| Sensorik | Wie sich etwas anfühlt |
+~~~~
+
+Quellen: 3 Z. 423.
+
+~~~~text
+Sensorik = Mechanik = physisch/haptisch
+~~~~
+
+Quellen: 4 Z. 54.
+
+~~~~text
+Schmerz :      Tastsinn (Dieser nicht Qualität)
+~~~~
 
 ### Licht (Altstand 30.11.2026)
 
@@ -2320,6 +2956,27 @@ Helligkeit, Weißheit. **Bestand.**
 **XY-Ergänzung (30.11.2026):** XY: Helligkeit, Weißheit, Licht; Dunkelheit/Schwärze als fehlende Helligkeit (historische Lesart). Tag/Nacht als Zeit von Licht/Dunkelheit; Feuer als Kombination von Licht und Temperatur (Prüfidee, nicht hinreichend: heiße Lampe ist kein Feuer). Weißheit und Helligkeit sind nicht identisch. (Vokabeln, Z. 347–351, 500–501, 513–514)
 
 **Autorpräzisierung 30.11.2026:** Licht/Helligkeit zur optionalen Spezifikation von Farbe verwenden. Physikalisch orientierte Prüflesart: Helligkeit als Intensität der sichtbaren Erscheinung bzw. des Lichts; achromatische Erscheinungen bei unterschiedlicher Helligkeit (Schwarz, Grau, Weiß). Helligkeit allein legt Achromatizität nicht fest. Keine bisherige Definition ersetzt.
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 67.
+
+~~~~text
+| Licht | Helligkeit, Weißheit |
+~~~~
+
+Quellen: 1 Z. 142–147.
+
+~~~~text
+Helligkeit
+
+viel H → hell/weiß
+H → nicht dunkel (/weiß)
+Wenig H → dunkel
+keine H → schwarz
+~~~~
 
 ### Farbe (Altstand 30.11.2026)
 
@@ -2350,6 +3007,26 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 596–598, 627–629. 
 **10.3 Farbe und Licht**
 
 Autor: Farbe bei Bedarf durch Licht/Helligkeit spezifizieren. Physikalisch orientierte Arbeitsanalyse: Farbton, Helligkeit und Sättigung sind verschiedene Dimensionen. Schwarz/Weiß/Grau sind achromatisch; allein ein Farbton und seine Helligkeit genügen nicht zur Unterscheidung von Grau und einem gleich hellen gesättigten Farbton. Licht/Helligkeit als vorhandenen Kern nutzen; Sättigung zunächst als Spezifikation der Farbigkeit prüfen (kein zusätzliches Primitiv ohne belegten Bedarf). Beispiele: Auto_Farbe:5 Auto_Licht:2 (dunkles Grün, illustrative Skalen); achromatisch mit geringer/mittlerer/hoher Helligkeit (Schwarz/Grau/Weiß, bei definiertem Bezugsrahmen). Weder fehlende Farbangabe noch niedrige Helligkeit bedeutet automatisch achromatisch. Physikalische Größen (Leuchtdichte, Spektralverteilung) und Wahrnehmungsgrößen (Helligkeit, Farbton, Sättigung) unterscheiden, ohne obligatorisch separate Primitive einzuführen. Keine feste numerische Skala oder verbindliche neue Definition beschlossen.
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 78.
+
+~~~~text
+| Farbe | Sichtbares Farbspektrum als Zahl von 0 bis 9 |
+~~~~
+
+Quellen: 4 Z. 326–330.
+
+~~~~text
+Das Auto ist grün
+  ≙ Das Auto ist von Grünheit
+  ≙ Das Auto hat Grünheit
+Das grüne Auto fährt
+  ≙ Das Auto fährt, dieses hat Grünheit
+~~~~
 
 ### Musik (Altstand 30.11.2026)
 
@@ -2385,6 +3062,55 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 314. Originalstatus un
 **5. Weitere offene semantische Fragen**
 
 - Gewicht/Masse sowie Helligkeit/Weißheit sind physikalisch unterschiedliche Größen. Ob ihre gemeinsame lexikalische Behandlung praktisch tragfähig ist, muss getestet werden.
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 494 (Transkriptionsanmerkungen).
+
+~~~~text
+12. **Zustand und Stoff (S. 4, 18–19).** Flüssigkeit steht abhängig vom Kontext für einen Aggregatzustand oder für Wasser. S. 19 erklärt diese Mehrdeutigkeit ausdrücklich, also kein übersehener Widerspruch. Analog wäre bei Gasförmigkeit/Luft und Festigkeit/Stein, Metall zu prüfen, ob dieselbe Regel gilt. Gewicht/Masse sowie Helligkeit/Weißheit sind physikalisch verschiedene Größen; die Zusammenfassung kann als bewusste lexikalische Vereinfachung gedacht sein.
+~~~~
+
+Quellen: 2 Abs. 408.
+
+~~~~text
+Gasförmigkeit/Luft, Flüssigkeit/Wasser, Festigkeit/Stein/Metall
+~~~~
+
+Quellen: 3 Z. 359–369.
+
+~~~~text
+⟦Seite 16⟧
+
+Fest + oben = Decke
+Fest + Unten = Boden
+Fest + Seite = Wand/Mauer
+Flüssig + unten = See/Becken
+Flüssig + oben = Wolken/Regen
+Flüssig + Seitlich = Regen/Nebel
+Gas + Oben = Himmel
+Gas + Seite =
+Gas + unten = Loch/Schlucht
+~~~~
+
+Quellen: 4 Z. 196–207.
+
+~~~~text
+--- Seite 9 ---
+
+d)    Luft + Höhe = Himmel      = Etwas, dieses hat Luftigkeit & Höhe
+            kontinuierlich
+      Luft + ⌜Höhe = Loch     /Tal
+                     diskret   kontinuierlich
+      Fest + Höhe = Decke (Zimmer)
+             diskret
+
+      Fest + Höhe (kontinuierlich) = Berg
+
+      Flüssig + Tiefe = Becken/See/Meer
+~~~~
 
 ### Kraft (Kandidat; Quelle 30.11.2026)
 
@@ -2453,6 +3179,18 @@ Gewicht, Masse; in `Ring_Gewicht` schwer. **Bestand; physikalische Abgrenzung of
 
 **XY-Ergänzung (30.11.2026):** XY: Schwere, Partnerbereich zu Größe; übertragene Lesart Wichtigkeit/Relevanz als historische Hypothese. Masse, Gewichtskraft und Wichtigkeit nicht ungeprüft gleichsetzen. (Vokabeln, Z. 466–467)
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 59–61.
+
+~~~~text
+| Begriff | Bedeutung |
+|---|---|
+| Gewicht | Masse |
+~~~~
+
 ### Gasförmigkeit (Altstand 30.11.2026)
 
 Gasförmiger Zustand, bzw. Luft. **Bestand; Autorenkorrektur.**
@@ -2476,6 +3214,16 @@ Gasförmiger Zustand, bzw. Luft. **Bestand; Autorenkorrektur.**
 | Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
 |---|---|---|
 | Gasförmigkeit / Gas | Luft | Naheliegend; Luft ist atmosphärisches Gasgemisch, kein beliebiges Gas. Speziallesart gasförmiger Stoff, keine generelle Gleichsetzung von Zustand und Stoff. |
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 68.
+
+~~~~text
+| Gasförmigkeit | gasförmiger Zustand, bzw. „Luft“ |
+~~~~
 
 ### Flüssigkeit (Altstand 30.11.2026)
 
@@ -2519,6 +3267,32 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 293, 602. Originalstat
 |---|---|---|
 | Aggregatzustand | `Wasser_Zustand:Flüssigkeit` | Fest/flüssig/gasförmig als drei geläufige Zustände; Zahlencode könnte Kurzform sein, ist keine stetige Skala. Plasma, Gemische und Zustandsübergänge gegebenenfalls spezifizieren. Bereits vorhandene Primitive können verständlicher sein. |
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 69, 442.
+
+~~~~text
+| Flüssigkeit | flüssiger Zustand „Wasser“ |
+
+(Fl. bedeutet nur dann „Wasser“, wenn es alleine steht. Ansonsten steht es für den Zustand der Flüssigkeit. Dafür kann aber auch `Etwas_Zustand : Flüssigkeit` → Etwas ist flüssig stehen)
+~~~~
+
+Quellen: 5 Z. 67–75, 95–103.
+
+~~~~text
+schwimmen : Der Prozess des an der Oberfläche einer Flüssigkeit
+               bleibens
+             Der P. des nicht in einer Fl- untergehens
+
+             ich schwimme → Wasser trägt mich
+              → Flüssigkeit_Folge : Ich/Richtung : Unteres
+
+             ich schwimme eigenständig :
+                Ich_Folge ; Fl_Folge : Ich/Rtg : Unteres
+~~~~
+
 ### Wasser (Quellenstand 05.12.2026)
 
 Quelle: `Sammlung/Lexikon_Konkreta(1).md`, Z. 295.
@@ -2548,6 +3322,16 @@ Fester Zustand, Stein, Metall. **Bestand.**
 | Bestehender Kern | Konkretum bzw. bisherige Beispiele | Status / Abgrenzung |
 |---|---|---|
 | Festigkeit | Stein, Metall als historische Prototypen | Bestand. Stein wird als mögliche Speziallesart eines breiteren Kerns geprüft, etwa Härte. Der mineralische Werkstoff erhält ein Kompositum. Metall bleibt als Stoffkandidat separat geführt. |
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 70.
+
+~~~~text
+| Festigkeit | fester Zustand „Stein, Metall“ |
+~~~~
 
 ### Temperatur (Altstand 30.11.2026)
 
@@ -2607,6 +3391,44 @@ Quellen: Kopie Z. 213.
 
 Für `Es_Temperatur` gegenüber `Es_Temperatur:3 Grad` passt die Forschung zu graduierbaren Prädikaten und Maßphrasen (Kennedy; Gradsemantik). Formal als Arbeitsvorschlag: `Temperatur(x)` ist eine skalare Größe, `x_Temperatur:v` legt den Wert fest; `x_Temperatur` kann eine oberhalb eines Vergleichsstandards liegende Ausprägung ausdrücken. Diese Defaultregel muss grammatisch festgelegt werden und kann nur für skalare Primitive gelten. Bei `Ich_Ring` wäre eine vergleichbare positive Gradinterpretation unpassend. Der Vergleichsstandard ist nicht zwangsläufig universell (3 °C können für Luft kühl und für Tiefkühlung warm sein). Falls nur grammatischer Kontext relevant sein soll, muss der Standard konventionell oder durch explizite Bezugnahme bestimmbar sein.
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 72–76.
+
+~~~~text
+<!-- PDF-Seite 5 -->
+
+| Begriff | Bedeutung |
+|---|---|
+| Temperatur | |
+~~~~
+
+Quellen: 1 Z. 492–500, 518–526.
+
+~~~~text
+Es ist warm → Dieser Ort ist warm
+Es war kalt → Solcher Ort ist vor dieser
+    Zeit nicht warm
+
+(Wörter wie Menge/Größe/Wärme (substantivierte
+    Adjektive) werden nicht verwendet)
+Die Wärme ist brutal → Solches Ding ist
+    sehr warm. Solche Tatsache ist brutal.
+    → Dass „Solches Ding ist sehr warm“ ist brutal.
+
+Es ist warm → es hat Wärme → Eigenschaftswort, wertend
+    [hat: Zuordnungswort, haben = seien von]
+    nicht Wärme = Kälte
+                = wenig Wärme
+Das Verb seien ist immer für Adjektive
+
+Die Wärme ist stark → Wärme hat Größe = Viel Wärme
+Hier gibt es viel Wasser → In diesen Ort
+    Wasser befindet sich. Solches hat Größe
+~~~~
+
 ### Temperaturintervall (Original: `~Temperatur`) (Altstand 30.11.2026)
 
 Temperaturintervall. **Bestand; unspezifizierte Aussagefunktion offen.**
@@ -2616,6 +3438,16 @@ Autor: Temperaturintervall. Die Bedeutung der unspezifizierten Konstruktion mit 
 - A: kein belegtes Beispiel.
 - B: kein belegtes Beispiel.
 - C: kein belegtes Beispiel.
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 77.
+
+~~~~text
+| "T., kontinuierlich", bzw. `~T.` | Temperaturintervall |
+~~~~
 
 ### Elektrizität / Blitz (Kandidat, abstrakter Querverweis; Stand 07.12.2026)
 
@@ -2715,6 +3547,20 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 192. Originalstatus un
 
 - S. 12: Fremdkörper, Schmutz, Verunreinigung, Fleck, ausdrücklich nicht wertend gemeint; Zerlegungsversuch `Teil <_Unterschied`. Kein eigener neuer Kandidat allein aufgrund dieser historischen Notiz.
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 208–212.
+
+~~~~text
+<!-- PDF-Seite 12 -->
+
+- Fremdkörper, Schmutz, Verunreinigung, Fleck (nicht wertend gemeint)
+
+  `Teil <_Unterschied`
+~~~~
+
 ### Schleim (Kandidat; Stand 07.12.2026)
 
 | Begriff | Synonyme, Referenzlesarten und Ergebnis | Status / weiterer Kern |
@@ -2771,6 +3617,19 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 192. Originalstatus un
 | Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
 |---|---|---|
 | Erde/Boden | Gartenerde | Kultivierbarer lockerer Oberboden; Erdboden weiter, Planet Erde separat. |
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 5 Z. 54–57.
+
+~~~~text
+Erde = Untergrund , etwas solides, das den unteren Bereich ausfüllt
+
+Erdreich : Fruchtbare Masse / Futter / Nahrung / Wertvolle Masse / Masse mit Potenz, bzw.
+           Masse, die Potenz/Möglichkeit gibt, da sie nährt
+~~~~
 
 ### Sand / Korn (Kandidat; Stand 07.12.2026)
 
@@ -3152,6 +4011,121 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 310. Originalstatus un
 
 - Die Familie Es/Fragebezug/Etwas/Nichts und die räumlich-zeitlichen Lesarten von Ich/Du/Es bilden einen ursprünglichen Versuch, Pronomen, Deixis, Frage und Quantifizierung mit wenigen Kernen auszudrücken. Geltungsbereich der Quantoren und genaue Fragesyntax sind offen.
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 1 Z. 54–83, 373–390, 417–436.
+
+~~~~text
+=== Seite 4 ===
+
+Übersetzung Deutsch - Plansprache
+
+Ich - Quelle dieser Information
+    Information ist ein Abstraktum für
+    eine Informationseinheit wie ein Satz,
+    eine Aussage, ein Term, etc
+    Quelle ist ein willentlicher oder unwill-
+    entlicher Schöpfer/Erzeuger/Geber
+    Dies ist ein reflexiver Selbstbezug, Ich
+    könnte also auch mit „dieses Subjekt“
+    übersetzt werden, je nach Zusammenhang
+    Jenes ist wiederum ein Bezug auf Externes
+    Quelle ist ein handelndes Substantiv,
+    deshalb wird es zerlegt
+    Quelle - Etwas, das erzeugt
+Also: Ich - Etwas, das diese Info erzeugt
+Erzeugen = Verursachen zu existieren
+Verursachen zu ist Handlung eines Subjekts,
+    das dafür sorgt, dass ein Objekt etwas
+    tut/ist
+Ich mache dich glücklich
+    Ich - Etwas, das diese Info verursacht zu existieren
+        ist Subjekt durch Satzbau/Beiwort
+    Du - Etwas, das diese Info erhält
+    Erhalten - verursacht werden zu haben
+    Passiv: Etwas verursacht etwas zu besitzen mich
+        → Etwas verursacht, dass ich besitze etwas
+Du - Etwas, Etwas verursacht, dass (dieses Etwas besitzt diese Info)
+
+Bezüge: 1) Dieser Ort = hier = Ort des Sprechenden
+        2) Jener Ort = da = Ort des Zuhörers
+        3) Solcher Ort = Dort = Ort, auf den man sich bezieht
+
+1. Person: Ich = Subjekt, das *Information vermittelt/verursacht/erzeugt
+2. Person: Du = Objekt/Subjekt, das *Information erhält
+3. Person: Er/Sie/Es = Objekt, auf das man sich bezieht
+Hier = Ort, an dem sich das *Information erzeugende
+    Subjekt befindet
+    [dem → Relativsatz mit 3 Person = Bezug]
+
+* die vorliegende
+
+Hier = Ort, (das) Subjekt, es erzeugt (die) vorliegende
+    Information, befindet (sich) an ihm
+
+Das hohe Haus = Das hoch seiende Haus
+    = (Das) Haus, es ist hoch
+
+Bezüge, Fortsetzung:
+1. Person, bezieht sich klar auf den Sprecher/Textverfasser/
+    Informationsvermittler: diese
+    Bsp: Dieses Subjekt = Ich, Diese Zeit = jetzt, Dieser Ort = hier
+                             (= zu meiner Zeit)    (= an meinem Ort)
+2. Person: bezieht sich auf den Zuhörer/Leser/Infoempfänger
+    jene
+    Bsp: Jenes Subjekt = Du, Jene Zeit = Zeit, die bei dir herrscht
+        Jener Ort = Ort, an dem du bist
+3. Person: Ein Bezug, etwas auf das man zeigt, oder etwas
+    textlich vorangegangenes: solche
+Bsp: Solches Subjekt = er/sie/es, Solche Zeit = dann, Solcher Ort = dort
+Solche wird auch für Relativsätze verwendet
+    Der Mann, der dort steht → (Der) Mann, solches
+    Subjekt steht in solchem Ort
+Alternativ mit Zuordnungswort von:
+Der dort stehende Mann → (Der) Mann von an solchem Ort stehen
+    [an solchem Ort stehen: adjektiviertes Subjekt]
+    [stehen: substantiviertes Verb]
+(= Der Mann, der die Eigenschaft hat dort zu stehen)
+~~~~
+
+Quellen: 2 Abs. 146–158.
+
+~~~~text
+Vorlagenseite 7
+                      1. Person      2.                     3., definiert
+                             ↙      ↙                 ↙
+Personen/Artikel: Ich, Du = Anti Ich, Er/Sie/Es,
+3. undefiniert  → Wer/Welcher = Anti-Er
+
+Wo bin ich → Ich bin WO → Ich habe
+    welche Position → Ich habe anti-diese Position
+
+Ich bin nicht dort → Ich habe nicht diese Position
+
+Eventuell Position bzgl. Zeit/Ort
+oder: ich habe Position anti dieser Ort
+~~~~
+
+Quellen: 4 Z. 352–364.
+
+~~~~text
+--- Seite 18 ---
+
+Personalpronomina:
+
+Ich         1. Person
+Du          2- Person
+Es          3 Person, kann Mensch oder Gegenstand sein
+    Spezifikation durch zum Beispiel:
+         Er ≙ Es von Männlichkeit
+         Dieses ≙ Es bei mir
+Wir      Ich (und Du) und Es
+Ihr      Du (und Es)
+Sie      Es
+~~~~
+
 ### Ich (Altstand 30.11.2026)
 
 Informationsproduzent; auch hier, jetzt. **Bestand.**
@@ -3161,6 +4135,16 @@ Informationsproduzent; auch hier, jetzt. **Bestand.**
 - C: `Regen_Ursache:Ich` — Ich mache, dass es regnet (Konverse). (Autorbestätigung; Arbeitsname)
 
 **XY-Ergänzung (30.11.2026):** XY: Sprecher/Informationsproduzent, eigener Ort und eigene Zeit, auch bei zeitversetztem Lesen. `Ich_Ort:Ich` – Ich bin hier (Übertragung des historischen Musters; Deutsch-XY, Z. 37–38).
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 87.
+
+~~~~text
+| Ich | Subjekt, das die vorliegende Info produziert (hat), auch: jetzt oder hier, je nach Kontext |
+~~~~
 
 ### Du (Original: `¬Ich`) (Altstand 30.11.2026)
 
@@ -3172,6 +4156,16 @@ Informationsempfänger; auch bei dir, zu deiner Zeit. **Bestand.**
 
 **XY-Ergänzung (30.11.2026):** XY: Empfänger, Ort und Zeitpunkt des Hörens/Lesens; kann von Sprecherort/-zeit abweichen. Wir/Ihr als Zusammensetzung beteiligter Personen; inklusive und exklusive Lesart bei Bedarf unterscheiden. (XY-Deutsch, Z. 26–39; Vokabeln, Z. 41–52)
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 88.
+
+~~~~text
+| `¬Ich` | Du, Subjekt, das die Info empfängt, auch: bei dir oder zu deiner Zeit |
+~~~~
+
 ### Es (Altstand 30.11.2026)
 
 Bestimmter bereits definierter Referent; er, sie, dort, dann. **Bestand.**
@@ -3181,6 +4175,20 @@ Bestimmter bereits definierter Referent; er, sie, dort, dann. **Bestand.**
 - C: kein belegtes Beispiel.
 
 **XY-Ergänzung (30.11.2026):** XY: dritte Person ohne obligatorisches Geschlecht oder Numerus; historische Vermischung mit jemand/etwas wird nicht übernommen, weil Etwas bereits separat geführt wird. (Vokabeln, Z. 41–52)
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 92–96.
+
+~~~~text
+<!-- PDF-Seite 7, links -->
+
+| Begriff | Bedeutung |
+|---|---|
+| Es | Er, Sie, bestimmtes Personalpronomen, bezieht sich auf etwas bereits definiertes; auch: dann, dort |
+~~~~
 
 ### Fragebezug (Original: `¬Es`) (Altstand 30.11.2026)
 
@@ -3198,6 +4206,16 @@ Quelle: `Sammlung/Konkreta_Lessons_Learned.md` (undatiert).
 
 - W-Fragen mit Wer als gesuchter Spezifikation nach Autorentscheidung nutzen; offene Entscheidungsfragen nicht auf die gesamte Fragegrammatik übertragen.
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 97.
+
+~~~~text
+| `¬Es` | Wer, Was, Welcher; auch: wann, wo, warum,... |
+~~~~
+
 ### Etwas (Original: `~Es`) (Altstand 30.11.2026)
 
 Etwas, jemand, allgemeines Subjekt/Objekt; irgendwo, irgendwann. **Bestand.**
@@ -3205,6 +4223,16 @@ Etwas, jemand, allgemeines Subjekt/Objekt; irgendwo, irgendwann. **Bestand.**
 - A: kein belegtes Beispiel.
 - B: kein belegtes Beispiel.
 - C: kein belegtes Beispiel.
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 89.
+
+~~~~text
+| Etwas | allg. Subjekt/Objekt, auch: irgendwo/-wann, = `~Es` |
+~~~~
 
 ### Nichts (Original: `¬~Es`) (Altstand 30.11.2026)
 
@@ -3216,6 +4244,16 @@ Nichts, niemand, keiner, nirgendwo, nie. **Bestand; genaue Quantorenverwendung o
 
 **XY-Ergänzung (30.11.2026):** XY: kein Referent, niemand, Null; Vakanz/Loch/freie Stelle nur als spezifizierte Abwesenheit prüfen (Nichts allein ist kein Loch). Allquantifizierung über Fehlen eines Gegenbeispiels; Bezugsbereich muss feststehen. (Vokabeln, Z. 41–55, 67–82)
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 90.
+
+~~~~text
+| `¬etwas` | nichts, niemand, keiner, auch: nirgendwo, nie |
+~~~~
+
 ### Name (Altstand 30.11.2026)
 
 Name, Bezeichnung, Titel. **Bestand.**
@@ -3223,6 +4261,26 @@ Name, Bezeichnung, Titel. **Bestand.**
 - A: kein belegtes Beispiel.
 - B: `Ich_Name:John` — Ich heiße John. (Autor)
 - C: kein belegtes Beispiel.
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 169.
+
+~~~~text
+| Name | Name, Bezeichnung, Titel |
+~~~~
+
+Quellen: 2 Abs. 551–555.
+
+~~~~text
+Vorlagenseite 23
+Name, Bezeichnung
+
+Ich heiße Jan → (Ich Name): Jan
+Man nennt mich Jan → (... Folge): (Ich Name): Jan
+~~~~
 
 ## Gedanken, Gefühle und inhaltliche Bezüge
 
@@ -3240,6 +4298,51 @@ Meinung und Gefühl sind zwei Versionen eines Primitivkerns für die subjektive 
 - Gefühl: Interpretation auf der emotionalen, nicht notwendig faktenbasierten Ebene; die emotionale Reaktion auf etwas.
 
 Was tatsächlich wahr ist, ist davon zu unterscheiden. Die sachliche Interpretation und die emotionale Reaktion können voneinander abweichen. Beispielsweise kann man sachlich davon ausgehen, nicht abzustürzen, und dennoch Angst vor dem Absturz empfinden.
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 2 Abs. 65–80, 289–307.
+
+~~~~text
+Vorlagenseite 4
+Dez 2018
+
+Glaube / Gefühl / Meinung
+
+Objektiv     ⎧ Ich weiß, dass es regnet → Ich habe Wissen, dass es regnet
+                ⎩ Ich glaube/denke, dass es regnet → Ich habe Vermutung, ...
+nicht obj-
+ektiv veri-  ← Ich glaube daran/bin der Meinung, dass .. → Ich habe Meinung, ...
+fizierbar               Ich finde/habe das Gefühl
+
+Ich fühle mich gut → Ich habe Gefühl : (*) Gutheit
+Ich finde mich gut → Ich habe Gefühl, dass ich habe Gutheit
+
+(*) Hier könnte man „Dieses (Gefühl) hat“ einfügen
+    Entweder ist Gutheit also ein Gefühl oder die Eigenschaft eines Gefühls
+
+Vorlagenseite 12
+Wissen/sicher Wissen → die Information haben
+
+    Ich weiß (sicher), dass es regnet → Ich habe Info: (dass) es regnet
+                                                                         ↗
+                                                                       Wissen
+
+nicht sicher wissen/vermuten/glauben/das Gefühl haben/meinen/raten
+
+    Ich glaube, dass es regnet → Ich habe Vermutung: (dass) Regen fällt
+
+finden/der Meinung sein/denken (subjektiv)
+
+    Ich finde, dass du nett bist → Ich habe Meinung: (dass) du bist nett
+
+    Info/Wissen vs. Vermutung vs. Meinung/Ansicht
+                                                      subjektiv
+Objektiv
+  sicher            unsicher
+~~~~
 
 ### Thema (Altstand 30.11.2026)
 
@@ -3269,6 +4372,41 @@ Quelle: `Sammlung/Sprache_Ideensammlung_und_Skalentests.md` (Quellenstand 30.11.
 
 - Thema: historisches Beispiel `Ich_Thema:Du` (Silbenwörter Z. 59–63) bedeutet mindestens inhaltlicher Bezug; Sprechen ist nicht notwendig. Material ist inzwischen als Kandidat getrennt erfasst. Buch über Holz ≠ Buch aus Holz.
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 81–86.
+
+~~~~text
+<!-- PDF-Seite 6 -->
+
+| Begriff | Bedeutung |
+|---|---|
+| Thema | abstrakt: etw. über das man redet/schreibt, komplexe Information, Inhalt, etwas, auf das man sich bezieht |
+| | Konkret: Konstituent, Stoff, aus dem etwas besteht, Inhaltsstoff |
+~~~~
+
+Quellen: 3 Z. 136–143.
+
+~~~~text
+⟦Seite 5⟧
+
+Thema, Inhalt, Bezug, konstituent
+Stoff aus dem etwas gemacht ist
+
+Ich rede über dich
+ → (Ich Thema): Du
+oder (Ich Folge): Info (Diese Thema): Du
+~~~~
+
+Quellen: 4 Z. 245–246.
+
+~~~~text
+Thema - Geschichte, Geschehnisse
+Etwas Dieses_Thema - Geschichte
+~~~~
+
 ### Vermutung (Original: `¬~Wahrheit`) (Altstand 30.11.2026)
 
 Vermutung, im Original „unwahre aber verifizierbare Aussage“. **Bestand; Ungewissheit/Falschheit nicht abschließend abgegrenzt.**
@@ -3286,6 +4424,16 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 312. Originalstatus un
 **5. Weitere offene semantische Fragen**
 
 - `¬~Wahrheit` umfasst im Original Vermutung und „unwahre aber verifizierbare Aussage“. Falschheit, Ungewissheit und ungeprüfte Wahrheit sind verschiedene Sachverhalte. Prüfen, wie sich diese Lesarten eindeutig abgrenzen lassen.
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 124.
+
+~~~~text
+| `¬~Wahrheit` | Vermutung, unwahre aber verifizierbare Aussage |
+~~~~
 
 ### Meinung (Altstand 30.11.2026)
 
@@ -3322,6 +4470,44 @@ Quellen: Kopie Z. 52; v3 Z. 60; v5 Z. 63.
 | Primitiv | Semantischer Kern / deutsche Lesarten | Abgrenzung / Satzbeispiel |
 |---|---|---|
 | Meinung | konkrete, überprüfbar formulierbare Stellungnahme | `Ich_M:C_D` – ich finde, dass C_D; Verifizierbarkeit der Äußerung von Wahrheit ihres Inhalts unterscheiden |
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 41–45, 125, 322–326, 444.
+
+~~~~text
+**Bsp Meinung:**
+
+1. Ich habe eine Meinung ≙ `Ich_Meinung`
+2. Ich habe eine Meinung bzgl. C ≙ `Ich_M : C`
+3. Ich finde, dass C_D ≙ `Ich_M : C_D`
+
+| Meinung | Ansicht, Glaube |
+
+**Vertrauen**
+
+„Ich vertraue dir“
+
+→ `Ich_Meinung : Du_Wahrheit`
+
+`X = Jmd_Meinung` → Überzeuger, Missionar
+~~~~
+
+Quellen: 0 Z. 484 (Transkriptionsanmerkungen).
+
+~~~~text
+2. **Abweichende Variable (S. 3) – geklärt.** Der Autor hat die Lesung „Ich finde, dass C_D“ bestätigt; der Eintrag wurde entsprechend korrigiert.
+~~~~
+
+Quellen: 1 Z. 122–124.
+
+~~~~text
+Meinung:        1./3. Gefühl oder Meinung
+                2.a Meinung/Ansicht/Glaube
+                2.b Gefühl
+~~~~
 
 ### Gefühl (Original: `~Meinung`) (Altstand 30.11.2026)
 
@@ -3360,6 +4546,91 @@ Quellen: Kopie Z. 53; v3 Z. 61; v5 Z. 64.
 |---|---|---|
 | Gefühl | diffuser, weniger spezifisch bestimmter Bewertungszustand | `~Meinung`; Definition weiter präzisieren |
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 126.
+
+~~~~text
+| `~Meinung` | Gefühl, psychisch |
+~~~~
+
+Quellen: 1 Z. 16–32.
+
+~~~~text
+=== Seite 2 ===
+
+Motivation: Der Glaube, dass Aktivität
+    zu einer Verbesserung führen wird
+Resignation: " nicht zu einer Verb. "
+
+Vorfreude/Hoffnung: Der Glaube, dass etwas
+    Gutes in der Zukunft liegt
+Verzweiflung/Angst: " Schlechtes in der "
+
+Glücklichkeit/Seligkeit: Das Gefühl, wenn
+    etwas Gutes in der Vergangenheit liegt
+    (auch Zufriedenheit)
+Trauer: " Schlechtes in der "
+Spaß/Freude: ... wenn etwas Gutes in der
+    Gegenwart liegt
+Leid/Schmerz: ... Schlechtes in der G. ...
+~~~~
+
+Quellen: 2 Abs. 195–200, 375–380.
+
+~~~~text
+Ich mag/liebe Vanilleeis/dich
+    → Ich habe Geliebtes : Vanilleeis/du
+                                   ↑
+                      Es folgt ein Bezug/eine Spezifikation, steht für „Folgendes“
+Geliebtes → etwas/jmd das/der gemocht/geliebt wird
+lieben kann kein Verb sein, da es ein Zustand ist und keine Tätigkeit
+
+Vorlagenseite 15
+Das Wetter ist relevant für meine Laune
+→ Das Wetter kann meine Laune verändern
+(Wetter Möglichkeit Folge): [(Ich Laune)(Diese nicht Identität)]
+                                            
+Laune = Meinung/Gefühl (Mental)
+~~~~
+
+Quellen: 3 Z. 371–377, 395–406.
+
+~~~~text
+⟦Seite 17⟧
+
+         │ Vergangenheit │ Zukunft  │ Gegenwart
+         ├───────────────┼──────────┼────────────────────────
+gut      │ Trauer        │ Hoffnung │ Freude
+─────────┼───────────────┼──────────┼────────────────────────
+schlecht │ Wut           │ Angst    │ Unwohlsein / Langeweile
+
+Warten = Der Wunsch, in der Zukunft zu sein
+Hoffnung = Der Wunsch/die Vermutung, dass die Zukunft besser wird
+Angst/ = Die Vermutung, dass d. Z. schlecht wird
+  sorge      /der Glaube
+Bedauern/ = Der Wunsch, die Vergangenheit zu ändern
+  Reue
+
+Vermissen = Der Glaube, die Vergangenheit sei besser gewesen
+            Der Wunsch, etwas zu wiederholen
+Trauer = Ein unerfüllbares Vermissen / Der Wunsch, die Vergangenheit sei
+                                       anders gewesen, Ein Gefühl, dass d. V. besser war
+Wut/Groll/Hass = Das Gefühl, dass die V. schlecht war/ist
+~~~~
+
+Quellen: 4 Z. 56, 332–334.
+
+~~~~text
+Emotionaler Schmerz/Trauer :    Gefühl (Dieses nicht Qualität)
+
+Ich heitere dich auf
+  ≙ Ich verursache (dass) du bist froh
+  = Ich verursache, (dass) du hast Freude
+~~~~
+
 ### Gedanke (Altstand 30.11.2026)
 
 Gedanke, abstraktes Bild im Kopf, Avatar, Vorstellung. **Bestand; unbenannte Originalzeile.**
@@ -3369,6 +4640,23 @@ Gedanke, abstraktes Bild im Kopf, Avatar, Vorstellung. **Bestand; unbenannte Ori
 - C: kein belegtes Beispiel.
 
 **XY-Ergänzung (30.11.2026):** XY: Einfall, Idee, gedanklicher Inhalt; nicht gleich glauben/meinen. `Ich_Gedanke:Du` – Ich denke an dich (historisches Muster in aktueller Notation). (Vokabeln, Z. 204–208)
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 127.
+
+~~~~text
+| | Gedanke, abstraktes Bild im Kopf, Avatar, Vorstellung |
+~~~~
+
+Quellen: 3 Z. 354–355.
+
+~~~~text
+Gedanke/Einfall/Idee  nicht: Meinung, Glaube
+  Bild im Kopf
+~~~~
 
 ### Situation (Altstand 30.11.2026)
 
@@ -3413,6 +4701,87 @@ Regen_¬Folge:Ich
 
 Beide sind Konversen: Ich bewirke Regen / der Regen wird durch mich verursacht.
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 98, 353–363.
+
+~~~~text
+| Folge (abstrakt) | Zustand, der Ergebnis einer Handlung/eines Prozesses ist, Resultat, etwas, das man produziert |
+
+| `Ich_Folge` | ich habe dafür gesorgt, dass...; ich bin verantwortlich, dass...; ich war's; ich bin der Täter |
+| `Ich_~Folge` | ich bin dabei, dass ...; ich sorge dafür, dass ... |
+| `A_Folge` | A hat dafür gesorgt, dass.. |
+| `A_B <_Folge` | Die Tatsache, dass „A_B“ hat zur Folge, dass...; A_B, deshalb ... |
+
+<!-- PDF-Seite 16, links -->
+
+| Konstruktion | Bedeutung |
+|---|---|
+| `A_¬Folge` | |
+| `A_B <_¬Folge` | `A_B`, weil... |
+~~~~
+
+Quellen: 1 Z. 336–341.
+
+~~~~text
+=== Seite 17 ===
+
+Ich backe einen Kuchen
+→ Ich sorge dafür, dass ein Kuchen existiert
+Dafür sorgen, dass: = einen Zustand erzeugen
+    [rechts: ich?]
+~~~~
+
+Quellen: 2 Abs. 572–590.
+
+~~~~text
+Vorlagenseite 24
+X                    A = Es regnet        B = Ich gehe raus
+   Korrelationen:
+
+1 logisch, kausal          : A, deshalb B
+2 neutral                 : A und B
+3 unlogisch, widersprüchl.: A, dennoch B
+4 konditional              : Wenn A, dann B
+
+1   A hat Folge: B ⇒ Des A’s Folge ist B
+    B ist die Folge des A ⇐ B: Folge hat ← A
+    Damit ist ← Folge = Ursache (mit Satzumstellung)
+    B hat Ursache: A. „:“ funktioniert in beide Richtungen
+2   „Und“ ist überflüssig
+3   Wird durch 1 oder 2 ersetzt plus z.B. „Ich weiß nicht,
+    warum“ = (Ich nicht Info): Ursache
+    oder [(A Folge): B] : (Folge ← Etwas): (Info nicht ← Ich)
+    Oder (Ich nicht Info):[(Etwas Folge):[(A Folge):B]]
+                          (Ich nicht Info): Etwas. (Dieses Folge): [(A Folge): B]
+~~~~
+
+Quellen: 3 Z. 3–21.
+
+~~~~text
+⟦Seite 1⟧
+
+X              Korrelationen:       A=Es regnet  B=Ich gehe raus
+
+1  logisch, kausal          : A, deshalb B
+2  neutral                  : A und B
+3  unlogisch, widersprüchl. : A, dennoch B
+4  konditional              : Wenn A, dann B
+
+1  A hat Folge: B    ⇒ Des A’s Folge ist B
+   B ist die Folge der A ⇐ B: Folge hat ← A
+   Damit ist ← Folge = Ursache (mit Satzumstellung)
+   B hat Ursache: A       ’:’ funktioniert in beide Richtungen
+2  „Und“ ist überflüssig
+3  Wird durch 1 oder 2 ersetzt plus z.B. „Ich weiß nicht,
+   warum“ = (Ich nicht Info): Ursache
+   Oder [(A Folge): B]:⟦unterer Punkt übermalt⟧ (Folge ← Etwas): (Info nicht ← Ich)
+   Oder (Ich nicht Info):[(Etwas Folge):[(A Folge):B]]
+                          (Ich nicht Info): Etwas. (Dieses Folge): [(A Folge): B]
+~~~~
+
 ### Ursache (Original: `¬Folge`) (Altstand 30.11.2026)
 
 Ursache, Grund, Verursacher eines Zustands. **Bestand; `Regen_¬Folge:Ich`.**
@@ -3433,6 +4802,52 @@ Quelle: `Sammlung/Projektstand_Fakten_und_Ideen.md` (undatiert), Z. 72–74. Ori
 
 Ursache bleibt ein einziges allgemeines Primitiv. Es werden keine getrennten obligatorischen Primitive für physische Ursache, Motivation, logische Folgerung und Rechtfertigung eingeführt.
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 99.
+
+~~~~text
+| `¬Folge` | Ursache, Verursacher eines Zustands, Grund |
+~~~~
+
+Quellen: 1 Z. 197–206, 288–307.
+
+~~~~text
+=== Seite 11 ===
+
+Aber = Widerspruch = Anti-Folge/Ursache
+Es regnet, also/deshalb bleibe ich drinnen
+    die Folge davon ist dass ...
+Es regnet, trotzdem/aber/dennoch gehe ich raus
+    im Widerspruch dazu/die Anti-Folge davon ist, dass ...
+Ursache → logische Kausalität
+Widerspruch → unlogischer Zusammenhang, kann trotzdem
+    Wahrheitsgehalt haben
+
+=== Seite 15 ===
+
+verursachen zu, die Ursache sein von, ...
+
+X ist die Ursache von Y = X, deshalb Y = Y, weil X
+
+Dass es regnet ist die Ursache von dass ich habe einen Schirm
+
+Dass gibt an, dass der folgende Satz als Informationseinheit
+    gewertet wird, die den Platz von Subjekt oder Objekt im
+    Übergeordneten Satz einnehmen kann.
+haben = sein von ⇒ Das Haus ist blau
+    wird zu Das Haus ist von Bläue/hat Bläue
+
+Dass ich habe einen Schirm ist von/hat Ursache dass es regnet
+Dass es regnet hat Folge dass ich habe einen Schirm
+
+Ich töte Blumen → Ich habe Folge dass Blume hat Tod
+    Tod = nicht Leben (Gegenteil)
+    Tod haben = von Tod sein = tot sein
+~~~~
+
 ### Entwicklung (Original: `~Folge`) (Altstand 30.11.2026)
 
 Entwicklungsrichtung, Zustand, zu dem sich etwas hinentwickelt. **Bestand.**
@@ -3443,6 +4858,36 @@ Entwicklungsrichtung, Zustand, zu dem sich etwas hinentwickelt. **Bestand.**
 
 **XY-Ergänzung (30.11.2026):** XY „Richtung“: Veränderung hin zu einem Zustand ohne notwendige Absicht oder sicheren Erfolg; passiv erlebbar. Ein Zielzustand ist nicht gleich ein tatsächlicher Zukunftszustand. Allgemeiner als räumliche Zielrichtung. (Vokabeln, Z. 109–118)
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 100.
+
+~~~~text
+| `~Folge` | Richtung, Zustand, zu dem sich etwas hinentwickelt |
+~~~~
+
+Quellen: 2 Abs. 504–509.
+
+~~~~text
+Richtung = zweck, Sinn, Absicht einer Handlung
+Richtung ist das Ziel, auf das sich eine Handlung zubewegt
+(Ich Richtung): Haus → Ich gehe mit dem Ziel den Ort des Hauses zu erreichen
+                          könnte auch heißen: Ich möchte ein Haus werden, etc.
+   konkreter:             Kontextabhängig
+   (Ich Richtung): (Ort ← Haus)
+~~~~
+
+Quellen: 4 Z. 83–86.
+
+~~~~text
+Makros ⟦unterstrichen⟧
+
+Änderung:
+    Prozess/Handlung (Dieser Folge): (Etwas Änderung/Andersheit)
+~~~~
+
 ### Ausgangszustand (Original: `¬~Folge`) (Altstand 30.11.2026)
 
 Ursprünglicher Zustand, Herkunft, Ursprung. **Bestand.**
@@ -3452,6 +4897,16 @@ Ursprünglicher Zustand, Herkunft, Ursprung. **Bestand.**
 - C: kein belegtes Beispiel.
 
 **XY-Ergänzung (30.11.2026):** XY: Ursprung/Herkunft als Gegenperspektive zur Entwicklung; vom räumlichen Bewegungsursprung unterscheiden. (Vokabeln, Z. 109–118)
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 101.
+
+~~~~text
+| `¬~Folge` | ursprünglicher Zustand, Herkunft, Ursprung |
+~~~~
 
 ### Tätigkeit (Altstand 30.11.2026)
 
@@ -3501,6 +4956,50 @@ Quellen: Kopie Z. 49; v3 Z. 57; v5 Z. 60.
 |---|---|---|
 | Tätigkeit | bestimmtes Tun, Handlung | dynamisch; Handlung/Prozess als Paar verworfen, da zu ähnlich |
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 111, 420–440.
+
+~~~~text
+| Tätigkeit | Beschäftigung, Arbeit, Prozess, Handlung, etwas, das man tut |
+
+# ARBEITER
+
+(Konkretum, teleonomisch, belebt/aktiv)
+
+<!-- PDF-Seite 19 -->
+
+`Jemand`
+
+`< [gestrichen: Jemand]..Tätigkeit Situation_Richtung : X`
+
+(Jmd, der dafür sorgt, dass...)
+
+`X = Jmd_Wachheit` → Aufwecker
+
+`Jmd <..Tätigkeit` → Arbeiter
+
+Jmd ist ein selbsttätiges Subjekt, kann auch Tier oder Maschine sein
+
+`X = Etwas_Flüssigkeit` → Bewässerer
+
+Oder: `Etwas_Inneres : Flüssigkeit`
+~~~~
+
+Quellen: 1 Z. 103–107, 154.
+
+~~~~text
+=== Seite 6 ===
+
+Arbeit/Beschäftigung/Tätigkeit
+Arbeiter = Subjekt. (Dieses Beschäftigung)
+    Unterscheidung zwischen allg. und speziell
+
+Tätigkeit/Beschäftigung = etwas, das man tut
+~~~~
+
 ### Zustand (Original: `¬Tätigkeit`) (Altstand 30.11.2026)
 
 Zustand, Ergehen, wie es um etwas/jemanden steht. **Bestand.**
@@ -3526,6 +5025,46 @@ Quellen: Kopie Z. 50; v3 Z. 58; v5 Z. 61.
 | Primitiv | Semantischer Kern / deutsche Lesarten | Abgrenzung / Satzbeispiel |
 |---|---|---|
 | Zustand | statische Beschaffenheit | `Fahrrad_Zustand:¬Qualität` |
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 112, 250–262.
+
+~~~~text
+| `¬Tätigkeit` | Zustand, Ergehen, wie es um jmd./etw. steht |
+
+<!-- PDF-Seite 14, links -->
+
+**Ergehen**
+
+„Es geht mir gut“
+
+`Ich_¬Tätigkeit <_Qualität`
+
+oder: `Ich_¬Tät. : Qualität`
+
+(mein Zustand ist gut/es steht gut um mich)
+
+„Ich habe dir geschadet“ – `Ich_Folge : Du_¬Tät. : ¬Qualität`
+~~~~
+
+Quellen: 4 Z. 58–68.
+
+~~~~text
+Beschützen :   Dafür sorgen, dass X nichts Schlimmes geschieht
+                                                    /schadet
+               Dafür sorgen, dass niemand X Schaden zufügt
+
+Ich werde dich beschützen → (Ich Wunsch Folge): (Du nicht Schaden)
+                            oder: (Nichts Folge): (Du Schaden)
+
+Ich wünschte ich könnte dich beschützen →
+               (Ich Wunsch ob Folge): (Du nicht Schaden)
+                                                ^
+                                            (Richtung)
+~~~~
 
 ## Mittel, Funktion, Fähigkeit und Absicht
 
@@ -3605,6 +5144,29 @@ Die etablierte Aktionsart (Vendler) unterscheidet unter anderem Zustände, Aktiv
 
 FrameNet und die Ereignissemantik trennen die ausgeführte Handlung von ihrer Realisierung: Instrument (verwendeter Gegenstand), Means (ermöglichende Weise/Handlung), Manner (Art und Weise), Agent, Ziel und weitere Rollen. Eine ausgeführte Tätigkeit besitzt eine Realisierung, aber kein obligatorisch getrenntes Werkzeug oder eindeutig bestimmtes Mittel. Der breite Mittelbegriff kann Körperteil, Verfahren, Werkzeug oder vermittelnde Handlung umfassen. `Ich_Mittel:Gitarre` spezifiziert Nutzung, nicht bloße Verfügbarkeit. Ob die Tätigkeit aktuell, habituell oder beabsichtigt ist, muss die Grammatik festlegen.
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 114.
+
+~~~~text
+| `~Tät.` | Werkzeug, Mittel, wie etw. getan wird, bzw. womit; etw., das man für eine Tät. verwendet |
+~~~~
+
+Quellen: 2 Abs. 217.
+
+~~~~text
+Mittel: etwas, das verwendet wird
+~~~~
+
+Quellen: Z Z. 14–15.
+
+~~~~text
+Das Verb "haben" scheint also Adjektive ersetzen zu können. "mit" wiederum in seiner obigen Verwendung kann man durch "haben" ersetzen, wenn man das abstrakte Wort "Mittel" ("means" im Englischen) einführt.
+"Er schüttelt sich stark = er schüttelt sich mit Stärke = Er schüttelt sich. Diese Tätigkeit hat Mittel: Stärke". Der ":" kann hier mit "folgendes" übersetzt werden.
+~~~~
+
 ### Funktion (Altstand 30.11.2026)
 
 Zweck, vorgesehene oder zugeordnete Rolle eines Gegenstands, Organismus oder Systems; alternative breitere Lesart: Fähigkeit, die Rolle zu erfüllen, Funktionsfähigkeit. Zweck und tatsächliche Verwendung sind verschieden. Autorbeispiele: `Auto_Funktion` – Das Auto ist intakt; `Auto_Funktion:Transport` – Das Auto dient dem Transport; `Mensch_Funktion` – Der Mensch lebt (letzte Lesart zu prüfen, z. B. intaktes Auto ausgeschaltet / lebender schwer kranker Mensch). Funktion allein als Funktionsfähigkeit, spezifiziert als Zweck ist eine plausible Unterspezifikation, noch kein endgültiger Kern. **Kandidat.**
@@ -3635,6 +5197,42 @@ Quelle: `Sammlung/Sprache_Ideensammlung_und_Skalentests.md` (Quellenstand 30.11.
 
 Weitere Nachbarschaften von Funktion: Mittel, Möglichkeit, Erfolg, Existenz, Lebendigkeit und Absicht. Funktion als Zweck/Rolle oder Eignung zur Realisierung einer charakteristischen Leistung prüfen. Zweck, Intaktheit und aktuelle Leistung sind nicht identisch; die Autorbeispiele `Auto_Funktion`, `Auto_Funktion:Transport`, `Mensch_Funktion` bleiben als Prüfideen erhalten. Kein vorschnelles Auflösen der Redundanz.
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 1 Z. 156–160.
+
+~~~~text
+=== Seite 9 ===
+
+X hat Sinn/Zweck (dass) Y ≙ (Der) Sinn von X ist (dass) Y
+≙ X mit Absicht/Intention (dass) Y ≙ X damit Y
+    ✓
+~~~~
+
+Quellen: 3 Z. 471–479.
+
+~~~~text
+⟦Seite 22⟧
+
+Funktion ist Möglichkeit Folge in diesem Zusammenhang
+
+Unterschied zwischen A und A’:
+
+     (A B) = A’: (Jmd B)
+
+A’ erzeugt allgemein etwas und A erzeugt etwas für den Anwender
+~~~~
+
+Quellen: 5 Z. 77–79, 105–107.
+
+~~~~text
+ich bin ein König : Ich_Rolle : König
+
+                       Rolle /Funktion /Tätigkeit
+~~~~
+
 ### Fähigkeit (Altstand 30.11.2026)
 
 Disposition eines Trägers, eine spezifizierte Handlung oder Leistung unter relevanten Bedingungen zu realisieren; nicht notwendigerweise gut, aktuell oder erlaubt. Kandidat im Vergleich zu Möglichkeit, Intelligenz, Erfolg und Funktion. Bei Modalität kann mangelnde Fähigkeit ein Hindernis sein. **Kandidat.**
@@ -3660,6 +5258,55 @@ Quelle: Vokabeln Z. 131–132; XY-Deutsch Z. 96–99.
 - A: kein hinreichend begründetes Beispiel.
 - B: Ich_Absicht:Reise – Ich beabsichtige eine Reise.
 - C: Reise_Ursache:Absicht – Reise beruht auf einer Absicht (Prüfbeispiel).
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 264–270.
+
+~~~~text
+**Absicht**
+
+„Ich habe die A. dir zu schaden“
+
+`Ich_Tät <_~Folge : Du_¬Tät. : ¬Q.`
+
+oder: `Ich_~Folge : Du_¬Tät. : ¬Q.`
+~~~~
+
+Quellen: 1 Z. 245–258, 324–330.
+
+~~~~text
+Absicht/Wunsch/Intention/Ziel vs Sinn/Zweck
+Ich putze / man putzt mit Absicht Wohnung ist sauber
+    [über „sauber“: anti-dreckig]
+ich will zocken → Ich habe Absicht, dass ich zocke
+Dass ich putze/Putzen hat Sinn dass die Wohnung ist sauber
+⇒ man steht für allg. Subjekt, kann weggelassen werden
+Konstrukte mit Sinn werden immer durch Absicht ersetzt
+
+Der Sinn des Lebens ist zocken
+    → Man lebt mit Absicht: zocken
+        [zocken: substantiviertes Verb]
+Oder: Man hat (bzgl. Leben) Absicht: zocken
+    [bzgl. Leben: Spezifiziert ganzen Satz]
+    [zocken: Spezifiziert „Absicht“]
+
+Absicht:
+Ich schaue zu, um zu lernen
+Ich schaue zu mit Absicht dass ich lerne
+    ↑ Adverbiale Konstruktion
+
+Ich will mehr Geld haben
+Ich habe Absicht dass ich habe mehr Geld
+~~~~
+
+Quellen: 5 Z. 88, 116.
+
+~~~~text
+                      Absicht/Plan    bei Objekten auch : Zweck
+~~~~
 
 ### Möglichkeit (Altstand 30.11.2026)
 
@@ -3708,6 +5355,84 @@ Quelle: `Sammlung/Sprache_Ideensammlung_und_Skalentests.md` (Quellenstand 30.11.
 
 - Modalität: Möglichkeiten unter Berücksichtigung aller relevanten Hindernisse; Können(P) = möglich(P), Nichtkönnen(P) = nicht möglich(P), Müssen(P) = nicht möglich(nicht P), Nichtmüssen(P) = möglich(nicht P). Voraussetzungen und Bezugsrahmen (physisch, rechtlich usw.) ggf. spezifizieren. Keine Umdeutung von Nichtwollen zu Nichtkönnen. Bereits dokumentiert; Querverweis für Negationstests.
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 158, 286–300.
+
+~~~~text
+| Möglichkeit | Potential, Energie, Geld, Chance, Gelegenheit, Fähigkeit, Möglichkeit |
+
+**notwendig**
+
+„Wasser ist notwendig zum Überleben“
+
+`Ich?/Wasser Situation_Folge :`
+
+<!-- PDF-Seite 14, rechts -->
+
+`Ich_Richtung/Lebendigkeit`
+
+(Wenn ich kein Wasser habe, bringt mich das um)
+
+Oder, je nach gewünschter Bedeutung:
+
+`Ich?Wasser Situation_Folge : Ich_Lebendigkeit`
+~~~~
+
+Quellen: 0 Z. 492 (Transkriptionsanmerkungen).
+
+~~~~text
+10. **Notwendige und hinreichende Bedingung (S. 14).** Die erste Wasser-Konstruktion beschreibt den Tod bei fehlendem Wasser und damit eine notwendige Bedingung für das Überleben. Die alternative Konstruktion mit vorhandenem Wasser und Lebendigkeit klingt nach einer hinreichenden Bedingung. Das ist logisch verschieden; im Original wird bereits „je nach gewünschter Bedeutung“ unterschieden. Beide Bedingungen sind mit weiteren Voraussetzungen zu verstehen.
+~~~~
+
+Quellen: 2 Abs. 218–235.
+
+~~~~text
+Vorlagenseite 10
+Möglichkeit vs. Fähigkeit
+
+Ich habe Möglichkeit, dass ich spiele Gitarre
+    → Ich habe Zeit/die Chance Gitarre zu spielen
+                    die Option          (diskret vs. kontinuierlich)
+                                        (Ich habe gerade eben/ich habe regelmäßig die Möglichkeit
+Ich habe Fähigkeit, dass ich spiele Gitarre
+    → Ich habe gelernt Gitarre zu spielen
+
+Ich lerne Gitarre spielen → Ich habe Ziel, dass ich habe Fähigkeit,
+    dass ich spiele Gitarre                    E1
+
+Erlaubnis: Ich darf Gitarre spielen → Ich habe Mögl., dass ich spiele Git.
+    Jemand ermöglicht mir Git. zu spielen
+  → Jemand hat Folge, dass ich habe Mögl. dass ich spiele Git.
+Ich darf Git. spielen → Niemand hat Folge, dass ich nicht habe
+    Möglichkeit, dass ich spiele Gitarre
+~~~~
+
+Quellen: 3 Z. 385–386.
+
+~~~~text
+Energie = Fähigkeit, Möglichkeit, Kraft, Geschicklichkeit
+          Ich kann atmen → Nichts hält mich davon ab zu atmen
+~~~~
+
+Quellen: 4 Z. 433–443.
+
+~~~~text
+⟦Linke Klammer um den Block⟧
+Modalverben:
+  Ich will Eis haben ≙ Ich von Wunsch, dass ich von Eis
+  Ich hatte Eis      ≙ Ich von Eis post
+  Ich wollte Eis haben ≙ Ich von Wunsch post, dass ich von Eis
+  Verknüpfung von Satzgliedern mit „dass“
+  Ich kann Eis essen ≙ Ich von Möglichkeit von Essen Eis
+  Ich darf Eis essen ≙ Ich von Möglichkeit von Essen Eis
+    oder ≙ Jemand sorgt dafür, dass ich von Möglichkeit von Essen Eis
+    oder ≙ Jemand nicht sorgt dafür, dass ich von nicht Möglichkeit nicht von Essen
+                                                                                               Eis
+~~~~
+
 ### Intelligenz (Altstand 30.11.2026)
 
 Fähigkeit zur (schnellen) Verarbeitung von Information. **Bestand; unbenannte Originalzeile.**
@@ -3717,6 +5442,16 @@ Fähigkeit zur (schnellen) Verarbeitung von Information. **Bestand; unbenannte O
 - C: kein belegtes Beispiel.
 
 **XY-Ergänzung (30.11.2026):** XY: inhaltliches Verstehen gegenüber sinnlicher Wahrnehmung und Erhalt von Information prüfen; Intelligenz als Fähigkeit zur Informationsverarbeitung ist nicht automatisch tatsächliches Verstehen. (XY-Deutsch, Z. 126–133)
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 181.
+
+~~~~text
+| | Intelligenz, Fähigkeit zur (schnellen) Verarbeitung von Information |
+~~~~
 
 ### Gedächtnis (Altstand 30.11.2026)
 
@@ -3744,6 +5479,22 @@ Quelle: `Sammlung/Projektstand_Fakten_und_Ideen.md` (undatiert), Z. 186–188. O
 
 - Erinnerung als eigenständiges Wiedererhalten einer Information verstehen.
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 182.
+
+~~~~text
+| | Gedächtnis, Fähigkeit zur Speicherung von Information |
+~~~~
+
+Quellen: 3 Z. 422.
+
+~~~~text
+Buch = Ein Werkzeug, ⟦Lesung: dass⟧ Information beinhalten/speichern kann
+~~~~
+
 ### Unzulänglichkeit (Original: `¬Qualität`) (Altstand 30.11.2026)
 
 Schlechtheit, Unzulänglichkeit; `Fahrrad_Zustand:Unzulänglichkeit` defekt. **Bestand.**
@@ -3765,6 +5516,16 @@ Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
 Quellen: Kopie Z. 215.
 
 `¬Qualität` kann schlechte Qualität bezeichnen, ohne die physische Abwesenheit von Eigenschaften zu behaupten. `¬` als lexikalischer Gegenoperator ist von `/` als Aussagen-/Relationsnegation getrennt zu prüfen. Ein weiterer Test: Bedeutet `Fahrrad_Zustand:¬Qualität` einen Funktionsdefekt oder jede negative Bewertung (z. B. Kratzer)? Der Autorbeleg bleibt erhalten, die genaue Grenze ist offen.
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 168.
+
+~~~~text
+| `¬` | Schlechtheit, Unzulänglichkeit |
+~~~~
 
 ### Speicher (Kandidat; Stand 07.12.2026)
 
@@ -3818,6 +5579,198 @@ Dies_Mittel:Beine
 
 Räumlich gerichtete Bewegung, gegebenenfalls ohne Intention; zur Schule gehen; zu Fuß zur Schule gehen. `Dies` bezieht sich auf die vorherige Bewegungskonstruktion.
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 344–352.
+
+~~~~text
+<!-- PDF-Seite 15, rechts -->
+
+| Konstruktion | Bedeutung |
+|---|---|
+| `Ich_Folge_Ort` | Ich bin hierhin gekommen |
+| `Ich/Folge_Ort` | Ich bin nicht gekommen |
+| `Ich_Folge/Ort` | Ich bin gegangen/verschwunden |
+| `Ich/Folge/Ort` | Ich bin nicht gegangen; Ich bin noch da |
+| `Ich_¬Folge_Ort` | Ich bin von irgendwo gekommen |
+~~~~
+
+Quellen: 0 Z. 487 (Transkriptionsanmerkungen).
+
+~~~~text
+5. **Richtung von Bewegung und Ortsreferenz (S. 6, 8, 15).** `Ich_Folge_Ort` bedeutet hierhin gekommen, `Ich_Folge/Ort` gegangen/verschwunden. Ort ist im Vokabular zunächst ein allgemeiner Aufenthaltspunkt; die Beispiele setzen einen kontextuell bestimmten Ort voraus. Ohne den impliziten Ortsbezug wäre die wörtliche Negation des Ortes zu stark. „Ich bin nicht gegangen“ impliziert zudem nur unter einer Ausgangsannahme, dass ich noch da bin.
+~~~~
+
+Quellen: 1 Z. 239–243, 392–406.
+
+~~~~text
+=== Seite 13 ===
+
+von-bis-Konstruktion (räumlich/zeitlich)
+von X nach Y → Es beginnt bei X und endet bei Y
+                    ↑ hat Start        ↑ hat Ende
+
+=== Seite 19 ===
+
+verursachen zu/dafür sorgen dass
+mit der Absicht/Intention, dass
+
+Bsp: Ich bin im Haus
+    Ich gehe in das Haus
+    → Ich gehe mit der Absicht, dass ich im Haus bin/sein werde
+
+Örtliche & zeitliche Unterscheidung zw. Punkt und Bereich/Intervall
+z.B. in (Punkt) Haus = am/beim Haus, (das Haus ist ein Punkt)
+   in (Intervall) Haus = innerhalb des Hauses (das Haus ist ein ausgedehnter
+                                      Bereich)
+in diesem Zeit (Punkt) = (genau) jetzt
+in diesem Zeit (Intervall) = in dieser Zeit, momentan
+~~~~
+
+Quellen: 2 Abs. 3–32, 179–189, 204–214, 402–405.
+
+~~~~text
+- Unterscheidung diskret/punktuell und
+  kontinuierlich/intervall ← defaultfall, also
+  insgesamt nur eine Vokabel nötig
+- Gegenteilwort nicht
+
+Bsp: In dem Haus → in Haus
+                          ↑
+                   per default kontinuierlich,
+                   das Haus ist ausgedehnt
+     an dem Haus/beim Haus → in diskret Haus
+     (Haus ist hier punktuell, nicht ausgedehnt)
+
+Außerhalb des Hauses → nicht in Haus
+              (mit Gegenteilwort)
+Entfernt vom Haus → nicht in diskret Haus
+                    = nicht beim Haus
+Hinten = nicht vorne, links = nicht rechts,
+unten = nicht oben
+
+vorne von = vor
+    vor dem Haus → vorne von Haus
+
+Zeitstrahl ist eindimensional ⇒ kennt nur vor/in/nach
+
+vorne = (Ort, solcher hat) Ort vor Substantiv
+oben = Ort über Subst, rechts = Ort rechts von/neben Subst.
+
+nach = hinter = nicht vor (räumlich wie zeitlich)
+vor Haus = Im Bereich vor dem Haus
+vor diskret Haus = In der Zählweise/Reihenfolge vor dem Haus
+
+Jemand bewegt sich fort → Jmd hat Position, E₂ (diese Position)
+    hat Ziel, E₁ (diese Position) hat Anti-Entsprechung (: seine Position)
+        Richtung
+                    ⇒ supo leri dehagle (ngipo)
+Hier könnte am Ende noch „diese Position hat Anti-Entsprechung
+    mit der jetzigen Position“ stehen (Ausdruck in
+    Klammern), ist aber unnötig, da es im Kontext klar ist
+
+Eine Veränderung ist ein Prozess anders als jetzt zu werden,
+d.h. etwas hat die Richtung, dass es eine Anti-Entsprechung
+    (eine Andersartigkeit) zu seinem jetzigen Zustand hat
+
+Ich gehe zu Fuß → Ich verändere meine Position, E₃ (dieser Prozess)
+     hat Mittel : meine Füße
+    → Ich habe Ziel : (/dass) E₁ (= subjekt des letzten Satzes)
+                    Richtung
+      habe Position   E₂ (= Objekt d. letzten Satzes) hat Anti-Identität/Entsprechung:
+                                                             Nicht
+      [mein Ort (= hier)] ← eventuell auslassbar
+
+(Entsprechung → etwas, das identisch ist zu etwas anderem)
+
+E₃ hat Mittel : Füße, Ich habe Besitz: E₄ (Wort des letzten Satzes)
+
+Vorlagenseite 16
+Du bist weit weg                         und
+                                          ↑
+→ (Ort Anfang): Ich (und Ende), Du (Dieser Ort Größe)
+~~~~
+
+Quellen: 4 Z. 119–143, 175–182, 184–187, 248–262, 281–285.
+
+~~~~text
+--- Seite 6 ---
+
+Ort (diskret) = Position (in drei Dimensionen) = Nullpunkt + kontinuierliche
+ = Ortsdimension                                             Strecke
+Dreifaltige Unterscheidung, a,b,c
+
+Ort (diskret) a      = Höhe (Position entlang z-Achse)
+Ort (diskret) a anti = Tiefe (Höhe mit negativem Vorzeichen)
+Ort (diskret) b      = Breite (y-Achse, nach rechts)
+Ort (diskret) c      = Tiefe (x-Achse, nach vorne)
+
+Ich bin 3 Meter vor dir = (Ich Ort diskret c): (Du plus 3 Meter)
+                                                ↑       〰
+                                                diskreter Ort  kontinuierlicher Ort
+
+Ort (kontinuierlich) = Ausbreitung/Länge/Fläche/Volumen
+ = Intervalle in der Ortsdimension
+                      räumliche Größe
+                                                     ODER:
+Ort (kontinuierlich) a = [Länge (1 Dimension)]     │ Höhe   (z-Achse)
+Ort (kontinuierlich) b = [Fläche (2 Dimensionen)]  │ Breite (y-Achse)
+Ort (kontinuierlich) c = [Volumen (3 Dimensionen)] │ Tiefe  (x-Achse)
+Oder:
+Fläche = Ort(kontinuierlich) mal Ort(kontinuierlich) = Ort(kontinuierlich) hoch 2
+Volumen = Ort(kontinuierlich) hoch 3
+
+Höhe ↗ Diskret (Position, Ort)
+     ↘ kontinuierlich (Maße, Größe)
+    Gegenteil: Tiefe (nach unten)
+Ich bin über dir → Ich habe mehr Höhe (diskret) als du
+Ich bin größer als du → Ich habe mehr Höhe (kontinuierlich) als du
+Ich stehe → (Ich Konfiguration): Höhe
+Ich liege → (Ich Konfiguration): Raumtiefe (3. Dimension)
+Ich hocke → (Ich Konfiguration): nicht-Höhe
+
+--- Seite 8 ---
+
+Ich bewege mich fort → (Ich Position) (Diese Änderung (kontinuierlich))
+Ich gehe schrittweise voran → (Ich Position) (Diese Änderung (diskret))
+
+--- Seite 12 ---
+
+Ich bin in der Schule
+
+Ich verursache, dass du bist in der Schule
+   (Ich bringe dich in die Schule)
+Du gehst in die Schule
+
+Ich gehe in die Schule
+  = Ich verursache, dass ich bin in der Schule mit Gehen
+    ⟦„mit Gehen“ eingekreist, Pfeil zurück auf „verursache“⟧
+Ich gehe in der Schule
+  = Ich gehe in der Schule
+Ich verlasse die Schule
+  = Ich verursache dass ich nicht befinden in der Schule
+
+Gruppe „fortbewegen“
+gehen, fahren, rennen, reiten, schwimmen, fliegen
+
+Gruppe „Transportieren“ ≙ „verursachen sich zu befinden“
+tragen, fahren, fliegen, transportieren, bringen (zu/nach)
+~~~~
+
+Quellen: 5 Z. 63–65, 91–93.
+
+~~~~text
+⟦Seite 4⟧
+
+sich fortbewegen : Der Prozess des Änderns des eigenen Ortes
+
+⟦Seite 5⟧
+
+sich fortbewegen : Der Prozess des Änderns des eigenen Ortes
+~~~~
+
 ### Ort (Altstand 30.11.2026)
 
 Ortspunkt, Aufenthaltsort, räumlicher Bezug. **Bestand; `Ich_Ort:Regen`.**
@@ -3858,6 +5811,39 @@ Ich_Ort:Regen
 
 Ich bin dort, wo es regnet. Dies ist von der kausalen Aussage verschieden.
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 134.
+
+~~~~text
+| Ort | Ortspunkt, Aufenthaltsort |
+~~~~
+
+Quellen: 2 Abs. 110–114.
+
+~~~~text
+Position: Ich wohne in dem Haus.
+        Ich habe Position: Haus
+oder Ich habe Position: Innenseite, diese hat ← Haus
+
+Ich springe jetzt → „Ich springe“ hat Position: diese Zeit
+~~~~
+
+Quellen: 2 Abs. 600; 3 Z. 31.
+
+~~~~text
+Ich bin beim/am/im Haus → (Ich Ort): Haus
+~~~~
+
+Quellen: 4 Z. 295–296.
+
+~~~~text
+Gruppe „sich befinden“
+sein, sitzen, stehen, liegen (in/bei/auf/unter/neben/…)
+~~~~
+
 ### Raumbereich (Original: `~Ort`) (Altstand 30.11.2026)
 
 Länge, Strecke, Distanz, Intervall, Bereich, Gebiet, Fläche, Volumen, Höhe/Breite/Tiefe. **Bestand; Dimension kann spezifiziert werden.**
@@ -3896,6 +5882,20 @@ Historisch `Silbenwörter.rtf` Z. 174–192: Zeitpunkt/Dauer, Ort/Länge, drei d
 
 Autorpräzisierung: Achsen vorzugsweise über Zahlen oder feste Komposita spezifizieren; keine zusätzlichen Lautvariation-Achsen dafür reservieren. Die drei Raumachsen und Referenzsysteme müssen bei Bedarf eindeutig spezifiziert werden. Position und Ausdehnung nicht mit Punktmenge oder mathematischer Diskretheit gleichsetzen. Die Paarung ist dennoch intuitiv nützlich.
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 135–139.
+
+~~~~text
+| `~Ort` | Länge, Strecke, Distanz, Intervall, Bereich, Gebiet |
+| | Fläche |
+| | Volumen |
+| | Höhe/Breite/Tiefe (diskret) |
+| | Höhe/B/T (kontinuierlich) |
+~~~~
+
 ### Zeitpunkt (Original: `¬Ort`) (Altstand 30.11.2026)
 
 Zeitpunkt, Moment, Augenblick. **Bestand.**
@@ -3906,6 +5906,22 @@ Zeitpunkt, Moment, Augenblick. **Bestand.**
 
 **XY-Ergänzung (30.11.2026):** XY: Moment/Mal, Zeitpunkt einer Handlung; Vorläufer/Nachfolger können zeitliche Ordnung spezifizieren. Sprecher- und Empfängerzeit können verschieden sein. (Vokabeln, Z. 239–257; XY-Deutsch, Z. 34–37)
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 140.
+
+~~~~text
+| `¬Ort` | Zeitpunkt, Moment, Augenblick |
+~~~~
+
+Quellen: 3 Z. 357.
+
+~~~~text
+Zeitpunkt = Mal: Moment/Augenblick
+~~~~
+
 ### Dauer (Original: `¬~Ort`) (Altstand 30.11.2026)
 
 Dauer, Zeitintervall, Epoche, Ära, Alter. **Bestand.**
@@ -3915,6 +5931,24 @@ Dauer, Zeitintervall, Epoche, Ära, Alter. **Bestand.**
 - C: kein belegtes Beispiel.
 
 **XY-Ergänzung (30.11.2026):** XY: Zeitraum, Alter, Dauer eines Vorgangs. `Ich_Dauer:5 Jahre` – Ich bin fünf Jahre alt (historische Übertragung, Existenz als Bezugsprozess vorausgesetzt). Dauer allein bestimmt keine Geschwindigkeit. Stunde als normierter Teil der Zeit; Beginn für „seit“. (Vokabeln, Z. 239–247, 260–264, 507–508)
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 141, 242–248.
+
+~~~~text
+| `¬~Ort` | Dauer, Zeitintervall, Epoche, Ära, Alter |
+
+**Seit**
+
+„Ich bin seit 3 Std. hier“
+
+`Ich_Ort : Ich Situation`
+
+„Ich bin seit 3 Uhr hier“
+~~~~
 
 ### Herkunftsrichtung (Original: `~Beginn`) (Altstand 30.11.2026)
 
@@ -3939,6 +5973,16 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 101, 313. Originalstat
 **5. Weitere offene semantische Fragen**
 
 - `~Beginn` und `¬~Folge` teilen Herkunft/Ursprung; räumlich-zeitliche gegenüber kausaler Perspektive prüfen. `Ort` und `Folge` selbst bleiben verschieden.
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 104.
+
+~~~~text
+| `~Beginn` | Ursprung, Herkunft, Richtung, aus der man kommt |
+~~~~
 
 ### Zielrichtung (Original: `¬~Beginn`) (Altstand 30.11.2026)
 
@@ -3970,6 +6014,33 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 178, 603. Originalstat
 |---|---|---|
 | Orientierung | `Auto_Zielrichtung:90 Grad` | Zyklische Skala mit Bezugssystem, z. B. Azimut. 0 und 360 Grad identisch. Links/rechts relativ zu Orientierung, keine absoluten Kategorien. |
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 106–110.
+
+~~~~text
+<!-- PDF-Seite 7, rechts -->
+
+| Begriff | Bedeutung |
+|---|---|
+| `¬~Beginn` | Richtung, in die man guckt/geht, Ausrichtung |
+~~~~
+
+Quellen: 1 Z. 218–225.
+
+~~~~text
+=== Seite 12 ===
+
+Ziel (unintentional), Vergleich: Absicht (intentional):
+Ich werde gut → Ich habe Ziel dass ich habe Güte
+Ich gehe in die Stadt → Ich habe Ziel: Stadt/dass ich bin in Stadt
+
+gibt Richtung an, in die der Prozess geht, unabhängig
+    von den Präferenzen des Handelnden
+~~~~
+
 ### Geschwindigkeit (Altstand 30.11.2026)
 
 Im Original für Bewegung verwendet (`Ich_Geschwindigkeit` laufen; `Ich/Geschwindigkeit` stehen). **Bestand aus Konstruktionsbeispielen S. 15; Kern nicht separat definiert.**
@@ -3979,6 +6050,36 @@ Im Original für Bewegung verwendet (`Ich_Geschwindigkeit` laufen; `Ich/Geschwin
 - C: kein belegtes Beispiel.
 
 **XY-Ergänzung (30.11.2026):** XY: Weg pro Dauer bzw. Rate der Ortsänderung; Konfigurationsänderung ohne Fortbewegung separat. `Ich/Geschwindigkeit` als bestehende Autorglosse nicht auf alle Fälle ohne Bewegung ausweiten (Bezugsrahmen beachten). (Vokabeln, Z. 358–363, 309, 499)
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 334–342.
+
+~~~~text
+| Ausdruck | Konstruktion |
+|---|---|
+| Ich laufe | `Ich_Geschwindigkeit` |
+| | `Ich_~Folge_Ort` |
+| Ich renne | `Ich_G <_~Anzahl` |
+| Ich schlender/schleiche | `Ich_G </~Anzahl` |
+| Ich stehe | `Ich/G` |
+| Ich beschleunige | `Ich_~Folge_G` |
+| Ich bremse | `Ich_~Folge/G` |
+~~~~
+
+Quellen: 1 Z. 176–182.
+
+~~~~text
+=== Seite 10 ===
+
+Ich laufe schnell → Ich laufe mit Schnelligkeit
+    → Mein Laufen hat Schnelligkeit
+    → Ich laufe. diese Tätigkeit hat Schnelligkeit
+
+Schnelligkeit → Prozess, der kurze/wenig Zeit benötigt
+~~~~
 
 ### Konfiguration (Altstand 30.11.2026)
 
@@ -3996,6 +6097,30 @@ Konfiguration, Haltung, relative Positionierung von Komponenten. **Bestand.**
 |---|---|---|
 | Konfiguration (Erweiterung, abstrakter Querverweis) | Relative räumliche oder zeitliche Anordnung von Komponenten oder Ereignissen; Rhythmus als zeitliches Muster. | Regelmäßigkeit nicht zwingend; Rhythmus erfordert wahrnehmbare zeitliche Gliederung, nicht bloß eine beliebige zeitliche Folge. |
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 159, 272–276.
+
+~~~~text
+| Konfiguration | Konfiguration, körperliche Haltung, relative Positionierung der Komponenten zueinander |
+
+**tanzen**
+
+„Ich tanze zur Musik“
+
+`Ich_Konfiguration <_~Folge_Unterschied ~Wahrheit_~Tät : Musik`
+~~~~
+
+Quellen: 4 Z. 171–173.
+
+~~~~text
+Perfectly organized → (Menge Konfiguration)
+                  (Diese Qualität) (Diese nicht Mehrheit)
+Perfekt ist am besten (superlativ)
+~~~~
+
 ### Gemeinsame Informationen aus demselben Altstand
 
 - **Ort/Raumbereich:** räumliche Position und Ausdehnung entlang einer bestimmten Achse durch numerische Spezifikation oder feste Komposita untersuchen. Keine eigene Lautvariation nur für diese Unterscheidung (Autor: morphologische Freiheitsgrade bewahren). Vorhandene räumliche Begriffe bleiben erhalten.
@@ -4012,6 +6137,50 @@ Inneres, Füllung, etwas, das sich in etwas befindet; konkreter Inhalt. **Bestan
 
 **XY-Ergänzung (30.11.2026):** XY: Inhalt eines Gegenstands, auch räumliches Innen. `Tank/Inneres:Etwas` – der Tank ist leer (historisches Prüfmuster; nur bei geklärtem Bezugsbereich, etwa Inhalt statt Luft). Voll bedeutet fehlender relevanter Freiraum, nicht fehlender Inhalt. Gefäß als möglicher Träger von Inhalt, separat zu prüfen. (Vokabeln, Z. 233–236, 450–453)
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 143–147.
+
+~~~~text
+<!-- PDF-Seite 9, links -->
+
+| Begriff | Bedeutung |
+|---|---|
+| | Inneres, Füllung, etw. das sich in etw. befindet; Inhalt (konkret) |
+~~~~
+
+Quellen: 0 Z. 495 (Transkriptionsanmerkungen).
+
+~~~~text
+13. **Kern und Inneres (S. 9, 20).** `¬Inneres` ist als Äußeres/Umgebung beschrieben. `Etwas <_¬Inneres` wird als Kern/Innerei gedeutet. Das passt, wenn damit ein Gegenstand mit einer ihn umgebenden Hülle bezeichnet wird; die Perspektive kehrt sich gegenüber dem Behältnis um. Eine allgemeine Regel, die den Besitz eines Äußeren auf diese Art einschränkt, ist nicht ausdrücklich formuliert.
+~~~~
+
+Quellen: 2 Abs. 591–594.
+
+~~~~text
+Ich bin in dem Haus →
+(Haus Inneres) (Ich Ort): (Dieses)
+Oder: (Ich Ort): (Inneres ← Haus)
+Übersetzt: Mein Ort ist das Innere des Hauses
+~~~~
+
+Quellen: 2 Abs. 602; 3 Z. 33.
+
+~~~~text
+Inneres = Der Bereich im Inneren
+~~~~
+
+Quellen: 3 Z. 23–26.
+
+~~~~text
+Ich bin in dem Haus →
+(Haus Inneres) (Ich Ort): (Dieses)
+oder: (Ich Ort): (Inneres ← Haus)
+Übersetzt: Mein Ort ist das Innere des Hauses
+~~~~
+
 ### Äußeres (Original: `¬Inneres`) (Altstand 30.11.2026)
 
 Äußeres, etwas außerhalb bzw. Umgebendes, Umgebung. **Bestand.**
@@ -4022,6 +6191,16 @@ Inneres, Füllung, etwas, das sich in etwas befindet; konkreter Inhalt. **Bestan
 
 **XY-Ergänzung (30.11.2026):** XY: Außenraum/Umgebung; räumliche Lage außerhalb eines Bezugskörpers. Oberes, Vorderes, Seitliches als Kandidaten zur weiteren räumlichen Spezifikation. (Vokabeln, Z. 233–237)
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 148.
+
+~~~~text
+| `¬` | Äußeres, etw. das sich außerhalb von etw. befindet, das es umgibt, Umgebung |
+~~~~
+
 ### Oberes (Altstand 30.11.2026)
 
 Oberer Teil/oberhalb liegender Bereich oder Gegenstand relativ zu einem Bezugskörper; intrinsischer oder externer Bezugsrahmen spezifizierbar. Partner Unteres; nicht automatisch der gesamte Außenraum. **Kandidat.**
@@ -4031,6 +6210,16 @@ Quelle: Hauptwörter Z. 20; Vokabeln Z. 233–234.
 - A: kein hinreichend begründetes Beispiel.
 - B: Tisch_Oberes:Buch – Buch befindet sich oben/am Tisch (genauere Kontaktlage bei Bedarf).
 - C: kein hinreichend begründetes Beispiel.
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 2 Abs. 603; 3 Z. 34.
+
+~~~~text
+Oberes = Der Bereich oberhalb von
+~~~~
 
 ### Unteres (Altstand 30.11.2026)
 
@@ -4052,6 +6241,16 @@ Quelle: Vokabeln Z. 233–234.
 - B: Haus_Vorderes:Baum – Baum befindet sich vor dem Haus.
 - C: kein hinreichend begründetes Beispiel.
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 2 Abs. 604; 3 Z. 35.
+
+~~~~text
+Vorderes = Der Bereich vor
+~~~~
+
 ### Hinteres (Altstand 30.11.2026)
 
 Hinterer Teil bzw. hinter einem Bezugsobjekt liegende Region. Partner zu Vorderes. **Kandidat.**
@@ -4071,6 +6270,19 @@ Quelle: Vokabeln Z. 233–234.
 - A: kein hinreichend begründetes Beispiel.
 - B: Haus_Seitliches:Baum – Baum befindet sich seitlich vom Haus.
 - C: kein hinreichend begründetes Beispiel.
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 2 Abs. 444–447.
+
+~~~~text
+Seitliches: etwas, das neben etwas ist
+Anti-Seitliches: etwas, das auf der anderen Seite ist
+m-Seitliches: etwas, das rechts ist
+w-Seitliches: etwas, das links ist
+~~~~
 
 ### Mittleres (Altstand 30.11.2026)
 
@@ -4094,6 +6306,20 @@ Unterschied, etwas Andersartiges, Verschiedenheit. **Bestand.**
 
 **XY-Ergänzung (30.11.2026):** XY: Verschiedenheit, etwas Andersartiges; Vergleich innerhalb einer Gruppe oder relativ zu einem expliziten Referenten. Bloße Nichtidentität ist nicht automatisch Andersartigkeit. (Vokabeln, Z. 297–311)
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 152–156.
+
+~~~~text
+<!-- PDF-Seite 9, rechts -->
+
+| Begriff | Bedeutung |
+|---|---|
+| Unterschied | etw. das unterschiedlich/anders/verschieden ist oder Unterschiedlichkeit |
+~~~~
+
 ### Identität (Original: `¬Unterschied`) (Altstand 30.11.2026)
 
 Identität, etwas Gleiches. **Bestand.**
@@ -4107,6 +6333,23 @@ Identität, etwas Gleiches. **Bestand.**
 #### Ergänzungen aus demselben Altstand
 
 - **Identität:** historische Lesart Ähnlichkeit (Z. 215–220); Prüfalternative Gleichheit bezüglich spezifizierter Eigenschaften und graduelle Übereinstimmung. Zwei gleichfarbige Gegenstände müssen nicht dasselbe Individuum sein.
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 157.
+
+~~~~text
+| `¬Unterschied` | Identität, etw. das gleich ist |
+~~~~
+
+Quellen: 2 Abs. 436–437.
+
+~~~~text
+Identität = (auch) Bestandteil/Inhalt
+(Identität Größe) = Ähnlichkeit
+~~~~
 
 ### Eigenschaft (Original: `¬~Tätigkeit`) (Altstand 30.11.2026)
 
@@ -4138,6 +6381,45 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 311, 604. Originalstat
 |---|---|---|
 | Eigenschaft/Sorte | `Auto_Eigenschaft:5` | Nur bei vorher bestimmter Klassifikation verständlich; Ziffer ohne Bezugsdimension sagt nichts über konkreten Typ. |
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 113, 171.
+
+~~~~text
+| `¬~Tät.` | Eigenschaft, wie etwas ist |
+
+| `¬~Tät.` | Sorte, Farbe, Version, Option, Geschlecht, Auswahlmöglichkeit, Alternative |
+~~~~
+
+Quellen: 0 Z. 489 (Transkriptionsanmerkungen).
+
+~~~~text
+7. **Doppelte Definition von `¬~Tät.` (S. 7, 10).** S. 7: „Eigenschaft, wie etwas ist“. S. 10: „Sorte, Farbe, Version, Option, Geschlecht, Auswahlmöglichkeit, Alternative“. Die zweite Liste lässt sich teilweise als Konkretisierung von Eigenschaften lesen; Option und Alternative gehen darüber hinaus. Möglicherweise zwei Lesarten oder ein noch nicht abgeschlossener Definitionsversuch.
+~~~~
+
+Quellen: 1 Z. 438–448, 509–512.
+
+~~~~text
+=== Seite 21 ===
+
+Adjektive mit Zuordnung:
+    Das Haus ist groß → (Das) Haus ist von (viel) Größe
+                                     ↑            ↑
+                              Zuordnungswort   Eigenschaft
+Eigenschaften werden immer absolut angegeben:
+    Größe statt Kleinheit, Höhe statt Niedrigkeit
+
+Attribut: Das große Haus → (Das) Haus, welches von Größe ist
+    immer als Relativsatz
+
+=== Seite 24 ===
+
+Wie gibt eine Eigenschaft von etwas an,
+    also eine Art und Weise
+~~~~
+
 ### Alternative (Altstand 30.11.2026)
 
 Weitere mögliche Realisierung, Option oder Auswahlmöglichkeit relativ zu einer betrachteten Möglichkeit. Oder/noch/nur/außer als historische Gebrauchsweisen; inklusive/exklusive Disjunktion nicht automatisch gleich. Konkurrierende Lesart von Eigenschaft, noch keine endgültige Trennung. **Kandidat.**
@@ -4147,6 +6429,16 @@ Quelle: Vokabeln Z. 469–473.
 - A: kein hinreichend begründetes Beispiel.
 - B: Bus_Alternative:Bahn – Bahn ist eine Alternative zum Bus.
 - C: Bahn_Funktion:Alternative – Bahn dient als Ausweichoption.
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 4 Z. 70.
+
+~~~~text
+Eis oder Eisbein → Eis (Dieses Alternative): Eisbein
+~~~~
 
 ## Quantität, Teil und Ordnung
 
@@ -4171,6 +6463,117 @@ Quelle: `Sammlung/Sprache_Ideensammlung_und_Skalentests.md` (Quellenstand 30.11.
 Historisch `Silbenwörter.rtf` Z. 273–291; allgemeine mathematische Grammatik bereits im Ergänzungsdokument. Hier die fehlenden expliziten Kandidaten, nicht als neue feste Definitionen oder produktive Zeichen.
 
 Plus/Minus als Paar, Multiplikation/Division als Paar, Potenz/Wurzel als Paar prüfen. Die historischen Erweiterungen Plus = und / Komparativ, Minus = ohne nicht automatisch mit arithmetischen Operationen gleichsetzen. „5 minus 2“ unterscheidet sich logisch von „5 und 2“. Minus ist kein allgemeiner Negationsoperator. Klammerung und Dezimal-/Trennzeichen zunächst als mögliche Verknüpfungen der mathematischen bzw. Zahlengrammatik behandeln, nicht als zwingend zusätzliche Primitive. Operatorrangfolge, Gruppierung, Maßeinheiten und Zahlendarstellung später testen. Vorläufige Redundanz erwünscht.
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 194–206.
+
+~~~~text
+<!-- PDF-Seite 11, rechts -->
+
+| Begriff | Bedeutung |
+|---|---|
+| | Plus, und, (für Komparativ) |
+| `¬` | Minus, ohne, (für Komp.) |
+| `~` | Mal |
+| `¬~` | Geteilt durch |
+| | Hoch |
+| `¬` | Wurzel |
+| `/¬` [Lesung unsicher] | Klammer auf/zu |
+| | Punkt / Komma |
+| | Ziffern |
+~~~~
+
+Quellen: 2 Abs. 238–254, 387–401, 561–564.
+
+~~~~text
+Bewertung vs. Anzahl
+
+Jeder - alle Menschen
+Sehr viele Menschen, viele Mensch
+neutrale Anzahl an menschen
+wenige/sehr wenige Menschen
+Keiner - keine Menschen
+
+Keiner mag Fred → Es gibt nicht Mensch, dieser Mensch mag Fred
+Jeder mag Fred → Es gibt nicht Mensch, dieser Mensch nicht mag Fred
+                   (Nicht existiert ← Mensch, dieser M. mag Fred)
+                   (Fred mag ← Mensch, dieser M. nicht existiert)
+Viele mögen Fred → Fred mag ← Mensch, dieser Mensch hat Anzahl
+                   diese Anzahl hat Größe                  E2
+                         E2           ↘ wertend
+
+Wenige mögen Fred → ... Anzahl hat nicht Größe/Antigröße
+
+Zahlen:
+     0   ⟦Bild⟧
+     1   ⟦Bild⟧
+     2   ⟦Bild⟧
+     3   ⟦Bild⟧          ⟦Bild⟧ = ⟦Bild⟧ + ⟦Bild⟧ oder ⟦Bild⟧ - ⟦Bild⟧
+3+1= 4   ⟦Bild⟧
+3+2= 5   ⟦Bild⟧
+3+3= 6   ⟦Bild⟧          eventuell tauschen
+
+     7   ⟦Bild⟧
+     8   ⟦Bild⟧
+     9   ⟦Bild⟧
+    10   ⟦Bild⟧
+         ⋮
+
+
+Null = nicht Existenz
+Eins = Existenz  → Ich (benötigt nur eine Person)
+zwei = Identität → Du (benötigt Sprecher und Angesprochenen)
+Drei = Objekt    → Er/Sie/Es (benötigt m & n & Objekt, über das gesprochen wird)
+~~~~
+
+Quellen: 4 Z. 5–28, 145–150, 156–164.
+
+~~~~text
+--- Seite 1 ---
+
+Stunde = Zeit + Teil (kontinuierlich)
+Uhrzeit = Zeit + Teil (diskret)
+
+Zeit & Teil (kontinuierlich) : Zwei = Zwei Stunden lang       (Zwei Stunden)
+Zeit & Teil (diskret): Zwei = Um Zwei Uhr             (Die zweite Stunde)
+
+Von Zeit und Teil kann nur ein Wort die Information diskret/kontinuierlich
+    enthalten
+
+Zeit ↗ Zeitpunkt          Teil ↗ Element  (zählbar)
+     ↘ Zeitspanne               ↘ Teilmenge                        (nicht zählbar)
+
+Element des Hauses = Zimmer (zählbar)
+Teilmenge des Hauses = Bereich, Teil des Hauses (undefiniert)
+
+Zeitpunkt = Uhrzeit/Moment,  Element des Zeitpunktes = Spezielle Stunde
+Zeitspanne = Intervall,     Element der Zeitspanne = Eine Stunde
+    Teilmenge des Zeitpunktes ≟ Momente (Plural), Gruppe von Zeitpunkten
+    Teilmenge der Zeitspanne ≟ Teilintervall
+
+Element der Strecke = Meter, Element des Ortes = Spezieller Punkt
+Teilmenge der Strecke ≟ Abschnitt/Gebiet, Teilmenge des Ortes ≟ Menge an Ortspunkten
+
+Dimension = etwas diskret zählbares, Skala
+Ort, Zeit, Farbe (Wellenlänge), Lautstärke,
+Intensität einer Emotion, Gewicht, Kraft/Wucht,
+Skala/Intensität im Allgemeinen,
+eine Menge deren Elemente nach einem bestimmten
+Muster geordnet sind (typischerweise Größe)
+
+Anzahl (diskret, zählbar)
+Zahl = Anzahl + bezeichnung
+
+Anti-Anzahl = Menge (kontinuierlich, nicht zählbar)
+            = Intensität/Stärke
+
+Element (Teil,diskret) steht für typischer Bestandteil
+
+Das Haus hat viele Zimmer ⇒ (Haus Element) (Dieses Anzahl)
+~~~~
 
 ### Plus (mathematischer Kandidat; Quelle 30.11.2026)
 
@@ -4266,6 +6669,16 @@ Anzahl, Zahl, zählbare Menge. **Bestand.**
 
 **XY-Ergänzung (30.11.2026):** XY: neutral spezifizierte Anzahl, unmarkiert evtl. viele/häufig; wenig/selten als skalare Gegenlesart. Zahl diskreter Ereignisse vs. Häufigkeit (pro Bezugsdauer) und Gewohnheit/Allgemeinheit nicht gleichsetzen, aber intuitiv verwandte Partner zulässig. Ordinalzahl über Zahl der Vorgänger/Nachfolger; Mehrheit/Superlativ über Vergleich. (Vokabeln, Z. 250–257, 376–395)
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 160.
+
+~~~~text
+| Anzahl | Anzahl, Zahl, zählbare Menge |
+~~~~
+
 ### Menge (Original: `~Anzahl`) (Altstand 30.11.2026)
 
 Größe, Menge von Unzählbarem, Intensität einer Tätigkeit (nicht physisch). **Bestand.**
@@ -4276,6 +6689,36 @@ Größe, Menge von Unzählbarem, Intensität einer Tätigkeit (nicht physisch). 
 
 **XY-Ergänzung (30.11.2026):** XY Größe: Masse/Menge/Intensität, im historischen Entwurf teilweise auch räumliche Größe; letztere ist im heutigen Raumbereich getrennt erfasst. Skalare Verwendung für Intensivierung von Eigenschaften; Vergleich über Plus/Minus prüfen. (Vokabeln, Z. 365–379)
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 161.
+
+~~~~text
+| `~Anzahl` | Größe, Menge von Unzählbarem, Intensität einer Tätigkeit (nicht physisch) |
+~~~~
+
+Quellen: 1 Z. 482–487.
+
+~~~~text
+=== Seite 23 ===
+
+                   = viel
+viel Wasser → große Menge (von) Wasser
+viele Menschen → große Menge diskret (von) Mensch
+viel Menschenmasse → große Menge (von) Mensch
+~~~~
+
+Quellen: 2 Abs. 82–85.
+
+~~~~text
+Ich habe viel Geld → Ich habe Geld. Diese Geld hat Menge.
+                           Diese Menge hat Größe     Nope!
+
+Wörter werden immer neutral angegeben → Größe/Temperatur/etc
+~~~~
+
 ### Element (Original: `¬Anzahl`) (Altstand 30.11.2026)
 
 Element, Mitglied, Beispiel, Individuum, Entität von etwas. **Bestand.**
@@ -4283,6 +6726,20 @@ Element, Mitglied, Beispiel, Individuum, Entität von etwas. **Bestand.**
 - A: kein belegtes Beispiel.
 - B: kein belegtes Beispiel.
 - C: kein belegtes Beispiel.
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 173–177.
+
+~~~~text
+<!-- PDF-Seite 10, rechts -->
+
+| Begriff | Bedeutung |
+|---|---|
+| `¬Anzahl` | Element, Mitglied, Beispiel, Individuum, eine Entität von etwas |
+~~~~
 
 ### Teil (Original: `¬~Anzahl`) (Altstand 30.11.2026)
 
@@ -4304,6 +6761,20 @@ Teil, Teilmenge. **Bestand; im Original auch `~¬Anzahl`.**
 |---|---|---|
 | Portion / Probe (P) | Als Einzelmenge gezielt aus einem größeren Bestand abgegrenzter Anteil; bei Probe zur Untersuchung, bei Portion zur einzelnen Verwendung. | Essensportion, Materialprobe, Blutprobe, sample. Teil/Menge plus Zweck unterscheiden beide Rollen. Kein allgemeiner eigener Kern, wenn vorhandene Konstruktionen genügen (P). |
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 178, 214–216.
+
+~~~~text
+| `~¬Anzahl` | Teil, Teilmenge von etwas |
+
+- Teil (von etwas)
+
+  `= ~¬Anzahl`
+~~~~
+
 ### Mehrheit (Altstand 30.11.2026)
 
 Historisch sowohl zahlenmäßige Mehrheit als auch Vergleichsüberlegenheit (mehr von etwas). Zwei mögliche Lesarten: Anteil größer als Hälfte eines Bezugsbereichs oder höherer Wert relativ zu Vergleichsgröße. Als eigener Kandidat nur bis zur Prüfung von Plus/Minus, Anzahl und Menge. **Kandidat.**
@@ -4313,6 +6784,21 @@ Quelle: Vokabeln Z. 376–387.
 - A: kein hinreichend begründetes Beispiel.
 - B: Gruppe_Mehrheit – Die Gruppe stellt die Mehrheit (Bezugsbereich vorausgesetzt).
 - C: kein hinreichend begründetes Beispiel.
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 4 Z. 189–194.
+
+~~~~text
+Ich bin größer → (Ich Größe) (Diese Mehrheit)
+Ich bin größer als du → (Ich Größe) (DU Wenigerheit)
+             oder (Ich Größe) (Situation Wenigerheit): Du
+       oder: (Ich Größe) (Du Größe) (Diese Wenigerheit)
+       oder: (Ich Größe) (Situation Jemand) (Dieser Wenigerheit)
+                (und Identität) Du
+~~~~
 
 ### Regelmäßigkeit (Altstand 30.11.2026)
 
@@ -4367,6 +6853,38 @@ Quelle: Vokabeln Z. 250–259.
 - A: kein hinreichend begründetes Beispiel.
 - B: Buch_Vorgänger:Entwurf – Entwurf ging dem Buch voraus.
 - C: Entwurf_Funktion:Vorgänger – Entwurf als Vorstufe (Prüfung: Redundanz).
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 2 Abs. 86–108.
+
+~~~~text
+Vorlagenseite 5
+Kausalität vs. Unabhängigkeit
+
+Der Teller ist leer = A
+Ich habe den Kuchen gegessen = B
+A weil B → A hat Ursache B (Kausalität)
+(kausal)                 B vor A, A nach B
+                 A hat Vorläufer kausal B
+
+A nachdem B → A hat Vorläufer unabh. B
+(zeitlich)              oder: B hat Nachfolger unabh. A
+        Ich habe den Kuchen gegessen, danach war irgendein
+        Teller leer
+     Genauer: Vorläufer bzgl. Zeit
+
+Ich stehe = C, du = D
+C vor D → C in Ort, dieser Ort hat
+Nachfolger bzgl. Ort: du
+    Oder: C in Ort, Du hast Vorläufer bzgl. Ort: diese Ort
+
+Vorläufer: Objekt oder Situation, die vor etwas
+           geschieht (räumlich, zeitlich oder kausal)
+           Gegenstück: Nachfolger
+~~~~
 
 ### Nachfolger (Altstand 30.11.2026)
 
@@ -4444,6 +6962,80 @@ Ich_Folge:Ich_Eigentümer:Ring
 
 Faktisches Haben/Verfügen über einen Ring; rechtlich relevanter Besitz; Herbeiführen des eigenen Eigentums (Autorglosse: Kauf). Der Eigentumswechsel ist auch durch Schenkung, Erbschaft usw. möglich; Gegenleistung als Kriterium für spezifischen Kauf bleibt zu prüfen.
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 179.
+
+~~~~text
+| | Eigentum, Anrecht, rechtlicher Besitz |
+~~~~
+
+Quellen: 1 Z. 232–237, 449–452, 532–534.
+
+~~~~text
+haben: Ich habe einen Füller →
+    Ein Füller ist bei mir (Lokativform von sein)
+    diskret: Ich habe gerade einen Füller (zur Hand)
+?   kontinuierlich: (Ich besitze einen Füller)
+    Ich bin laut → Ich habe Lautheit → Lautheit ist bei mir
+        → Ich besitze Lautstärke
+
+Genitiv auch mit Zuordnungswort von:
+    Pauls Füller → (Der) Füller von Paul
+    Der Füller wird also Paul zugeordnet, was
+    nicht unbedingt als Besitz zu verstehen ist
+
+haben + Substantiv (nicht Eigenschaft) ist genitiv
+Pauls Füller → Der Füller ist von Paul → Füller hat Paul
+    - Der Füller wird Paul zugeordnet
+~~~~
+
+Quellen: 2 Abs. 202, 216.
+
+~~~~text
+Ich besitze Schuhe → Ich habe Besitz : Schuhe
+
+Besitz: etwas, das besessen wird
+~~~~
+
+Quellen: 4 Z. 287–293, 308–324.
+
+~~~~text
+--- Seite 14 ---
+
+Gruppe „Besitzen“
+haben, besitzen, tragen
+
+Gruppe „Übergeben“ ≙ „verursachen zu besitzen“
+geben, überreichen, verleihen, kaufen
+
+--- Seite 16 ---
+
+Beispiele: ⟦unterstrichen⟧
+
+Ich habe einen Apfel
+Ich gebe dir einen Apfel
+  ≙ Ich verursache dich einen Apfel zu haben
+  >̂ Ich verursache (dass) du hast einen Apfel ⟦„einen“ unter der Zeile ergänzt⟧
+Ich bekomme einen Apfel
+  ≙ X verursacht (dass) ich habe einen Apfel
+Ich nehme einen Apfel
+  ≙ Ich verursache (dass) ich habe einen Apfel
+
+Ich nehme einen Apfel mit der Hand
+  ≙ Ich verursache, ich habe einen Apfel,
+    mit der Hand
+    ⟦Pfeil von „der Hand“ nach oben⟧
+~~~~
+
+Quellen: 4 Z. 550; 5 Z. 19.
+
+~~~~text
+geben                = (Verursachen zu) besitzen
+~~~~
+
 ### Recht (Altstand 30.11.2026)
 
 Recht, Gesetz, Regel, Vorschrift. **Bestand; Verhältnis zu Eigentum offen, Original nennt „bzw.“.**
@@ -4451,6 +7043,16 @@ Recht, Gesetz, Regel, Vorschrift. **Bestand; Verhältnis zu Eigentum offen, Orig
 - A: kein belegtes Beispiel.
 - B: kein belegtes Beispiel.
 - C: kein belegtes Beispiel.
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 180.
+
+~~~~text
+| | bzw. Recht, Gesetz, Regel, Vorschrift |
+~~~~
 
 ## Existenz, Lebendigkeit und Kultur
 
@@ -4463,6 +7065,20 @@ Zustand des Existierens/Bestehens. **Bestand.**
 - C: kein belegtes Beispiel.
 
 **XY-Ergänzung (30.11.2026):** XY: Bestehen; Erzeugen/Zerstören als kausale Änderung von Existenz. Alter als Dauer seit Beginn der Existenz (nicht automatisch Dauer seit Besitz oder einer anderen Situation). Null/Eins als mögliche Zählperspektive, nicht ohne Kontext identisch mit Nicht-Existenz/Existenz. (Vokabeln, Z. 210–214)
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 129–133.
+
+~~~~text
+<!-- PDF-Seite 8, rechts -->
+
+| Begriff | Bedeutung |
+|---|---|
+| Existenz | Zustand des Existierens/Bestehens |
+~~~~
 
 ### Lebendigkeit (Altstand 30.11.2026)
 
@@ -4488,6 +7104,64 @@ Quelle: `Sammlung/Sprache_Ideensammlung_und_Skalentests.md` (Quellenstand 30.11.
 
 - Die historisch vorgeschlagenen A-/B-Lesarten von Lebendigkeit und Unbelebtheit (Lebewesen/Gegenstand gegenüber Eigenschaft) als Prüfmaterial erhalten, **nicht** als automatische Trägerlesart übernehmen; Autor hat diese willkürliche Ableitung ausdrücklich abgelehnt. `Etwas_Lebendigkeit &_Ort:Wald` ist die explizite Alternative. Kein neues Wortartensystem.
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 184–188.
+
+~~~~text
+<!-- PDF-Seite 11, links -->
+
+| Begriff | Bedeutung |
+|---|---|
+| | Belebtheit, Lebendigkeit |
+~~~~
+
+Quellen: 1 Z. 227–230.
+
+~~~~text
+Ich sterbe = ich werde tot = Ich habe Ziel: tot sein
+Ich bin gestorben = ich bin tot = Ich habe nicht Leben -
+Ich werde sterben = ich bin/werde tot in Zukunft [Zusatz: diskret]
+Ich starb/war gestorben = Ich bin/werde tot in Vergangenheit
+~~~~
+
+Quellen: 2 Abs. 410.
+
+~~~~text
+Lebendigkeit = Funktionstüchtigkeit
+~~~~
+
+Quellen: 3 Z. 332–352, 428–429.
+
+~~~~text
+⟦Seite 15⟧
+
+Belebt/unbelebt
+
+Belebt: Mensch      (hat zivilisiertheit/Kultur)
+        Tier        (hat keine Kultur)
+        Mensch/Tier (ist Aktiv/hat Tätigkeit)
+        Pflanze/Pilz (ist Passiv/hat keine Tätigkeit)
+
+Anti - lebendigkeit/unbelebtheit:
+
+            (gerade eben)
+Ich lebe → (Ich Lebendigkeit)       (Ich bin am Leben)
+Ich bin ein Lebewesen → (Ich Lebend.) (Situation Allgemeinheit)
+Ich bin total lebendig → (Ich Lebendigkeit) (Diese Größe)
+Ich bin voll fertig → (Ich Leb.) (Diese nicht Größe)
+Ich bin tot → (Ich nicht Leb.)
+
+⟦Linker Rand, mit Pfeilen zur ersten und letzten Zeile der Beispiele⟧
+⟦Lesung: hopp oder
+top⟧
+
+Geist/Bewusstsein = Informelle Existenz
+Seele = Emotionale Existenz
+~~~~
+
 ### Unbelebtheit (Original: `¬Lebendigkeit`) (Altstand 30.11.2026)
 
 Unbelebtheit, Gegenständlichkeit. **Bestand.**
@@ -4502,6 +7176,16 @@ Unbelebtheit, Gegenständlichkeit. **Bestand.**
 
 - **Unbelebtheit:** historische Lesart Gegenstand/anorganisch (Z. 337–345). Kandidatenlesart unbelebter Charakter ohne Festlegung des Stoffes; organisches Material (z. B. Holz) kann unbelebt sein. Nicht mit Tod gleichsetzen.
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 189.
+
+~~~~text
+| `¬` | Unbelebtheit, Gegenständlichkeit |
+~~~~
+
 ### Wachheit (Altstand 30.11.2026)
 
 Zustand der Aufnahmefähigkeit. **Bestand.**
@@ -4512,6 +7196,60 @@ Zustand der Aufnahmefähigkeit. **Bestand.**
 
 **XY-Ergänzung (30.11.2026):** XY: nicht schlafen, Aufmerksamkeit, Aufnahmefähigkeit. `Ich/Wachheit` – Ich schlafe (historisches Prüfmuster, Nichtwachheit kann auch Bewusstlosigkeit umfassen); geringe Wachheit als Müdigkeit prüfen. (Vokabeln, Z. 340–345)
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 190.
+
+~~~~text
+| | Wachheit, Zustand der Aufnahmefähigkeit |
+~~~~
+
+Quellen: 1 Z. 133–140.
+
+~~~~text
+=== Seite 8 ===
+
+Wachheit
+
+viel Wachheit → sehr wach, aufmerksam    (Ich W.) (Diese Größe)
+Wachheit → wach, nicht schlafend          (Ich W.)
+wenig W. → müde, unaufmerksam             (Ich W.) (Diese nicht Größe)
+Keine W. → schlafend                     (Ich nicht W.)
+~~~~
+
+Quellen: 4 Z. 92–117.
+
+~~~~text
+--- Seite 5 ---
+
+Steigerung von Adjektiven ⟦unterstrichen⟧
+
+Wachheit
+
+(Ich Wachheit) (Diese Menge)             → Ich bin hellwach
+(Ich Wachheit)                           → Ich schlafe nicht /bin wach
+(Ich nicht Anti Wachheit)                → Ich bin nicht müde
+(Ich Wachheit) (Diese nicht Menge)       → Ich bin nicht sehr wach/müde ⟦„Ich“ unterstrichen⟧
+(Ich Anti Wachheit) (Diese nicht Menge)  → Ich bin nicht sehr müde
+(Ich nicht Wachheit)                     → Ich bin nicht wach
+(Ich Anti. Wachheit)                     → Ich schlafe /bin nicht wach
+(Ich Anti Wachheit) (Diese Menge)        → Ich schlafe tief
+
+Alternativ:     ohne Anti ⟦„Alternativ“ unterstrichen⟧
+
+(Ich Wachheit)                      Ich bin wach /schlafe nicht
+(Ich Wachheit) (Diese Menge)        Ich bin hellwach
+(Ich Wachheit) (Diese nicht Menge)  Ich bin nicht sehr wach/müde
+⟦Linker Bogenpfeil von der zweiten zur ersten Zeile⟧
+
+(Ich nicht Wachheit)                      Ich schlafe
+(Ich nicht Wachheit) (Diese Menge)        Ich schlafe tief
+(Ich nicht Wachheit) (Diese nicht Menge)  Ich schlafe leicht
+⟦Linker Bogenpfeil von der letzten zur ersten Zeile dieses Blocks⟧
+~~~~
+
 ### Zivilisiertheit (Altstand 30.11.2026)
 
 Zivilisiertheit, Kultiviertheit, Menschlichkeit. **Bestand.**
@@ -4521,6 +7259,25 @@ Zivilisiertheit, Kultiviertheit, Menschlichkeit. **Bestand.**
 - C: kein belegtes Beispiel.
 
 **XY-Ergänzung (30.11.2026):** XY: Kultur, Menschlichkeit, Kontrolliertheit/Bedachtheit; historischer Versuch Mensch darüber zu definieren ist nicht ausreichend: Ein unzivilisierter Mensch bleibt Mensch. (Vokabeln, Z. 443–444, 510–511)
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 191–192.
+
+~~~~text
+| | Zivilisiertheit, Kultiviertheit, Menschlichkeit |
+| `¬` | Natürlichkeit, Wildheit, Ungeplantheit |
+~~~~
+
+Quellen: 2 Abs. 411–413.
+
+~~~~text
+Nicht: Menschlichkeit = Wildheit/Unzivilisiertheit/Animalität
+Menschen: zivilisiert/kultiviert, Tiere: unzivilisiert
+Menschen & Tiere: Intelligent/intelligenzbegabt, Pflanzen: nicht intelligent
+~~~~
 
 ### Wildheit (Original: `¬Zivilisiertheit`) (Altstand 30.11.2026)
 
@@ -4567,6 +7324,26 @@ Japanisch *kizu* (傷) umfasst Wunde, Kratzer, Riss, Materialbeschädigung und s
 TKG Japanese-English Learner's Dictionary+1
 
 **Wunde/Schadstelle** wäre damit ein sehr guter allgemeiner Kern: eine durch Schädigung entstandene örtliche Beeinträchtigung einer Struktur.
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 3 Z. 379–383.
+
+~~~~text
+⟦Seite 18⟧
+
+Bleib gesund → (Ich Wunsch): (Du nicht Richtung Krankheit)
+                oder: (Du nicht Gesundheit) (Situation nicht
+                                               Veränderung)
+~~~~
+
+Quellen: 4 Z. 214.
+
+~~~~text
+      Medizin = Etwas (dieses Funktion): (Jemand Gesundheit)
+~~~~
 
 ## Autorentscheidung und vertiefte Prüfung – Ernährung, 07.12.2026
 
@@ -4619,6 +7396,23 @@ Körper (Original ohne Definition). **Bestand.**
 | Primitiv | Knappe Arbeitsdefinition | Alltagsinstanz; weitere Lesarten / Grenze |
 |---|---|---|
 | Körper | Materiell zusammenhängender, räumlich abgrenzbarer Träger. | Menschlicher Körper; Festkörper, Himmelskörper, Maschinenkörper (body). Organismus nicht vorausgesetzt; vorläufiger Kern. |
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 79.
+
+~~~~text
+| Körper | |
+~~~~
+
+Quellen: 3 Z. 426–427.
+
+~~~~text
+Mund/Auge/Hand/etc. = Körperteil/Teil des Körpers/Element des Körpe⟦am rechten Rand abgeschnitten⟧
+Körper = Teil der Existenz/Physischer Teil/Physische Existenz
+~~~~
 
 ### Milch (Eigenständigkeit autorbestätigt; Quellenstand 09.12.2026)
 
@@ -4677,6 +7471,94 @@ Quellenkürzel und Originalstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
 Quellen: v5 Z. 210.
 
 Autorbeispiel zur Generalisierung: Nahrung umfasst auch Holz als Nahrung für Feuer und Mobbing als Nahrung für Wut. Eine auf die Versorgung von Organismen beschränkte Definition ist zu eng. Die getrennten Vorschläge Food, Fuel, Absorption usw. wurden als zu redundant kritisiert; die genaue Definition und Abgrenzung bleiben offen.
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 314–320.
+
+~~~~text
+**essen**
+
+„Ich esse ein Brot“
+
+= „Ich verleibe mir ein Brot ein“
+
+→ `Ich_Richtung_Teil : Brot`
+~~~~
+
+Quellen: 1 Z. 1–14.
+
+~~~~text
+=== Seite 1 ===
+
+Ich benutze einen Apfel zum essen
+→ (Ich Nahrung): Apfel
+
+Ich esse einen Apfel;
+(Ich Werkzeug): Nahrung: Apfel
+Oder allg. (Ich Werkzeug): Apfel
+
+Nahrung = Baustoff, Nutzstoff
+
+Essen heißt etwas aufnehmen und verdauen.
+Verdauen heißt etwas zerlegen und die Einzelteile
+    neuen Bestimmungen zuführen.
+~~~~
+
+Quellen: 2 Abs. 355–357, 510–519, 544–550.
+
+~~~~text
+Vorlagenseite 14
+Ich esse viel → Ich esse etwas, dieser (etwas) hat Menge. diese hat Größe
+              → Ich esse etwas hat Menge hat Größe (Kurzform)
+
+Vorlagenseite 21
+Ich habe Eis gegessen/Tee getrunken
+    (Ich Folge Inneres): Eis/Tee
+Ich esse Eis - (Ich Richtung Folge Inneres): Eis
+
+    (= Ich führe mir Eis zu/ein)
+
+Ich esse gerne - Nahrung Qualität/(Ich Meinung): (Nahrung Q.)
+                  (Ich Meinung): [Qualität ← (Man Folge Richtg Inneres: Nahrung)]
+Nahrung = etwas, das essbar ist. Nicht zwangsläufig etwas das gegessen wird
+
+     Bsp: Nahrung vs. Essbarkeit
+Nahrung = (etwas) (Dieses Essbarkeit)        Gesunde Nahrung = (etwas)(d. E.)(diese Größe)
+Gegenstück zu E.: Giftigkeit
+
+Das ist giftig = Wenn man das isst, wird man krank (weniger gesund, als vorher)
+          = (Ob [(Man Nahrung): (Sein etwas)] Folge): [(Jener Richtung Lebendigkeit)(Diese
+                                                                Mehrheit)]
+~~~~
+
+Quellen: 3 Z. 322–326, 490–497.
+
+~~~~text
+⟦Seite 14⟧
+
+Beispiele für 4):
+
+Essen → Werkzeug (Dieses Funktion): (Jemand Nährstoffe)
+
+Nahrung:       (A Nährstoffe)       (gibt dem Anwender Nährstoffe)
+Bauer/Feld/Erde: A’: Nährstoffe     (Erzeugt Nährstoffe)
+
+Ich esse Toast → Ich bekomme Nährstoffe durch Toast
+               → (Ich (Richtung) Nährstoffe) (Situation Ursache): Toast
+               Oder einfach: (Ich (Richt) Toast)
+
+Nährstoffe = Bestandteile/Elemente
+~~~~
+
+Quellen: 5 Z. 59–60.
+
+~~~~text
+   Nahrung : etwas, das man aufnimmt/absorbiert , Baumaterial
+             etwas, aus dem man seinen Inhaltsstoff herstellt
+~~~~
 
 ### Brot (Prüfregister; Quellenstand 09.12.2026)
 
@@ -5133,6 +8015,16 @@ Die frühere Autorformulierung „etc.“ ist nicht einzeln aufgelöst. Am 07.12
 |---|---|---|
 | Hand/Greifer | Menschenhand | Greifendes Endglied → anatomische Hand. |
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 3 Z. 485.
+
+~~~~text
+Hand:          (A Möglichkeit): Greifen
+~~~~
+
 ### Finger (Kandidat; Stand 07.12.2026)
 
 | Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
@@ -5235,6 +8127,18 @@ Die frühere Autorformulierung „etc.“ ist nicht einzeln aufgelöst. Am 07.12
 |---|---|---|
 | Auge | Optisches Aufnahmesystem, das Licht aus seiner Umgebung räumlich oder gerichtet erfasst. | Menschen-/Tierauge; Kameraauge, optischer Sensor, electronic eye. Nadelöhr, Sturmauge, Fettauge und Knospenauge gehören zu Loch, Zentrum, Tropfen oder Keim; keine Vermengung. |
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 3 Z. 328–330.
+
+~~~~text
+Auge  →      „     (  „     „   ): (Jemand Wissen): Optik
+
+⟦Im unteren Seitenbereich steht ein einzelner gebogener Strich.⟧
+~~~~
+
 ### Ohr (Kandidat; Stand 07.12.2026)
 
 | Kern / Status | Knappdefinition und Synonyme | Besonders ergiebiger Sprachbeleg; Grenze |
@@ -5266,6 +8170,22 @@ Die frühere Autorformulierung „etc.“ ist nicht einzeln aufgelöst. Am 07.12
 | Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
 |---|---|---|
 | Mund / Mündung | Öffnung am Ende eines Körpers oder Kanals, über die Stoffe ein- oder austreten. | Menschenmund; Flussmündung, Höhlenmund, Rohrmündung, mouth of a bottle. Ein beliebiges Loch ist allgemeiner. Eigenständigkeit gegenüber Öffnung/Zielrichtung prüfen. |
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 3 Z. 416–420, 424.
+
+~~~~text
+Mund = Sprechwerkzeug = Informationsübermittler/- transpoter
+/Sprache = Etwas/Wzeug, dieses hat Folge/Möglkeit,
+           dass Du/der andere/jemand hat Information
+     oder: dass Information hat Anfang: ich Und Ende: Du
+         = Ein Werkzeug, mit dem man Information übermitteln kann
+
+Mund = Spracherzeuger/Informationerzeuger
+~~~~
 
 ### Lippe (Kandidat; Stand 07.12.2026)
 
@@ -5443,6 +8363,16 @@ Die frühere Autorformulierung „etc.“ ist nicht einzeln aufgelöst. Am 07.12
 |---|---|---|
 | Gehirn/Steuerzentrum | Biologisches Gehirn | Informationsverarbeitende Steuerzentrale → anatomisches Gehirn. |
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 3 Z. 425.
+
+~~~~text
+Gehirn = etwas, das Info verarbeitet/das mit Info arbeitet
+~~~~
+
 ### Lunge (Kandidat; Stand 07.12.2026)
 
 | Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Abgrenzung |
@@ -5528,6 +8458,37 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 295–303. Originalsta
 
 Diese Seiten enthalten wertvolle Beispiele für funktionale und strukturelle Definitionen, für wiederverwendbare Konstruktionsmuster und spätere Abkürzungen. Die Zuordnung zu den alten Kategorien ist vorläufig. Beispielsweise kann ein Buch über seine Funktion als Werkzeug oder über seinen Inhalt als Objekt beschrieben werden. Körperliche Speicher und Gedächtnis können funktional zusammengefasst werden. Die genaue Abgrenzung von Inhalt, Behälter, Hülle und Kern bleibt zu prüfen.
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 446–458.
+
+~~~~text
+# OBJEKTE
+
+(Konkretum, natürlich, unbelebt/passiv)
+
+<!-- PDF-Seite 20 -->
+
+(Etwas, das nicht durch seinen Zweck definiert ist)
+
+| Konstruktion | Bedeutung |
+|---|---|
+| `Etwas <_Inneres : Wissen` | → Speicher von Information, Buch, Festplatte, Gedächtnis (Inneres kann eventuell weggelassen werden) |
+| `Etwas <_Inneres` | → Behältnis, Gefäß, Flasche, Haus, Hülle |
+| `Etwas <_¬Inneres` | → Kern, Innerei |
+~~~~
+
+Quellen: 4 Z. 49–52.
+
+~~~~text
+--- Seite 3 ---
+
+Kleidung :     Etwas (Dieses Möglichkeit Folge): (Jemand Hülle)
+                  oder: (A Hülle)
+~~~~
+
 ### Öffnung (Altstand 30.11.2026)
 
 Unregelmäßigkeit in geschlossener Hülle, Fehlen von Fläche, Loch, Körperöffnung, Fenster, Tür. **Bestand; Fenster als Öffnung oder Verschluss je nach Lesart.**
@@ -5556,6 +8517,22 @@ Unregelmäßigkeit in geschlossener Hülle, Fehlen von Fläche, Loch, Körperöf
 |---|---|---|
 | Tor / Portal (P) | Für den Durchtritt ausgebildeter größerer Zugang an einer Begrenzung, häufig mit Verschlusselement. | Gartentor, Stadttor, Portal, gate. Öffnung bezeichnet den Durchlassbereich, Verschluss das bewegliche Bauteil. Kombinierte Typbestimmung; keine freie Gleichsetzung von Portal und Türblatt. |
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 149.
+
+~~~~text
+| | Öffnung, Unregelmäßigkeit in geschlossener Hülle, Fehlen von Fläche, Loch, Körperöffnung, Fenster, Tür |
+~~~~
+
+Quellen: 3 Z. 488.
+
+~~~~text
+Schlüssel:     A’: Öffnung
+~~~~
+
 ### Verschluss (Original: `¬Öffnung`) (Altstand 30.11.2026)
 
 Verschluss, Deckel, Fenster, Tür. **Bestand; Arbeitsname.**
@@ -5583,6 +8560,22 @@ Verschluss, Deckel, Fenster, Tür. **Bestand; Arbeitsname.**
 | Allgemeiner Kern (Bestand bzw. Kandidat) | Mögliche konventionelle Speziallesart | Abgrenzung / Entscheidung |
 |---|---|---|
 | Verschluss | Tür oder Deckel | Konkurrenz mehrerer Grundtypen; konkrete Auswahl später. |
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 150.
+
+~~~~text
+| `¬` | Verschluss, Deckel, Fenster, Tür |
+~~~~
+
+Quellen: 3 Z. 489.
+
+~~~~text
+Tür:           A’: Nicht Öffnung
+~~~~
 
 ### Fenster (Altstand 30.11.2026)
 
@@ -5797,6 +8790,20 @@ Quelle: Vokabeln Z. 450–453.
 |---|---|---|
 | Gefäß | Trinkgefäß/Tasse | Sehr häufig, aber Flasche, Schüssel und Kiste konkurrieren. Vorläufig keine einzige feste Speziallesart; Komposita möglich. |
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 3 Z. 388–392.
+
+~~~~text
+Dies ist mein Haus → (Es) (Ich gefäß),⟦Doppelpunkt möglich⟧ Dieses
+
+Körper = Lebendigkeit + Physisch/Fest
+Haus/Wohnhaus = Ort + Gefäß
+gefäß = (etwas) (dieses Inneres)
+~~~~
+
 ## Werkzeuge und Befestigung
 
 #### Gemeinsame Angaben – Konkreta, Stand 07.12.2026
@@ -5855,6 +8862,139 @@ Dieses_Folge : Jmd..Mögl._Ort : Unterschied
 ```
 
 Glossen: Transportmittel; „Dies ist ein Transportmittel“. Die Abgrenzung von X und Y, die Abkürzungen und die Rolle von Möglichkeit sind noch nicht endgültig definiert.
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 365–418.
+
+~~~~text
+# WERKZEUGE
+
+(Konkretum, teleonomisch, unbelebt)
+
+<!-- PDF-Seite 17, rechts -->
+
+`Etwas Jemand..Werkzeug : <<<`
+
+`Situation_Richtung : X`
+
+(„etwas, das jmd verwendet um...“)
+
+| Konstruktion | Bedeutung |
+|---|---|
+| `X = Jemand_Wachheit` | → Aufweckmittel |
+| `X = Jmd_Wachheit <_Größe` | → Aufputschmittel |
+| `X = Jmd_Wachheit </Größe` | → Beruhigungsmittel/Tranquilizer |
+| `X = Jmd_/Wachheit` | → Schlafmittel |
+| `X = Wissen/Richtung/Existenz` | → Wissensbewahrer, Buch |
+| `X = Wissen` | → Wissenserzeuger, Stift/Schreibutensil |
+| `X = Jmd_Optik` | → Kleidung, Verkleidung |
+| `X = Etwas_Optik` | → Dekoration |
+
+<!-- PDF-Seite 18, links -->
+
+| Konstruktion | Bedeutung |
+|---|---|
+| `X = Jmd_Wissen : Optik` | → Schild, Monitor, Fernseher, Bildschirm |
+| `X = Jmd/¬Tät. : ¬Qualität` | → Schutz i. A. |
+| `X = Jmd/¬Inneres : Flüssigkeit` | → Regenschirm/Regencape/-jacke, Badekappe, etc... |
+| `X = Etwas_Geschmack` | → Aroma, Gewürze |
+| `X = Licht` | → Lampe, Kerze |
+| `X = Etwas_Licht` | → Beleuchtung, Tusche |
+| `X = Temperatur` | → Wärmequelle |
+| `X = Situation/Richtung : Temperatur` | → Kühlung |
+| oder `X = Etwas/Temperatur` | |
+| `X = Jmd_~Meinung : Qualität` | → Unterhaltungsmedium, Spielzeug, etwas, das Spaß macht, Happypill |
+
+<!-- PDF-Seite 18, rechts -->
+
+| Konstruktion | Bedeutung |
+|---|---|
+| `X = Etwas_Ort : Unterschied` | → Transportmittel für Dinge, Tasche, Rucksack, Lastwagen |
+| `X = Etwas/Verunreinigung` | → Reinigungsmittel |
+
+`Etwas <_Folge : Jmd..Möglichkeit_Ort : Unterschied` → Transportmittel
+
+≙ `X_Ort : Unterschied`
+
+`Dieses_Folge : Jmd..Mögl._Ort : Unterschied`
+
+→ Dies ist ein Transportmittel
+
+≙ `Y_Ort : Unterschied`
+~~~~
+
+Quellen: 0 Z. 496 (Transkriptionsanmerkungen).
+
+~~~~text
+14. **Werkzeugkonstruktionen und Kurzformen (S. 17–18).** `X` bezeichnet in der Vorlage das Ziel einer Verwendung. Auf S. 18 steht `X_Ort : Unterschied` als Kurzform eines Transportmittels, während `X = Etwas_Ort : Unterschied` vorher eine Zielbeschreibung ist. Ob `X` hier dieselbe Variable oder eine Abkürzung für den Gegenstandstyp ist, bleibt offen. Außerdem werden Formen mit `Y` eingeführt, ohne dessen Funktion ausdrücklich zu definieren.
+~~~~
+
+Quellen: 3 Z. 221–250, 502–529.
+
+~~~~text
+⟦Seite 9⟧
+
+j) Es gibt verschiedene Schemata, nach denen komplexere
+   Substantive gebildet werden können
+
+- Etwas (Dieses Folge): (Jemand X) = (Y₁ X)
+  oder: Etwas (Dieses Folge): (Jmd Möglichkeit X)
+  oder: Etwas (Dieses Funktion): (Jmd. x)
+
+  Bsp: Aufputschmittel = (Y₁ Wachheit)
+       Fortbewegungsmittel: (Y₁ Ort) (Dieser Änderung)
+
+- Prozess (Dieser Folge): (Jmd X) = (Y₂ x)
+       Fortbewegung = (Y₂ Ort) (Dieser Änderung)
+       Wachstum = (Y₂ größe) [(Diese Mehrheit)]
+
+- Etwas (Dieses Folge): (X Existenz)
+  oder Etwas (Dieses Folge): X
+  oder alles Allg. Etwas/Jmd. (Dieser/s Funktion):
+      (Etwas/Jmd Möglichkeit X) = (Y_{1/2 1/2} X)  (Anmerkung: das heißt entweder Index 11 oder 12 oder 21 oder 22 für Y).
+
+Erste Position Etwas → Ein Werkzeug/Mittel, das verwendet werden kann
+Erste Position     Jmd → Eine Person, die eigenständig etwas tun kann
+
+(Y₂₂ Arbeit) = Arbeitgeber
+(Y₂₁ Arbeit) = Arbeiter /Arbeiterzeuger
+(Y₁₁ Wärme) = Heizung
+(Y₂₁ Wärme) = Heizer
+(Y₁₂ Ort) (Dieser Änderung) = Fortbewegungsmittel
+(Y₂₂ Gefühl): Qualität = Entertainer
+
+⟦Seite 23⟧
+
+Geräte/Werkzeuge
+
+Funktion → (Jmd. Wunsch): (Etwas/Dieses Folge): ...
+Oder: Anti-Werkzeug    Oder Etwas (Dieses Möglichkeit Folge): ...
+
+Zeiger/Bildschirm/Schild/Anzeige:
+Etwas (Dieses Funktion): (Jmd Möglichkeit Wissen): Optik
+
+Aufwecker/Wachmacher:
+Etwas (Dieses Funktion): (Jmd Wachheit)
+                  oder: (Jmd Richtung Wachheit)
+
+Wachhaltemitel:
+Etwas (Dieses F.): (Jmd Wachheit) (Situation nicht Änderung)
+
+                                                  ↙ Anwender
+Ⓐ Ersetze: ⟦eingerahmt⟧ Etwas (Dieses Funktion): (Jmd Möglichkeit B)
+     Durch (A B)     A könnte hier Werkzeug sein
+
+Heizung/: (A Wärme)       Kühlung: (A nicht Wärme)
+Heizgerät
+Lautsprecher/Anlage: (A Wissen): Klang
+
+⟦A’ eingekreist⟧ Anders: ⟦eingerahmt⟧ Etwas (Dieses Möglichkeit Folge): B
+                  also etwas, das B erzeugt    (A’ B)
+   (A’ Klang) → Lautsprecher    (A’ Musik) → Instrument
+~~~~
 
 ### Hammer (Altstand 30.11.2026)
 
@@ -6308,6 +9448,16 @@ Autorbeispiel: atmosphärischer Himmel und Betthimmel; etwas über einem Bezugso
 |---|---|---|
 | Himmel | Sichtbarer Himmel über unserem Aufenthaltsbereich | Bereits im allgemeinen Kern prototypisch enthalten; kann als feste engere Lesart dienen. |
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 5 Z. 52.
+
+~~~~text
+Himmel = Überdachung / Dach , Etwas, das den oberen Bereich überspannt
+~~~~
+
 ### Wolke (Altstand 30.11.2026)
 
 Ansammlung kleinster Schwebepartikel (Original S. 21); Wolke, Staubwolke, Rauchwolke. **Kandidat aus Original.**
@@ -6344,6 +9494,31 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 57. Originalstatus und
 
 **Original S. 21:** Wolke allgemein = Ansammlung kleinster Schwebepartikel; speziell = Wolke aus Wasserdampf am Himmel (Wortlaut des Notizbuchs; physikalische Formulierung gegebenenfalls später präzisieren). Die Unterscheidung zwischen allgemeinem Kern und spezieller Realisierung ist wesentlich.
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 0 Z. 460–467.
+
+~~~~text
+<!-- PDF-Seite 21, links -->
+
+Objekte haben eine allgemeine und eine spezielle Form
+
+Bsp: Wolke
+
+- allg.: Ansammlung kleinster Schwebepartikel
+- spez.: Wolke aus Wasserdampf am Himmel
+~~~~
+
+Quellen: 5 Z. 48–50.
+
+~~~~text
+⟦Seite 3⟧
+
+Wolke : Große Menge schwebender Partikel   (Schwarm)
+~~~~
+
 ### Erhebung / Höcker (Kandidat; Stand 07.12.2026)
 
 | Kern | Definition | Synonyme und Speziallesarten; Abgrenzung |
@@ -6359,6 +9534,18 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 57. Originalstatus und
 | Kern | Definition | Synonyme und Speziallesarten; Abgrenzung |
 |---|---|---|
 | Regen / Schauer | Vorgang oder Erscheinung vieler kleiner Körper, die in einem Bereich verteilt herabfallen. | Niederschlag, Dusche, Schauer, Funkenregen, Pfeilregen, Geldregen; span. lluvia auch übertragene große Menge. Wasserregen als Alltagsspeziallesart; Wind oder horizontaler Strahl nicht notwendig Regen. Abstrakter Ideenregen ist eine zusätzliche Mengenanalogie, nicht zwingend räumliches Fallen. |
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 2 Abs. 439–441.
+
+~~~~text
+Es regnet → Regen fällt → (Flüssigkeit Richtung Oberes)
+Oberes: etwas, das obhalb von etwas anderem ist
+Anti-Oberes: Unteres
+~~~~
 
 ### Wurzel (Kandidat; Stand 07.12.2026)
 
@@ -6925,6 +10112,19 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 57. Originalstatus und
 |---|---|---|
 | Haus/Raumhülle | Wohnhaus | Betretbare bauliche Hülle → Wohngebäude; Tierhaus/Gerätehaus weiter. |
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 4 Z. 209–212.
+
+~~~~text
+c)    Haus = Etwas (dieses Funktion): (Jemand Hülle/Schutz/Wohnraum)
+                                     (Jemand Möglichkeit): Wohnen
+
+      Zimmer = Teil des Hauses
+~~~~
+
 ### Sitz / Unterlage (Kandidat; Stand 07.12.2026)
 
 | Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
@@ -7022,6 +10222,16 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 57. Originalstatus und
 |---|---|
 | Sensor – Waage – Auge/Ohr – Skala/Zeiger | Erfassung einer Größe gegenüber deren Darstellung; Waage könnte Sensor/Funktion + Gewicht sein. Zeiger und Skala sind unterscheidbare konkrete Anzeigeelemente. |
 
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 3 Z. 487.
+
+~~~~text
+Karte/Navi:    A’: Wissen: Ortspunkt
+~~~~
+
 ### Bildschirm / Anzeige (Kandidat; Stand 07.12.2026)
 
 | Primitiv | Knappe Arbeitsdefinition | Prototyp; weitere Anwendungen / Grenze |
@@ -7091,6 +10301,17 @@ Quelle: `Sammlung/Sprache_Ergaenzungsdokument (1).md`, Z. 57. Originalstatus und
 ### Uhr (Kompositum in Prüfung; Quellenstand 09.12.2026)
 
 - **Uhr** wird vorläufig als Kompositum geprüft. Messinstrument ist der breitere mögliche Kern. Die Bildung soll Zeitposition, Zeitdauer und vorbestimmte Zeitspanne bei Bedarf spezifizieren können.
+
+#### Originaltranskripte
+
+Quellenkürzel und Quellenstatus: gemeinsamer Quellenkontext in `Lexikon.md`.
+
+Quellen: 3 Z. 482–483.
+
+~~~~text
+Uhr:           A’: Wissen: Zeitpunkt
+               Oder (A Wissen): Zetpunkt
+~~~~
 
 ### Zeiger (Kandidat; Stand 07.12.2026)
 
