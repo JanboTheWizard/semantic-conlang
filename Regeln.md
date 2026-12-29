@@ -46,3 +46,19 @@ Z. 801–803; 05.12.2026. „unten“: Originaltabelle Z. 805–881.
 Quelle: `Bearbeitet/Lexikon (1).md`, Z. 1129.
 
 - **Anti:** kein zusätzliches Präfix/Suffix übernehmen. Alte historische Bezeichnungen bleiben lediglich als Quellenbestand erhalten, nicht als produktive Grammatik.
+
+## Konkreta – Lessons learned
+
+Quellen (undatiert): `Sammlung/Konkreta_Lessons_Learned (1).md`, `Sammlung/Konkreta_Lessons_Learned (2).md`, `Sammlung/Konkreta_Lessons_Learned_2.md`, `Sammlung/Konkreta_Lessons_Learned.md`.
+
+### Komposita – Konkreta_Lessons_Learned (1).md und Konkreta_Lessons_Learned.md
+
+- Autorregel: Komposita spezifizieren Instanzen eines Primitivs (z. B. durch Untertyp, Nummerierung oder Geschlecht: Ast + Weiblichkeit = Tochter). Ist die Instanz aus dem Kontext eindeutig, ist kein Kompositum nötig. Eigenständige breite Bedeutungskerne nicht allein aufgrund ihrer Zerlegbarkeit durch Komposita ersetzen.
+
+### Komposita – Konkreta_Lessons_Learned (2).md und Konkreta_Lessons_Learned_2.md
+
+- Komposita erst für stabile Spezialbedeutungen, wenn Kontext und gewöhnliche Satzkonstruktionen nicht hinreichend eindeutig oder ökonomisch sind (z. B. juristischer Zins, mathematischer Winkel).
+
+### Verben und Gegenrichtungen
+
+- Vor neuen Verben und Gegenrichtungen vorhandene Konstruktionen mit Folge/Ursache prüfen; keine eigenen Passivprimitive, Zustand und Hervorbringung unterscheiden.

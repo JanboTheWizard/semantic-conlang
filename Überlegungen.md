@@ -121,3 +121,17 @@ Verwende in den Beispielen bereits definierte Primitive. Konkrete Referenten, Na
 Quelle: `Sammlung/Eingefügtes Markdown.md` (undatiert), Z. 186.
 
 **Langfristiges Prüfkriterium:** Jede relevante Bedeutung eines deutschen Wortes muss durch ein Primitiv, ein lexikalisiertes Kompositum oder eine eindeutige Satzkonstruktion ausdrückbar sein.
+
+## Konkreta – Lessons learned
+
+Quellen (undatiert): `Sammlung/Konkreta_Lessons_Learned (1).md`, `Sammlung/Konkreta_Lessons_Learned (2).md`, `Sammlung/Konkreta_Lessons_Learned_2.md`, `Sammlung/Konkreta_Lessons_Learned.md`.
+
+- Von konkreten Alltagsinstanzen, Funktionen und Eigenschaften ausgehen; auch Verben und Adjektive nominalisieren. Konkreta benötigen eine intuitive Alltagsinstanz und einen allgemeinen Kern.
+- Bedeutungsräume über Alltag, Natur, Technik, Gesellschaft, Wirtschaft, Mathematik und Logik erschließen; nicht bei Synonymen oder Fachbegriffen stehen bleiben.
+- Deutsch/Englisch als Einstieg; gezielt entfernte Sprachfamilien einbeziehen (z. B. Māori, Japanisch, Swahili, Türkisch, Arabisch, Sanskrit), Esperanto/Lojban ergänzend. Wörterbücher und CLICS liefern Hypothesen, keine Fusionsbeweise; seltene, historische, figurative und fachliche Lesarten kennzeichnen.
+- Nur zusammenführen, wenn derselbe charakteristische Kern alle gewählten Lesarten trägt; Homonymie, Metapher und zufällige Ähnlichkeit nicht mit gemeinsamem Kern verwechseln. Gegenbeispiele und unabhängige Eigenschaften prüfen.
+- Bestehendes Lexikon zuerst abgleichen. Kandidaten an natürlichen, kontextreichen Sätzen auf A/B/C mit unverändertem Kern testen; keine unübersetzten Platzhalter oder erfundene Grammatik.
+- Neue Primitive aufnehmen, wenn keine offensichtliche Dopplung besteht und vorhandene Konstruktionen im Alltag nicht verständlich, präzise und sprechbar ersetzen. Theoretische Zerlegbarkeit allein genügt nicht zur Ablehnung.
+- Befunde, Kandidaten, bestätigte Entscheidungen und offene Tests getrennt dokumentieren; kritisch auf Bedeutungsverlust und reflexhafte Zustimmung prüfen.
+- Verbale und adjektivische Register aktiv erschließen (Zeichen → sich zeigen, sich auszeichnen, kennzeichnen); denselben Kern in A/B/C erhalten.
+- Frühere Untersuchungen und Autorentscheidungen wiederverwenden; neue Bedeutungsräume (z. B. Präsenz, Einfluss, Ausdruck) durch kontrastierende Alltagssätze auf Eigenständigkeit prüfen.

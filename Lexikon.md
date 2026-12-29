@@ -258,6 +258,12 @@ Ausgangsstruktur, aus der sich ein größeres Ganzes entwickelt; Keim, Keimzelle
 |---|---|---|
 | Keim | Ausgangseinheit, aus der sich eine größere Struktur oder ein Geschehen entwickelt. | Pflanzenkeim, Kristallkeim, Keim einer Idee/eines Konflikts; Samen und Ei als mögliche konventionelle Speziallesarten mit spezifischer biologischer Entwicklungsrolle. Ein beliebiger Auslöser ohne Ausgangsstruktur bzw. erkennbare Entwicklungsbeziehung genügt nicht. |
 
+#### Konkreta – Lessons learned
+
+Quelle: `Sammlung/Konkreta_Lessons_Learned.md` (undatiert).
+
+- Autorregel: Primitive als eigenständige Äußerung A, in A/B/C und als konkreter Referent bzw. Zustand oder Größe prüfen. Keine positionsabhängige Umdeutung des semantischen Kerns (Keim als Kind; Ich_Keim = ein Kind bei mir, keine eigene Jugend oder Elternschaft).
+
 ### Reife (skalare Wurzel; Autorpräzisierung 11.12.2026)
 
 **Reife (skalare Wurzel; Autorpräzisierung 11.12.2026):** Grad der Ausbildung einer Einheit in ihrer typischen Entwicklung. Der konkrete Bezugsrahmen kann körperlich, funktional oder andersartig sein. Reife allein bezeichnet die Größe. Alter, Qualität, Fähigkeit und Erfolg sind davon zu unterscheiden; weitere Entwicklung ist auch nach Erreichen eines reifen Stadiums möglich. Autorentscheidung: Die unmarkierte Prädikation `Frucht_Reife` bedeutet „Die Frucht ist reif“; `Frucht/Reife` ist die kurze Form für „Die Frucht ist unreif“. `Frucht_Reife RefB/Intensität` ist die ausführliche Form für geringe Reife. `Reife Frucht_RefA` bezeichnet den Reifegrad der Frucht. `Person RefA/Reife` bezeichnet eine junge Person; `Person-Reife` ist das vom Autor vorgeschlagene Kompositum für Kind (Minus bezeichnet hier die lexikalische Spezifikation, keine neue Satzverknüpfung). `Ich_Reife` kann im biologischen Kontext entsprechend „ich bin reif/erwachsen“ ausdrücken. `Person+Reife` für Erwachsener bleibt ein Vorschlag, keine zusätzliche notwendige Wurzel. `Ich_Folge:Reife` bezeichnet das Hervorbringen von Reife, nicht das Erzeugen eines Erwachsenen; `Ich_Folge:Frucht_Reife` als Probe für die Verursachung der Fruchtreife. Kein neues Primitiv Vollform/Erwachsener nötig. Die früheren Glossen „Frucht_Reife = Reifegrad der Frucht“ und „Ich_Reife = neutrale Zuordnung ohne hohe Ausprägung“ sind durch diese Autorpräzisierung überholt. Die Kurzformen für Reife begründen keine pauschale Regel für alle anderen Skalen oder diskreten Gegenstände.
@@ -267,6 +273,12 @@ Ausgangsstruktur, aus der sich ein größeres Ganzes entwickelt; Keim, Keimzelle
 Die folgende vollständige frühere Fassung bleibt zur Nachvollziehbarkeit erhalten. Soweit sie von der Autorpräzisierung oben abweicht, gilt die Autorpräzisierung; insbesondere ist die unmarkierte Prädikation nicht mehr neutral hinsichtlich der Ausprägung.
 
 **Reife (skalare Wurzel, Autorpräzisierung; Arbeitskern):** Grad, zu dem eine Einheit ein für ihre Art bzw. für ihren betrachteten Entwicklungsrahmen ausgebildetes Stadium erreicht hat. Eine Ausprägung kann sich auf körperliche, funktionale oder andere ausdrücklich bestimmte Entwicklung beziehen. Nicht gleich Alter, Qualität, Fähigkeit oder Erfolg; weitere Entwicklung ist auch nach Erreichen eines reifen Stadiums möglich. Reife allein bezeichnet die Größe, nicht automatisch eine erwachsene Person. `Ich_Reife` – meine Reife ist thematisiert/zugeordnet, ohne zwingend hohe Ausprägung; `Ich_Reife RefB/Intensität` – niedrige Reife, nach dem bisherigen Temperaturmuster. `Person RefA/Reife` – junge Person, vom Autor vorgeschlagene kurze Form; keine allgemeine neue Negationsregel. `Person-Reife` – Kompositumsvorschlag des Autors für eine Person mit geringer Reife, Minus als spezifizierender lexikalischer Bestandteil (keine neue Syntax). Entsprechend wäre `Person+Reife` als Kompositum für erwachsene Person zu prüfen, ohne dass unmarkierte Reife bereits hohe Reife bedeutet. `Ich_Folge:Reife` bezeichnet die Verursachung von Reife, nicht automatisch das Erzeugen eines erwachsenen Gegenstands; `Ich_Folge:Frucht_Reife` als Probe für Reifung der Frucht. Erwachsenenalter und Rechtsstatus, körperliche Reife und geistige Reife bei Bedarf unterscheiden. Kein neues Primitiv Vollform/Erwachsener nötig.
+
+#### Konkreta – Lessons learned
+
+Quelle: `Sammlung/Konkreta_Lessons_Learned.md` (undatiert).
+
+- Autorregel: Bei klarem Kontext minimalistische Einzelprimitive und bestehende kurze Konstruktionen bevorzugen; ausführliche Spezifikationen nur bei tatsächlichem Informationsbedarf. Konkrete Autorlesarten haben Vorrang vor früheren allgemeinen Skalenhypothesen (Frucht_Reife = reif; Frucht/Reife = unreif; Reife Frucht_RefA = Reifegrad der Frucht).
 
 ### Gemeinsame Vorgeschichte – Keim, Ast und Reife
 
@@ -2478,6 +2490,12 @@ Wer, was, welcher; auch wann, wo, warum. **Offen; Frageverwendung nicht für die
 - C: kein belegtes Beispiel.
 
 **XY-Ergänzung (30.11.2026):** XY: unbekannter Referent oder Spezifikation; wer/was, wo (Ort), wann (Zeitpunkt), wie (Eigenschaft/Mittel), warum (Ursache/Absicht). Noch keine neue Fragesyntax. (Deutsch-XY, Z. 24–28; XY-Deutsch, Z. 42–49)
+
+#### Konkreta – Lessons learned
+
+Quelle: `Sammlung/Konkreta_Lessons_Learned.md` (undatiert).
+
+- W-Fragen mit Wer als gesuchter Spezifikation nach Autorentscheidung nutzen; offene Entscheidungsfragen nicht auf die gesamte Fragegrammatik übertragen.
 
 ### Etwas (Original: `~Es`) (Altstand 30.11.2026)
 
